@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "id": "refactoring-move",
+  "sprite": "assets/move.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "title": "リファクタリング：持ち主へ移す",
+  "summary": "変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "演出の処理を止めたら、なぜか得点が増えなくなったの。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "得点を足すブロックが、演出の処理に入っているのかもしれないね。採点の処理へ移したいということかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "うん。移したあとも、星1個で10点、取った数は1という結果は同じにしたい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "得点のブロックがどこにあっても、動けば同じじゃない？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "今は同じでも、演出を外したとき得点まで消えてしまう。値を変える場所は、その値に責任を持つ処理に置こう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "pura",
+          "text": "「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「持ち主へ移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取る。まずTのかたまりをクリックし、成功を確かめよう。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-move"
+            },
+            {
+              "label": "機能ガイド：変数の一覧",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#variable-pane"
+            },
+            {
+              "label": "機能ガイド：検索",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/search/#project-search"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "試しに演出の「やった！と言う」をハットから外しても、Tは成功だった。確かめたら、元のハットへ戻すね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "得点を足すブロックを置くのはどちら？\nA：得点に責任を持つ、採点の処理\nB：同じ合図を受け取る処理なら、どこでもよい\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "A。値を変える場所が持ち主にまとまっていれば、演出を変えても得点は壊れない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "移す前に、そのブロックが前後の処理の順番に頼っていないか読もう。同じ合図を受け取る処理は、動く順番を決めつけられない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "この単元は、移す前の作品から始まる。ほかのスプライトにも同じ変数を変える処理があれば、一覧の数で確かめるね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "値を変える場所は持ち主にまとめるね。\n変更の数を数えれば、移す場所と影響の範囲が分かる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-move"
+            },
+            {
+              "label": "機能ガイド：変数の一覧",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#variable-pane"
+            },
+            {
+              "label": "機能ガイド：検索",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/search/#project-search"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "title": "持ち主へ移す",
+      "description": "変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。",
+      "src": "assets/diagram-refactoring-move-0.gif",
+      "captions": [
+        "得点を変える場所を数える",
+        "演出の中に加点があると分かる",
+        "採点の処理へ加点を移す"
+      ]
+    },
+    {
+      "category": "用語",
+      "title": "持ち主",
+      "description": "その値に責任を持って変更する処理。得点は採点の処理が変える。",
+      "src": "assets/diagram-refactoring-move-1.gif",
+      "captions": [
+        "持ち主とは？",
+        "その値に責任を持って変更する処理",
+        "得点は採点の処理が変える"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "title": "持ち主へ移す（操作手順）",
+      "description": "変数の一覧で変更の数を押す → 演出の加点を採点の下へ移す → 演出を外してもTが成功か見る",
+      "src": "assets/diagram-refactoring-move-2.gif",
+      "captions": [
+        "変数の一覧で変更の数を押す",
+        "演出の加点を採点の下へ移す",
+        "演出を外してもTが成功か見る"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "title": "どこで変えても同じ？",
+      "description": "演出を外すと得点まで消える。値は持ち主の処理で変えよう。",
+      "src": "assets/diagram-refactoring-move-3.gif",
+      "captions": [
+        "どこで変えても同じ？",
+        "演出を外すと得点まで消える",
+        "値は持ち主の処理で変えよう"
+      ]
+    }
+  ]
+}

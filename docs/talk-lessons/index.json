@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "course": "refactoring",
+  "title": "プラとモコのリファクタリング講座",
+  "lessons": [
+    {
+      "id": "refactoring-baseline",
+      "unit": "baseline",
+      "file": "baseline.json",
+      "source": "lessons/refactoring-baseline.k4.yml",
+      "presentation": "lessons/refactoring-baseline.presentation.json",
+      "title": "リファクタリング：先に確かめ方を用意する",
+      "summary": "変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられます。",
+      "project": "../work/refactoring-baseline-4.0.sb3",
+      "script": "../work/refactoring-baseline.k4.yml"
+    },
+    {
+      "id": "refactoring-rename",
+      "unit": "rename",
+      "file": "rename.json",
+      "source": "lessons/refactoring-rename.k4.yml",
+      "presentation": "lessons/refactoring-rename.presentation.json",
+      "title": "リファクタリング：名前で意図を伝える",
+      "summary": "名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直せます。",
+      "project": "../work/refactoring-rename-4.0.sb3",
+      "script": "../work/refactoring-rename.k4.yml"
+    },
+    {
+      "id": "refactoring-extract",
+      "unit": "extract",
+      "file": "extract.json",
+      "source": "lessons/refactoring-extract.k4.yml",
+      "presentation": "lessons/refactoring-extract.presentation.json",
+      "title": "リファクタリング：かたまりを取り出す",
+      "summary": "まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。",
+      "project": "../work/refactoring-extract-4.0.sb3",
+      "script": "../work/refactoring-extract.k4.yml"
+    },
+    {
+      "id": "refactoring-duplicate",
+      "unit": "duplicate",
+      "file": "duplicate.json",
+      "source": "lessons/refactoring-duplicate.k4.yml",
+      "presentation": "lessons/refactoring-duplicate.presentation.json",
+      "title": "リファクタリング：まとめる重複・残す重複",
+      "summary": "重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。",
+      "project": "../work/refactoring-duplicate-4.0.sb3",
+      "script": "../work/refactoring-duplicate.k4.yml"
+    },
+    {
+      "id": "refactoring-move",
+      "unit": "move",
+      "file": "move.json",
+      "source": "lessons/refactoring-move.k4.yml",
+      "presentation": "lessons/refactoring-move.presentation.json",
+      "title": "リファクタリング：持ち主へ移す",
+      "summary": "変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。",
+      "project": "../work/refactoring-move-4.0.sb3",
+      "script": "../work/refactoring-move.k4.yml"
+    },
+    {
+      "id": "refactoring-steps",
+      "unit": "steps",
+      "file": "steps.json",
+      "source": "lessons/refactoring-steps.k4.yml",
+      "presentation": "lessons/refactoring-steps.presentation.json",
+      "title": "リファクタリング：小さく記録して進める",
+      "summary": "使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録できます。",
+      "project": "../work/refactoring-steps-4.0.sb3",
+      "script": "../work/refactoring-steps.k4.yml"
+    }
+  ]
+}

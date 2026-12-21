@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "id": "refactoring-baseline",
+  "sprite": "assets/baseline.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "title": "リファクタリング：先に確かめ方を用意する",
+  "summary": "変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "書き直したあとも、星を3個取ったら30点という結果は同じにしたいのかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "うん。書き方は変えても、得点はそのままにしたい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "よし、さっそく書き直そう。動いたかどうかは、あとで見ればいいよね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "先に確かめ方を決めておこう。書き直してから比べようとしても、元の結果を覚えていないことがあるよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "pura",
+          "text": "外から見える動きを保ったまま、中の書き方を整えることをリファクタリングというよ。この練習では、Tのかたまりが得点30になるかを調べる確かめ方だよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「先に確かめ方を用意する」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、Tのかたまりが整理の前後を比べる確かめ方になる。GとTのかたまりは、コード画面でクリックして実行しよう。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-baseline"
+            },
+            {
+              "label": "機能ガイド：テスト",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+            },
+            {
+              "label": "関数講座：育てる・直す",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-functions/talk-lessons/index.html#chapter-06"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "まだ何も変えずに、Tのかたまりをクリックしよう。ステージに「成功」と出れば、今の動きを記録できたことになるよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消すよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "もう一度Tを実行しよう。成功のままなら、得点30という動きは変わっていないよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "試しに繰り返しを2回にしてTを実行すると、失敗になった。違いを見分けられると分かったから、3回に戻して成功を確かめるね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "この場面で、先にするのはどちら？\nA：書き直してから、動くか見てみる\nB：確かめ方を決めて、今の結果を記録する\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "B。先に今の結果を記録しておけば、書き直したあとに同じかどうかを比べられる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "Tが成功しても、調べていないことまで同じとは限らない。何を確かめたのかを言えるようにしておこう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "この単元は、整理する前の作品から始まる。前の単元の変更を引き継いだと決めつけず、最初にTを実行して確かめる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "整理する前に、確かめ方を決めるね。\n先に今の結果を記録すれば、整理の前後を比べられる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-baseline"
+            },
+            {
+              "label": "機能ガイド：テスト",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+            },
+            {
+              "label": "関数講座：育てる・直す",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-functions/talk-lessons/index.html#chapter-06"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "title": "先に確かめ方を用意する",
+      "description": "変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられます。",
+      "src": "assets/diagram-refactoring-baseline-0.gif",
+      "captions": [
+        "書き直す前にTで結果を記録する",
+        "繰り返しを使って書き方を整える",
+        "同じTがもう一度成功になる"
+      ]
+    },
+    {
+      "category": "用語",
+      "title": "リファクタリング",
+      "description": "外から見える動きを保って中の書き方を整えること。得点30のまま加点を繰り返しにまとめる。",
+      "src": "assets/diagram-refactoring-baseline-1.gif",
+      "captions": [
+        "リファクタリングとは？",
+        "外から見える動きを保って中の書き方を整えること",
+        "得点30のまま加点を繰り返しにまとめる"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "title": "先に確かめ方を用意する（操作手順）",
+      "description": "Tのかたまりで成功を確かめる → 三つの加点を3回繰り返す一つにまとめる → もう一度Tで成功を確かめる",
+      "src": "assets/diagram-refactoring-baseline-2.gif",
+      "captions": [
+        "Tのかたまりで成功を確かめる",
+        "三つの加点を3回繰り返す一つにまとめる",
+        "もう一度Tで成功を確かめる"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "title": "書き直してから見てもいい？",
+      "description": "元の結果を覚えていないと比べられない。先にTで今の結果を記録しよう。",
+      "src": "assets/diagram-refactoring-baseline-3.gif",
+      "captions": [
+        "書き直してから見てもいい？",
+        "元の結果を覚えていないと比べられない",
+        "先にTで今の結果を記録しよう"
+      ]
+    }
+  ]
+}

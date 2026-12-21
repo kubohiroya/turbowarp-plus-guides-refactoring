@@ -1,0 +1,438 @@
+{
+  "inputs": "9e737d141b17ba5eb6490bb3e0344fc66647831eeee6efe435b02e59d061c687",
+  "renderer": "f17fb199746d98b5b93704f7a9ec1d63d24cbe6ef8ecd0260e90802c5fdf736e",
+  "files": {
+    "assets/diagram-refactoring-baseline-0.gif": {
+      "input": "81e511e1b563f07d4b4885a177052d45f715602f210673fc99e92be27eea5c74",
+      "sha256": "df0e12581392c3891ffd659ffd7cfc09db2154668a20144d0a63a8d66b023817",
+      "frames": [
+        [
+          800,
+          20012
+        ],
+        [
+          59428,
+          78598
+        ],
+        [
+          121138,
+          140017
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-baseline-1.gif": {
+      "input": "1e06a1bcadf38934db271ed5645ded6cb82c484e63082b5e3ebbd8fc49e8f3a6",
+      "sha256": "6cfe3fc8d113b92e6bf5002122a7c20829383fafd6583e30a087ecb1f9e4d6e6",
+      "frames": [
+        [
+          800,
+          17662
+        ],
+        [
+          38301,
+          58101
+        ],
+        [
+          80502,
+          101458
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-baseline-2.gif": {
+      "input": "76bcddf81aaebd9d07b9e16b86d94ad587422ed514890ad4078fac27430e926a",
+      "sha256": "51268e43c5ace6358facf72595e67c685138b74db821d2c1f4cd4c01338f8709",
+      "frames": [
+        [
+          800,
+          17752
+        ],
+        [
+          48681,
+          67002
+        ],
+        [
+          100636,
+          117874
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-baseline-3.gif": {
+      "input": "887e46194150c72e7d86f211e79ee2f0eed4e017d8d312189e3968d26a6aba59",
+      "sha256": "8e030897b6ca55048c258acc4e7cb3c53035cd756fe4be6722de29b3f13c8ca3",
+      "frames": [
+        [
+          800,
+          16738
+        ],
+        [
+          33858,
+          52252
+        ],
+        [
+          72651,
+          90309
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-rename-0.gif": {
+      "input": "a75fa76198786803dc88d767eda1d4995bd2e2daae8a61ee5aa66c6513266dc6",
+      "sha256": "fae340dd1112eebc9eb7ac1f67ec26bf45cf7acf492d6a0bf401465271e39ea0",
+      "frames": [
+        [
+          800,
+          19756
+        ],
+        [
+          58107,
+          76374
+        ],
+        [
+          118611,
+          137136
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-rename-1.gif": {
+      "input": "f96d6ec287cc6782effba8de957f962a7ab17ad8a278000a202c584ba4e2d552",
+      "sha256": "1f68b4de4a57cc26267e2290e83835373462bc6e802d32c14b89236b94ffe86e",
+      "frames": [
+        [
+          800,
+          16519
+        ],
+        [
+          32641,
+          51559
+        ],
+        [
+          68530,
+          87487
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-rename-2.gif": {
+      "input": "73834ad56a9f466160f6dda549d6f21dea87e8febae9ddd8280255c53b140de0",
+      "sha256": "7de04f92a738e9786392a63b13454557d2a232f95385eb68a214ef648dedea11",
+      "frames": [
+        [
+          800,
+          18319
+        ],
+        [
+          48898,
+          66701
+        ],
+        [
+          101621,
+          121093
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-rename-3.gif": {
+      "input": "54efb10a1f7691d0368d33dd53f30a7e5c0921e1604a332ea962fefb80d78ffd",
+      "sha256": "4007d82a38b93517eae30a6c2933c0dae3f9fbfc8e82c94553bf5438a2279c2a",
+      "frames": [
+        [
+          800,
+          17169
+        ],
+        [
+          33537,
+          52457
+        ],
+        [
+          71926,
+          89297
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-extract-0.gif": {
+      "input": "e2494222095be84d0b21a017fe119a332a9da318d3c92d6c14f4cb6778d6c8b2",
+      "sha256": "86e176c061e57bc1e51da114783cf78ed57c453174c7c97797097f8eb24231ad",
+      "frames": [
+        [
+          800,
+          19118
+        ],
+        [
+          57680,
+          77255
+        ],
+        [
+          121599,
+          141716
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-extract-1.gif": {
+      "input": "b18e50fa5c9f4efac7d99d9ad5b71d096ecd121ac76086b5868db7aab98995b6",
+      "sha256": "e4743fa927a8934d87d4b69f2e7cc62ac583e5e089cfc1c43f764af51f9b78c7",
+      "frames": [
+        [
+          800,
+          16870
+        ],
+        [
+          32940,
+          51848
+        ],
+        [
+          69816,
+          89728
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-extract-2.gif": {
+      "input": "3e0ed8d377068df4d1f2b5b0296b12b0070ec6fd7e5ea41c3966851e505746b8",
+      "sha256": "eac94fb5233913d32038ddb562568d12a0ca9af9e218a6dc08953d41f6516e23",
+      "frames": [
+        [
+          800,
+          18421
+        ],
+        [
+          46975,
+          65180
+        ],
+        [
+          99970,
+          119241
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-extract-3.gif": {
+      "input": "4b00ce7ddc4e632e3a78dc9812643371cb12de2d5b71a415d6d7e527e2583071",
+      "sha256": "ac7e3161b9f3f8c8d40f868a3dc49439950cb7d3b67bd15c0a718830555a33c8",
+      "frames": [
+        [
+          800,
+          16175
+        ],
+        [
+          33041,
+          51325
+        ],
+        [
+          71355,
+          88726
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-duplicate-0.gif": {
+      "input": "23acc913237becc43204d4030e53ee29c61c8debf70ea0f9ad2db6e38dccf65e",
+      "sha256": "1721becdebbeb5decf4e3e7a8307fddffaa49a7f2a33af9318ece54f2e311420",
+      "frames": [
+        [
+          800,
+          18092
+        ],
+        [
+          54206,
+          72249
+        ],
+        [
+          112821,
+          131063
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-duplicate-1.gif": {
+      "input": "1e4161ce0c61fea1836454d0b38c64be8bd06e06145601c8d0ed06521f7dbef3",
+      "sha256": "c6b69049db54771553d7d42caea9565b33437c3c51b233a541e6b34e28b5b770",
+      "frames": [
+        [
+          800,
+          14449
+        ],
+        [
+          28869,
+          46036
+        ],
+        [
+          61482,
+          79159
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-duplicate-2.gif": {
+      "input": "e72cddac7e3389511d8230ceaf338e2300e301f3a84e86cb212b9a065dd12b74",
+      "sha256": "036e9325a895e0dd5bba2e640beb17ae01332116b6866060a998a63bf03cb36c",
+      "frames": [
+        [
+          800,
+          20199
+        ],
+        [
+          54855,
+          74370
+        ],
+        [
+          108080,
+          127815
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-duplicate-3.gif": {
+      "input": "090a6993516c7fed1a89bb2397eb07b3e30b288aa31e6c4a512a73045a56bcbf",
+      "sha256": "e17ad28b6f2656fe593fa42c815b81938ae663eb99acc6d00de8c8d538ad3a07",
+      "frames": [
+        [
+          800,
+          17650
+        ],
+        [
+          35172,
+          54472
+        ],
+        [
+          73903,
+          91429
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-move-0.gif": {
+      "input": "395f40e844a7218fa0f7e5196cb69dfeb3698cc69d69048313f45271cb60313e",
+      "sha256": "6301f47124baa6a9aebe9391f45c27feabd9d88cc42cece27bd2f34511b787e9",
+      "frames": [
+        [
+          800,
+          18842
+        ],
+        [
+          57138,
+          75776
+        ],
+        [
+          113534,
+          131725
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-move-1.gif": {
+      "input": "515daf361d544c26f21431c515facd930eb8b90c65e8c19ac1355fbf739a7a72",
+      "sha256": "cb87ac1525206988cccca2944d14c4e209f587ca3072f8de9b16870db1a1fe46",
+      "frames": [
+        [
+          800,
+          15569
+        ],
+        [
+          35611,
+          53295
+        ],
+        [
+          74696,
+          93337
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-move-2.gif": {
+      "input": "812b049e9e19c92ec0c3b51a215da917641f5cb784a3373aba4f98d7bbf137a6",
+      "sha256": "16ed45a0a70a362d5b4bed37e450fdf16b0f1c29665e35f0812907b9d8783870",
+      "frames": [
+        [
+          800,
+          18512
+        ],
+        [
+          47417,
+          65554
+        ],
+        [
+          99787,
+          118961
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-move-3.gif": {
+      "input": "bc7d940fadd137885ad5ff87f27646ae0cd59137ea42acc4f005082dbb74299b",
+      "sha256": "fe179aae84219d706537e2d7afa3ede808811d1a5a95c147980b3c9a4205dfe7",
+      "frames": [
+        [
+          800,
+          16458
+        ],
+        [
+          32592,
+          50472
+        ],
+        [
+          72927,
+          90876
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-steps-0.gif": {
+      "input": "45c6c219e20f33c8f959416d8f74d1523091cd16f64fbdf18574f4395b2f5eac",
+      "sha256": "0baf88434a98a46d13fe02de29b5fb4218ffe1811ef76a06603aee3c4997a5b7",
+      "frames": [
+        [
+          800,
+          19845
+        ],
+        [
+          62268,
+          80774
+        ],
+        [
+          120515,
+          139515
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-steps-1.gif": {
+      "input": "ec023c0c6219ddcd2864f3dd3749f0cd8b814884ad75259d5e5805573fc2a2ad",
+      "sha256": "b0fdd179d27828dae506c0ce34213c1d5ce47f750edc174c0053b94a6efb2f98",
+      "frames": [
+        [
+          800,
+          13607
+        ],
+        [
+          28706,
+          43639
+        ],
+        [
+          61096,
+          78572
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-steps-2.gif": {
+      "input": "2bfe219e6d6c70a81815dd60632fdcdee4ee3800bd95b44e01f95c1bd8d6d798",
+      "sha256": "9c04e42420f72b649cc120535f505d0bbd13d1026f3a02509a9004694bc6468d",
+      "frames": [
+        [
+          800,
+          20245
+        ],
+        [
+          52437,
+          71707
+        ],
+        [
+          103591,
+          123192
+        ]
+      ]
+    },
+    "assets/diagram-refactoring-steps-3.gif": {
+      "input": "a63239eb80125ff0e59636df1683e21aec93cc1e0522e1b98654ed93a48a1d0e",
+      "sha256": "31018f1337560bfeff3898e4b2f12e54f0145e72e5ca685f7371b113f6665954",
+      "frames": [
+        [
+          800,
+          16873
+        ],
+        [
+          34816,
+          53866
+        ],
+        [
+          73945,
+          91412
+        ]
+      ]
+    }
+  }
+}

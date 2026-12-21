@@ -1,0 +1,62 @@
+[
+  {
+    "id": "refactoring-baseline",
+    "fixture": "assets/baseline.sprite3",
+    "key": "t",
+    "variables": {
+      "得点": 30,
+      "確認結果": "成功"
+    }
+  },
+  {
+    "id": "refactoring-rename",
+    "fixture": "assets/rename.sprite3",
+    "key": "t",
+    "variables": {
+      "a": 10,
+      "n": 10,
+      "確認結果": "成功"
+    }
+  },
+  {
+    "id": "refactoring-extract",
+    "fixture": "assets/extract.sprite3",
+    "key": "t",
+    "variables": {
+      "得点": 20,
+      "残り": 1,
+      "確認結果": "成功"
+    }
+  },
+  {
+    "id": "refactoring-duplicate",
+    "fixture": "assets/duplicate.sprite3",
+    "key": "t",
+    "variables": {
+      "得点": 20,
+      "取った星": 2,
+      "残り時間": 40,
+      "取った時計": 1,
+      "確認結果": "成功"
+    }
+  },
+  {
+    "id": "refactoring-move",
+    "fixture": "assets/move.sprite3",
+    "key": "t",
+    "variables": {
+      "得点": 10,
+      "取った数": 1,
+      "確認結果": "成功"
+    }
+  },
+  {
+    "id": "refactoring-steps",
+    "fixture": "assets/steps.sprite3",
+    "key": "t",
+    "variables": {
+      "得点": 10,
+      "確認結果": "成功"
+    }
+  }
+]

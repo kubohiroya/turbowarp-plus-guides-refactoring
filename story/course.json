@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "refactoring",
+  "title": "プラとモコのリファクタリング講座",
+  "summary": "外から見える動きを保ったまま、確かめ方を先に用意して、名前・かたまり・重複・持ち主を小さく整えます。",
+  "legacyName": "refactoring",
+  "extraSources": [],
+  "lessons": [
+    {
+      "id": "refactoring-baseline",
+      "unit": "baseline",
+      "file": "baseline.json",
+      "source": "lessons/refactoring-baseline.k4.yml",
+      "presentation": "lessons/refactoring-baseline.presentation.json"
+    },
+    {
+      "id": "refactoring-rename",
+      "unit": "rename",
+      "file": "rename.json",
+      "source": "lessons/refactoring-rename.k4.yml",
+      "presentation": "lessons/refactoring-rename.presentation.json"
+    },
+    {
+      "id": "refactoring-extract",
+      "unit": "extract",
+      "file": "extract.json",
+      "source": "lessons/refactoring-extract.k4.yml",
+      "presentation": "lessons/refactoring-extract.presentation.json"
+    },
+    {
+      "id": "refactoring-duplicate",
+      "unit": "duplicate",
+      "file": "duplicate.json",
+      "source": "lessons/refactoring-duplicate.k4.yml",
+      "presentation": "lessons/refactoring-duplicate.presentation.json"
+    },
+    {
+      "id": "refactoring-move",
+      "unit": "move",
+      "file": "move.json",
+      "source": "lessons/refactoring-move.k4.yml",
+      "presentation": "lessons/refactoring-move.presentation.json"
+    },
+    {
+      "id": "refactoring-steps",
+      "unit": "steps",
+      "file": "steps.json",
+      "source": "lessons/refactoring-steps.k4.yml",
+      "presentation": "lessons/refactoring-steps.presentation.json"
+    }
+  ]
+}

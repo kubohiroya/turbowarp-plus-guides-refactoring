@@ -1,0 +1,213 @@
+// SPDX-License-Identifier: MPL-2.0
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {readFile} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+import YAML from 'yaml';
+import {createHash} from 'node:crypto';
+import {unzipSync, strFromU8} from 'fflate';
+import {readCourse, lessonManifest, sectionIds, combineCourse} from '../scripts/lesson-dsl.ts';
+import {isolatePractice, lessonWorkspace} from '../scripts/build-dsl-lessons.ts';
+import {staleAppVersionLabels, withAppVersion} from '../scripts/app-version-labels.ts';
+const root = fileURLToPath(new URL('../', import.meta.url));
+const {course, lessons} = await readCourse(root);
+// Omit Space to inherit play/pause from the App. A null binding disables the shortcut.
+const navigation = {ArrowLeft: 'history.previousAction', ArrowRight: 'navigation.nextAction',
+            ArrowUp: 'history.previousScene', ArrowDown: 'navigation.nextScene'};
+const sha = (bytes: Uint8Array | string) => createHash('sha256').update(bytes).digest('hex');
+const readJSON = async (file: string) => JSON.parse(await readFile(path.join(root, file), 'utf8'));
+
+test('both indexes present the same GIFs and captions as the help dialog', async () => {
+    const items = (await readJSON('docs/talk-lessons/index.json')).lessons;
+    const units = await Promise.all(items.map((item: any) => readJSON('docs/talk-lessons/' + item.file)));
+    for (const prefix of ['talk-lessons/', '']) {
+        const file = prefix ? 'docs/index.html' : 'docs/talk-lessons/index.html';
+        const html = await readFile(path.join(root, file), 'utf8');
+        const data = JSON.parse(html.match(/<script type="application\/json">(.+?)<\/script>/)![1]!);
+        assert.equal(data.length, units.length);
+        assert.doesNotMatch(html, /di-play|di-bar|di-cycle|data-frame=|GIF保存/);
+        const launches = Array.from(html.matchAll(/class="di-unit" href="([^"]+)"/g), m => m[1].replaceAll('&amp;', '&'));
+        for (const [i, unit] of units.entries()) {
+            const anchor = '#chapter-' + String(i + 1).padStart(2, '0');
+            assert.ok(html.includes('class="di-details" href="' + (prefix ? prefix + 'index.html' : '') + anchor + '"'));
+            const url = new URL(launches[i]);
+            assert.equal(url.pathname, '/turbowarp-plus-editor/editor.html');
+            assert.equal(url.searchParams.get('autoplay'), '1');
+            assert.equal(url.searchParams.get('project_url'),
+                'https://kubohiroya.github.io/turbowarp-plus-guides-' + course.id + '/work/' + items[i].id + '-4.0.sb3');
+            assert.deepEqual(data[i], unit.diagrams.map((d: any) => ({
+                ...d, src: prefix + d.src
+            })));
+        }
+    }
+});
+
+test('all unit conversations are generated from the editable DSL', async () => {
+    assert.equal(lessons.length, course.id === 'intro' ? 56 : 6);
+    const page = await readFile(path.join(root, 'docs/talk-lessons/index.html'), 'utf8');
+    assert.doesNotMatch(page, /twPlusStandardLayout/);
+    assert.equal(page.match(/autoplay=1&amp;screen=editor&amp;project_url=/g)?.length, lessons.length * 2);
+    for (const {entry, document, manifest} of lessons) {
+        const {diagrams, ...conversation} = await readJSON('docs/talk-lessons/' + entry.file);
+        assert.deepEqual(conversation, manifest);
+        assert.deepEqual(diagrams.map((d: any) => d.category), ['仕組み', '用語', 'Plus Editorの操作', 'FAQ']);
+        for (const [mode, diagram] of diagrams.entries()) {
+            assert.equal(diagram.src, 'assets/diagram-' + entry.id + '-' + mode + '.gif');
+            assert.equal(diagram.captions.length, 3);
+            assert.ok(diagram.title && diagram.description && diagram.captions.every((line: string) => line.trim()));
+        }
+        assert.deepEqual(document.controls.keymaps.tutorial, navigation);
+        assert.deepEqual(Object.keys(document.actors), ['Pura', 'Moko', 'Heading']);
+        for (const id of sectionIds) {
+            const actions = document.scenes[id];
+            assert.deepEqual(actions[1]['Pura.show'], {skin: 'PuraExplain', x: -85, y: -95, scale: 22});
+            assert.deepEqual(actions[2]['Moko.show'], {skin: 'MokoThink', x: 85, y: -95, scale: 22});
+            assert.ok(actions.filter((a: any) => a['Pura.show'] || a['Moko.show']).length === 2);
+            assert.equal(actions[0].stage, 'board');
+            const heading = actions.find((a: any) => a['Heading.setText'])['Heading.setText'];
+            assert.deepEqual(heading.text.interpolate.join[1].join[1], {variable: id + '_title'});
+        }
+    }
+});
+
+test('authors can insert and edit a speech without a duplicate conversation source', () => {
+    const lesson = lessons[0], document = structuredClone(lesson.document);
+    document.scenes.motivation.splice(6, 0, {'Moko.say': {stableId: 'new-question', text: '別の方法も試せる？', styles: ['moko'], waitFor: 'advance'}});
+    const manifest = lessonManifest(document, lesson.presentation);
+    assert.equal(manifest.sections[0].steps[1].text, '別の方法も試せる？');
+    assert.deepEqual(manifest.sections[0].steps[1].placement, lesson.presentation.placement);
+    document.scenes.motivation[6]['Moko.say'].text = '自分で編集した質問だよ。';
+    assert.equal(lessonManifest(document, lesson.presentation).sections[0].steps[1].text, '自分で編集した質問だよ。');
+});
+
+test('each speaker keeps its own bubble colour', () => {
+    for (const {document} of lessons) {
+        assert.deepEqual(document.bubbleStyles, {pura: {fillColor: '#cfe2ff'}, moko: {fillColor: '#d3f1c8'}});
+    }
+    const lesson = lessons[0], document = structuredClone(lesson.document);
+    document.scenes.motivation.splice(6, 0, {'Pura.say': {stableId: 'uncoloured', text: '色がないよ。', waitFor: 'advance'}});
+    assert.throws(() => lessonManifest(document, lesson.presentation), /needs styles: \[pura\]/);
+});
+
+test('broken transitions, duplicate speech IDs and removed operation waits are rejected', () => {
+    const lesson = lessons[0], transition = structuredClone(lesson.document), duplicate = structuredClone(lesson.document);
+    transition.scenes.motivation.pop();
+    assert.throws(() => lessonManifest(transition, lesson.presentation), /missing section transition/);
+    duplicate.scenes.motivation.splice(6, 0, duplicate.scenes.motivation[5]);
+    assert.throws(() => lessonManifest(duplicate, lesson.presentation), /Duplicate utterance/);
+    for (const lesson of lessons.filter(l => Object.keys(l.presentation.operationWaits).length)) {
+        const document = structuredClone(lesson.document);
+        for (const id of sectionIds) document.scenes[id] = document.scenes[id].filter((a: any) => !a.broadcastMessageAndWait);
+        assert.throws(() => lessonManifest(document, lesson.presentation), /Lost real operation wait/);
+    }
+});
+
+test('the whole course preserves every scene and connects units in order', () => {
+    const {document, waits} = combineCourse(course, lessons);
+    assert.equal(Object.keys(document.scenes).length, lessons.length * 4);
+    for (const [i, lesson] of lessons.entries()) {
+        const last = document.scenes[lesson.entry.id + '__more'].at(-1);
+        if (i < lessons.length - 1) assert.equal(last.goto, lessons[i + 1].entry.id + '__motivation');
+        else assert.ok(!last.goto);
+    }
+    const heading = document.scenes[lessons[0].entry.id + '__feature'].find((a: any) => a['Heading.setText'])['Heading.setText'];
+    assert.equal(heading.text, `${lessons[0].document.variables.title}\n2 ${lessons[0].document.variables.feature_title}`);
+    assert.equal(Object.keys(waits).length, lessons.reduce((sum, l) => sum + Object.keys(l.presentation.operationWaits).length, 0));
+});
+
+test('shared practice blocks and broadcast receivers retain matching references after isolation', () => {
+    const fixture = {blocks: {hat: {next: 'send', fields: {BROADCAST_OPTION: ['go', 'msg']}},
+        send: {parent: 'hat', inputs: {BROADCAST_INPUT: [1, [11, 'go', 'msg']]}}},
+        broadcasts: {msg: 'go'}, variables: {score: ['得点', 0]}, lists: {}, comments: {}};
+    const first = isolatePractice(fixture, 'first:'), second = isolatePractice(fixture, 'second:');
+    assert.equal(first.blocks['first:hat'].next, 'first:send');
+    assert.deepEqual(first.blocks['first:hat'].fields.BROADCAST_OPTION, ['first:go', 'first:msg']);
+    assert.deepEqual(first.blocks['first:send'].inputs.BROADCAST_INPUT[1], [11, 'first:go', 'first:msg']);
+    assert.equal(first.broadcasts['first:msg'], 'first:go');
+    assert.notEqual(first.broadcasts['first:msg'], second.broadcasts['second:msg']);
+    assert.equal(fixture.blocks.hat.next, 'send');
+});
+
+test('every SB3 starts on practice blocks beside the stage and keeps its editable source', async () => {
+    const build = await readJSON('docs/work/dsl-build-manifest.json');
+    assert.equal(build.artifacts.length, lessons.length + 1);
+    for (const artifact of build.artifacts) {
+        const source = await readFile(path.join(root, artifact.source), 'utf8');
+        const bytes = await readFile(path.join(root, 'docs/work', artifact.filename));
+        assert.equal(sha(bytes), artifact.sha256); assert.equal(bytes.length, artifact.bytes);
+        assert.equal(sha(source), artifact.sourceSha256);
+        const files = unzipSync(bytes), project = JSON.parse(strFromU8(files['project.json']));
+        const component = project.extensionStorage.kubohiroyakamishibai4.components.kubohiroyakamishibairuntime4;
+        const sourceName = path.basename(artifact.source);
+        assert.equal(component.application.startup, 'story');
+        assert.equal(component.artifact.controlProfile, 'tutorial');
+        assert.equal(component.artifact.historyNavigationEnabled, true);
+        assert.deepEqual(component.artifact.resolvedKeymap, navigation);
+        assert.deepEqual(YAML.parse(component.source.text).controls.keymaps.tutorial, navigation);
+        const board = project.targets[0].costumes.find((costume: any) => costume.name === 'board');
+        assert.match(strFromU8(files[board.md5ext]), /ステージをクリックして進む　Space で一時停止・再生/);
+        assert.equal(component.sourceDocuments.entryPath, sourceName);
+        assert.equal(component.sourceDocuments.files[sourceName].source, source);
+        const author = YAML.parse(source);
+        assert.equal(author.stage.mode, 'short');
+        assert.equal(author.presentation.layout, 'chat');
+        const marker = ' // _twconfig_';
+        const config = Object.values(project.targets[0].comments).flatMap((comment: any) =>
+            comment.text.split('\n')).find(line => line.endsWith(marker));
+        assert.ok(config, artifact.filename);
+        const options = JSON.parse(config.slice(0, -marker.length));
+        assert.deepEqual(options.plusStage, {backdrop: 'original', ...author.stage});
+        assert.deepEqual(options.plusPresentation, {layout: 'chat', history: true, chatTitle: 'プラとモコ',
+            speakers: [{target: 'Pura', name: 'プラ', side: 'left'}, {target: 'Moko', name: 'モコ', side: 'right'}]});
+        assert.deepEqual(project.targets.map((t: any) => t.name), artifact.targets);
+        assert.ok(!project.targets.some((t: any) => /LibrarySlot|AdvanceCue|Answer[AB]|^Unit\d+$/.test(t.name)));
+        assert.deepEqual(project.targets[0].costumes.map((c: any) => c.name).filter((n: string) => n !== 'Backdrop'), ['board']);
+        for (const actor of ['Pura', 'Moko', 'Heading']) {
+            const target = project.targets.find((t: any) => t.name === actor);
+            assert.ok(target); assert.deepEqual(target.blocks, {});
+        }
+        const workspace = JSON.parse(strFromU8(files['tw-plus/workspace.json']));
+        const combined = artifact.filename === course.legacyName + '-4.0.sb3';
+        assert.deepEqual(workspace, lessonWorkspace(project, 'kamishibai-dsl4', 'file:' + sourceName, project.targets[1].name, combined));
+        for (const sprite of project.targets.slice(1, combined ? lessons.length + 1 : 2)) {
+            const receivers = Object.values(sprite.blocks).filter((b: any) => b.opcode === 'event_whenbroadcastreceived');
+            // Each unit has one to three receivers; all of them stay in the right-hand column.
+            assert.ok(receivers.length >= 1 && receivers.length <= 3, sprite.name);
+            assert.ok(receivers.every((b: any) => b.x === (combined ? 510 : 420)), sprite.name);
+            assert.deepEqual(Object.values(sprite.comments).map((c: any) => c.x), [combined ? 503 : 413]);
+        }
+        const layout = workspace.slices.workspace;
+        const [code, stageView] = layout.grid.root.data.map((leaf: any) => leaf.data);
+        assert.equal(layout.activeGroup, code.id);
+        assert.deepEqual(code.views, ['lesson-source', 'lesson-practice']);
+        assert.equal(code.activeView, 'lesson-practice', artifact.filename);
+        assert.equal(layout.editingView, code.activeView);
+        assert.deepEqual(layout.panels[code.activeView], {
+            kind: 'sprite', name: project.targets[1].name, stage: false, section: 0,
+            pane: {code: {scale: combined ? 0.55 : 0.675, x: 0, y: 50}}
+        });
+        assert.ok(Object.values(project.targets[1].blocks).some((block: any) => block.topLevel));
+        assert.equal(stageView.activeView, 'tw-plus-stage-display');
+        const stage = project.targets[0];
+        assert.equal(stage.blocks.titleFlagShow.opcode, 'kubohiroyakamishibai4_kubohiroyakamishibairuntime4__startStory');
+        const waits = Object.values(stage.blocks).filter((b: any) => b.opcode === 'kubohiroyaeditorguide_showAndWait');
+        assert.equal(waits.length, artifact.operationWaits);
+        for (const wait of waits as any[]) assert.ok(['click', 'event:workspace.changed'].includes(wait.inputs.ACTION[1][1]));
+        assert.equal(project.extensionURLs?.kubohiroyakamishibai4, undefined);
+        const url = `https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@${build.app.version}/dist/builder/generated/dsl4-playback-runtime-extension.js`;
+        assert.equal(build.app.runtimeUrl, url);
+        assert.deepEqual(project.turboWarpPlus.extensions, [{id: 'kubohiroyakamishibai4',
+            source: {type: 'remote-cacheable', url}, execution: 'unsandboxed', sha256: build.app.runtimeSha256}]);
+        for (const target of project.targets) for (const asset of [...target.costumes, ...target.sounds]) assert.ok(files[asset.md5ext]);
+    }
+});
+
+test('pages name the App release the SB3 is built from', async () => {
+    assert.deepEqual(await staleAppVersionLabels(root), [], 'run npm run build to update the App version labels');
+    const {version} = await readJSON('app-release.json');
+    assert.equal(
+        withAppVersion('[Kamishibai App 4.0.39](https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.39) · Kamishibai App 4.0.0-rc.12', version),
+        `[Kamishibai App ${version}](https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v${version}) · Kamishibai App ${version}`,
+    );
+});

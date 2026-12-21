@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "id": "refactoring-rename",
+  "sprite": "assets/rename.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "title": "リファクタリング：名前で意図を伝える",
+  "summary": "名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直せます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "変数の「a」と「n」、メッセージの「m1」が何なのか、作った私でも忘れちゃった。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "名前を分かりやすくしたいけれど、得点の計算は変えたくない、ということかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "うん。名前だけを直して、星を取ったら10点のままにしたい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直せます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "新しく「得点」という変数を作って、ブロックを一つずつ入れ替えればいいかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "作り直すと、入れ替え忘れたブロックが古い変数を使い続けるよ。名前の変更機能なら、その変数を使うすべてのブロックの表示が一緒に変わる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "pura",
+          "text": "メッセージも、メッセージパネルの▼から名前を変更できる。送る側と受け取る側の両方が新しい名前になるよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「名前で意図を伝える」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、変数「a」「n」とメッセージ「m1」を使う。まずTのかたまりをクリックし、成功になることを確かめよう。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-rename"
+            },
+            {
+              "label": "機能ガイド：変数の一覧",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#variable-pane"
+            },
+            {
+              "label": "機能ガイド：メッセージ",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#messages"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選び、「星を取った」にするね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "変数の名前を直したいとき、使うのはどちら？\nA：名前の変更機能で、今の変数の名前を変える\nB：新しい変数を作り、ブロックを一つずつ置き換える\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "A。名前の変更機能なら、その変数を使うブロックがすべて新しい名前を表示する。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "名前は、中身が何を表すかで付けよう。「得点2」のように順番だけを表す名前では、意図が伝わりにくい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "同じ名前の変数がすでにあると、統合の確認画面が出る。統合は値を一つ捨てる別の変更だから、内容を読んでから選ぶね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "名前は変更機能で直すね。\n使っているブロックをまとめて直せば、意図が伝わる名前にできる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-rename"
+            },
+            {
+              "label": "機能ガイド：変数の一覧",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#variable-pane"
+            },
+            {
+              "label": "機能ガイド：メッセージ",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#messages"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "title": "名前で意図を伝える",
+      "description": "名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直せます。",
+      "src": "assets/diagram-refactoring-rename-0.gif",
+      "captions": [
+        "役割の分からない名前を見つける",
+        "名前の変更機能で直す",
+        "使う側も新しい名前になる"
+      ]
+    },
+    {
+      "category": "用語",
+      "title": "名前の変更",
+      "description": "変数やメッセージの名前を使う場所ごと変える操作。aを得点、m1を星を取ったにする。",
+      "src": "assets/diagram-refactoring-rename-1.gif",
+      "captions": [
+        "名前の変更とは？",
+        "変数やメッセージの名前を使う場所ごと変える操作",
+        "aを得点、m1を星を取ったにする"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "title": "名前で意図を伝える（操作手順）",
+      "description": "変数aとnの名前を変える → メッセージm1の名前を変える → 送る側と受け取る側を見てTを実行する",
+      "src": "assets/diagram-refactoring-rename-2.gif",
+      "captions": [
+        "変数aとnの名前を変える",
+        "メッセージm1の名前を変える",
+        "送る側と受け取る側を見てTを実行する"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "title": "新しい変数を作ればいい？",
+      "description": "置き換え忘れたブロックが古い変数を使う。名前の変更機能で直そう。",
+      "src": "assets/diagram-refactoring-rename-3.gif",
+      "captions": [
+        "新しい変数を作ればいい？",
+        "置き換え忘れたブロックが古い変数を使う",
+        "名前の変更機能で直そう"
+      ]
+    }
+  ]
+}

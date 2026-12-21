@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "id": "refactoring-duplicate",
+  "sprite": "assets/duplicate.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "title": "リファクタリング：まとめる重複・残す重複",
+  "summary": "重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "三つとも同じルールで動いているのか、形が似ているだけなのか、先に見分けたいかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "うん。まとめても、得点と残り時間の結果は変えたくない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "似ているなら、三つとも一つにまとめるのがいちばんだよね？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "星はどちらも「1個で10点」という同じルールだね。時計は残り時間を増やす別のルールで、たまたま形が似ているだけだよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "pura",
+          "text": "同じルールの重複をまとめれば、点数を変えるとき一か所で済む。違うルールまでまとめると、片方だけ変えたいときに困るよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「まとめる重複・残す重複」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変える。まずTのかたまりをクリックし、成功を確かめよう。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-duplicate"
+            },
+            {
+              "label": "機能ガイド：重複コードの検索",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/blocks/#duplicate-code"
+            },
+            {
+              "label": "機能ガイド：ハットと関数",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#functions"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索しよう。似た処理の候補が並ぶよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "候補を一つずつ開いて読むね。金と銀の星は同じルール、時計は別のルールだと分かった。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "時計の受信処理はそのまま残したよ。Tを実行すると成功のまま。重複コードの検索をもう一度実行して、残った候補も読み直すね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "時計の受信処理は、星の定義にまとめる？\nA：形がそっくりなので、まとめる\nB：変わる理由が違うので、別のまま残す\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "B。形が同じでも、変わる理由が違う処理は分けておくほうが直しやすい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "まとめた定義に「もし」や入力が増え続けるなら、違う仕事を混ぜていないか見直そう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "この単元は、まとめる前の作品から始まる。重複コードの検索の結果は作品によって変わるから、自分で読んで決めるね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "同じルールの重複だけをまとめるね。\n形ではなく、変わる理由が同じかどうかで決められる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-duplicate"
+            },
+            {
+              "label": "機能ガイド：重複コードの検索",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/blocks/#duplicate-code"
+            },
+            {
+              "label": "機能ガイド：ハットと関数",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#functions"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "title": "まとめる重複・残す重複",
+      "description": "重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。",
+      "src": "assets/diagram-refactoring-duplicate-0.gif",
+      "captions": [
+        "似た処理を三つ見つける",
+        "金と銀は同じルール、時計は別",
+        "同じルールだけを定義にまとめる"
+      ]
+    },
+    {
+      "category": "用語",
+      "title": "重複",
+      "description": "同じ知識やルールが複数の場所にあること。星1個で10点が金と銀にある。",
+      "src": "assets/diagram-refactoring-duplicate-1.gif",
+      "captions": [
+        "重複とは？",
+        "同じ知識やルールが複数の場所にあること",
+        "星1個で10点が金と銀にある"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "title": "まとめる重複・残す重複（操作手順）",
+      "description": "重複コードの検索で候補を出す → 候補を開いてルールを読み分ける → 星の二つだけを呼び出しにしてTを実行する",
+      "src": "assets/diagram-refactoring-duplicate-2.gif",
+      "captions": [
+        "重複コードの検索で候補を出す",
+        "候補を開いてルールを読み分ける",
+        "星の二つだけを呼び出しにしてTを実行する"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "title": "似ていれば全部まとめる？",
+      "description": "変わる理由が違うと片方だけ直せなくなる。時計は別のまま残そう。",
+      "src": "assets/diagram-refactoring-duplicate-3.gif",
+      "captions": [
+        "似ていれば全部まとめる？",
+        "変わる理由が違うと片方だけ直せなくなる",
+        "時計は別のまま残そう"
+      ]
+    }
+  ]
+}

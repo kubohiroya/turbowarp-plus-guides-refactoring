@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "id": "refactoring-extract",
+  "sprite": "assets/extract.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "title": "リファクタリング：かたまりを取り出す",
+  "summary": "まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。",
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "「遊ぶ」の受信処理が長くて、どこで星を取っているのか分かりにくいの。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "星を1個取るときの手順を一つにまとめて、名前を付けたいということかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "うん。得点に10を足して、残りを1減らす。この2つをひとかたまりにしたい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "長いスクリプトは、とにかく短く切ればいいんだよね？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "短くするのが目的じゃないよ。一言で名前を言える仕事を、ブロック定義に取り出すんだ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "pura",
+          "text": "取り出したら呼び出しに置き換えて、Tで確かめる。ハット・関数一覧では「2か所で使用」のように、使われている数も見られるよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「かたまりを取り出す」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「遊ぶ」の受信処理が得点と残りを変える。まずTのかたまりをクリックし、成功を確かめよう。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-extract"
+            },
+            {
+              "label": "機能ガイド：ハットと関数",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#functions"
+            },
+            {
+              "label": "機能ガイド：呼び出し関係",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#call-graph"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "「ブロック定義」で「星を1個取る」を作ろう。入力は付けず、「画面を再描画せずに実行する」も選ばないよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "残ったもう一組をパレットへ戻して消し、受信処理の最後に「星を1個取る」を2つつなごう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "ブロック定義に取り出すのはどちら？\nA：一言で名前を言える、まとまった仕事\nB：長くなった場所を、ちょうど半分で切ったもの\n自分の答えを考えてから、ステージをクリックして説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "A。名前で仕事が伝わると、呼び出す側を読むだけで流れが分かる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "取り出したブロックが、ほかの場所の値に頼っていないか確かめよう。必要な値を入力として渡すと、定義だけを読んでも分かる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "この単元は、取り出す前の作品から始まる。前の単元で作った定義はないから、ここで新しく作るね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "名前を言える仕事を取り出すね。\n取り出したあとも、同じ確かめ方で結果を比べられる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-extract"
+            },
+            {
+              "label": "機能ガイド：ハットと関数",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#functions"
+            },
+            {
+              "label": "機能ガイド：呼び出し関係",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#call-graph"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "category": "仕組み",
+      "title": "かたまりを取り出す",
+      "description": "まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。",
+      "src": "assets/diagram-refactoring-extract-0.gif",
+      "captions": [
+        "同じ組が二度出てくる",
+        "星1個の仕事を定義に取り出す",
+        "呼び出しに置き換えて結果を比べる"
+      ]
+    },
+    {
+      "category": "用語",
+      "title": "ブロック定義",
+      "description": "手順に名前を付けて呼び出せるようにしたもの。得点を足し残りを減らす組をまとめる。",
+      "src": "assets/diagram-refactoring-extract-1.gif",
+      "captions": [
+        "ブロック定義とは？",
+        "手順に名前を付けて呼び出せるようにしたもの",
+        "得点を足し残りを減らす組をまとめる"
+      ]
+    },
+    {
+      "category": "Plus Editorの操作",
+      "title": "かたまりを取り出す（操作手順）",
+      "description": "星を1個取るを定義する → 得点と残りの組を定義の下へ移す → 呼び出しを2つつなぎTを実行する",
+      "src": "assets/diagram-refactoring-extract-2.gif",
+      "captions": [
+        "星を1個取るを定義する",
+        "得点と残りの組を定義の下へ移す",
+        "呼び出しを2つつなぎTを実行する"
+      ]
+    },
+    {
+      "category": "FAQ",
+      "title": "半分に切ってもいい？",
+      "description": "名前を言えない分け方は読みにくい。一言で言える仕事を取り出そう。",
+      "src": "assets/diagram-refactoring-extract-3.gif",
+      "captions": [
+        "半分に切ってもいい？",
+        "名前を言えない分け方は読みにくい",
+        "一言で言える仕事を取り出そう"
+      ]
+    }
+  ]
+}

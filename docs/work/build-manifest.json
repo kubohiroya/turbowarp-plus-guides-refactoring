@@ -1,0 +1,189 @@
+{
+  "formatVersion": 1,
+  "title": "プラとモコのリファクタリング講座",
+  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "app": {
+    "formatVersion": 1,
+    "repository": "kubohiroya/turbowarp-kamishibai-app",
+    "version": "4.0.114",
+    "tag": "v4.0.114",
+    "commit": "b01c06da16d9b6d5db8415a7c4f1142a876b5ee5",
+    "publishedAt": "2026-12-21T02:12:04Z",
+    "sourceIdentity": "sha256:5b7b1d4c55e05ab98e6d6db5cc38d716c1f80b582e6e5d399c801afef0086b4c",
+    "artifact": {
+      "filename": "kamishibai-4.0.114.sb3",
+      "sha256": "89eb3b07edd4a140c96c69fb96b4d5990c4dd008d72014c760ef3fa058c59a54",
+      "size": 1790754,
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.114/kamishibai-4.0.114.sb3"
+    }
+  },
+  "runtime": {
+    "version": "4.0.114",
+    "baseSha256": "89eb3b07edd4a140c96c69fb96b4d5990c4dd008d72014c760ef3fa058c59a54",
+    "runtimeSha256": "65302936777d5cea8e721788fdb7adb20da4f1424281d5147111284c03199801",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.114/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "sources": {
+    "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
+    "scripts/kamishibai-loader.ts": "779d7308f028f49beef6f6dde9198f88c717cabd03559b99f68e58c868f502d4",
+    "scripts/build-dsl-lessons.ts": "ecc80451773fb99cfe37d145614ce7bf5419d67f12c5965e6e4ba26805647002",
+    "scripts/lesson-dsl.ts": "3fa63da96b8fc97692d6978891d200fde74a38b34f1b038faa642dc425a24f1b",
+    "story/course.json": "eb5164dda235e55ee57ee600e1dacd4db3365cef442a756618a8fb97b0147931",
+    "story/lessons/refactoring-baseline.k4.yml": "deab1188ba36a0e7f8cde8531518f6a076d968d307fb16bb330cda9e575167d8",
+    "story/lessons/refactoring-rename.k4.yml": "b024f92d0cede5bd4d333b6418e4ffaeb7de700390c5860766e1945c68f123e4",
+    "story/lessons/refactoring-extract.k4.yml": "30906724d71166abdae25859fdcd14176f179573cad1ebbcedd746185daf0698",
+    "story/lessons/refactoring-duplicate.k4.yml": "b159e9d587546648311d1fc7a07f8fc3a63da3541666a82b78b0c08b096d2ec3",
+    "story/lessons/refactoring-move.k4.yml": "90a36f7a332cef9807351faadd0fd73314651cecb7a50ea57586b222b87de531",
+    "story/lessons/refactoring-steps.k4.yml": "74f0257d714343858df8f7a9daf2b3be592056a4582976222412aff2cae38f19",
+    "story/refactoring.k4.yml": "8644e474fd720fc9aab0cfafa597c192d37c65a8134fc76cf326b2b4bc5931a0"
+  },
+  "artifact": {
+    "filename": "refactoring-4.0.sb3",
+    "bytes": 306837,
+    "sha256": "ef82264bd649cdbed88a0518127b66804656144a1591585659d211b97dd86d64",
+    "source": "story/refactoring.k4.yml",
+    "sourceSha256": "8644e474fd720fc9aab0cfafa597c192d37c65a8134fc76cf326b2b4bc5931a0",
+    "sections": 24,
+    "speeches": 109,
+    "targets": [
+      "Stage",
+      "講座：先に確かめ方を用意する",
+      "講座：名前で意図を伝える",
+      "講座：かたまりを取り出す",
+      "講座：まとめる重複・残す重複",
+      "講座：持ち主へ移す",
+      "講座：小さく記録して進める",
+      "Pura",
+      "Moko",
+      "Heading"
+    ],
+    "operationWaits": 1
+  },
+  "artifacts": [
+    {
+      "filename": "refactoring-baseline-4.0.sb3",
+      "bytes": 271151,
+      "sha256": "c27e75837998cb4241f66da1404dfaf478e7ec3145eae1ebb0fd75f57d6bf00e",
+      "source": "story/lessons/refactoring-baseline.k4.yml",
+      "sourceSha256": "deab1188ba36a0e7f8cde8531518f6a076d968d307fb16bb330cda9e575167d8",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：先に確かめ方を用意する",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "refactoring-rename-4.0.sb3",
+      "bytes": 271265,
+      "sha256": "ba7af565efd07ea586f342b2cce9a52054d62cec27b547161a0513edf054c012",
+      "source": "story/lessons/refactoring-rename.k4.yml",
+      "sourceSha256": "b024f92d0cede5bd4d333b6418e4ffaeb7de700390c5860766e1945c68f123e4",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：名前で意図を伝える",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "refactoring-extract-4.0.sb3",
+      "bytes": 271390,
+      "sha256": "21d3a3a6d5ba2685ea3dd3a634877675f69b7b24f544734b3016493da32b739e",
+      "source": "story/lessons/refactoring-extract.k4.yml",
+      "sourceSha256": "30906724d71166abdae25859fdcd14176f179573cad1ebbcedd746185daf0698",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：かたまりを取り出す",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "refactoring-duplicate-4.0.sb3",
+      "bytes": 271646,
+      "sha256": "fa7e06ddc68a94aa5ffd629b88268a0f5be7a3b2a8f04f011c93480e9597e0af",
+      "source": "story/lessons/refactoring-duplicate.k4.yml",
+      "sourceSha256": "b159e9d587546648311d1fc7a07f8fc3a63da3541666a82b78b0c08b096d2ec3",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：まとめる重複・残す重複",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "refactoring-move-4.0.sb3",
+      "bytes": 271272,
+      "sha256": "309d93699a2360c12b76448584e31be0f8706444eea2a5ef78544686d892ab18",
+      "source": "story/lessons/refactoring-move.k4.yml",
+      "sourceSha256": "90a36f7a332cef9807351faadd0fd73314651cecb7a50ea57586b222b87de531",
+      "sections": 4,
+      "speeches": 18,
+      "targets": [
+        "Stage",
+        "講座：持ち主へ移す",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "refactoring-steps-4.0.sb3",
+      "bytes": 271868,
+      "sha256": "b224e95a9e77a63330a441b6a7beeb9f33f56a6c510bad11107975b4dd3a4c06",
+      "source": "story/lessons/refactoring-steps.k4.yml",
+      "sourceSha256": "74f0257d714343858df8f7a9daf2b3be592056a4582976222412aff2cae38f19",
+      "sections": 4,
+      "speeches": 19,
+      "targets": [
+        "Stage",
+        "講座：小さく記録して進める",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 1
+    },
+    {
+      "filename": "refactoring-4.0.sb3",
+      "bytes": 306837,
+      "sha256": "ef82264bd649cdbed88a0518127b66804656144a1591585659d211b97dd86d64",
+      "source": "story/refactoring.k4.yml",
+      "sourceSha256": "8644e474fd720fc9aab0cfafa597c192d37c65a8134fc76cf326b2b4bc5931a0",
+      "sections": 24,
+      "speeches": 109,
+      "targets": [
+        "Stage",
+        "講座：先に確かめ方を用意する",
+        "講座：名前で意図を伝える",
+        "講座：かたまりを取り出す",
+        "講座：まとめる重複・残す重複",
+        "講座：持ち主へ移す",
+        "講座：小さく記録して進める",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 1
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+# ステージをクリックして進みます。Space で一時停止・再生します。操作の指示が出たら、その操作を行ってください。
+
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: プラとモコ
+  speakers:
+    Pura: {name: プラ, side: left}
+    Moko: {name: モコ, side: right}
+variables:
+  title: リファクタリング：まとめる重複・残す重複
+  summary: 重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    # 1 動機
+    - stage: board
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
+    - Moko.say:
+        styles: [moko]
+        stableId: want
+        text: 金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        stableId: clarify
+        text: 三つとも同じルールで動いているのか、形が似ているだけなのか、先に見分けたいかな？
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        stableId: answer
+        text: うん。まとめても、得点と残り時間の結果は変えたくない。
+        waitFor: advance
+    - goto: feature
+  feature:
+    # 2 機能
+    - stage: board
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
+    - Pura.say:
+        styles: [pura]
+        stableId: capability
+        text: 重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        stableId: feature-0
+        text: 似ているなら、三つとも一つにまとめるのがいちばんだよね？
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        stableId: feature-1
+        text: 星はどちらも「1個で10点」という同じルールだね。時計は残り時間を増やす別のルールで、たまたま形が似ているだけだよ。
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        stableId: feature-2
+        text: 同じルールの重複をまとめれば、点数を変えるとき一か所で済む。違うルールまでまとめると、片方だけ変えたいときに困るよ。
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        stableId: how
+        text: 「まとめる重複・残す重複」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: practice
+  practice:
+    # 3 使い方
+    - stage: board
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
+    - Pura.say:
+        styles: [pura]
+        stableId: prepare
+        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変える。まずTのかたまりをクリックし、成功を確かめよう。
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        stableId: practice-0
+        text: 「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索しよう。似た処理の候補が並ぶよ。
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        stableId: practice-1
+        text: 候補を一つずつ開いて読むね。金と銀の星は同じルール、時計は別のルールだと分かった。
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        stableId: practice-2
+        text: 「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        stableId: practice-3
+        text: 時計の受信処理はそのまま残したよ。Tを実行すると成功のまま。重複コードの検索をもう一度実行して、残った候補も読み直すね。
+        waitFor: advance
+    - goto: more
+  more:
+    # 4 補足
+    - stage: board
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
+    - Pura.say:
+        styles: [pura]
+        stableId: question
+        text: |-
+          時計の受信処理は、星の定義にまとめる？
+          A：形がそっくりなので、まとめる
+          B：変わる理由が違うので、別のまま残す
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        stableId: explanation
+        text: B。形が同じでも、変わる理由が違う処理は分けておくほうが直しやすい。
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        stableId: caution-0
+        text: まとめた定義に「もし」や入力が増え続けるなら、違う仕事を混ぜていないか見直そう。
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        stableId: caution-1
+        text: この単元は、まとめる前の作品から始まる。重複コードの検索の結果は作品によって変わるから、自分で読んで決めるね。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles: [moko]
+        stableId: takeaway
+        text: |-
+          同じルールの重複だけをまとめるね。
+          形ではなく、変わる理由が同じかどうかで決められる。
+        waitFor: advance
+bubbleStyles:
+  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+  pura: { fillColor: '#cfe2ff' }
+  moko: { fillColor: '#d3f1c8' }
+textStyles:
+  # 上部の見出し。単元名と場面名は variables から表示します。
+  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+assets:
+  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+  board: { kind: backdrop, name: board }
+  Heading: { kind: costume, target: Heading, name: Heading }
+actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+cover: { backdrop: board }
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene
