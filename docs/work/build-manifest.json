@@ -27,7 +27,7 @@
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
     "scripts/kamishibai-loader.ts": "779d7308f028f49beef6f6dde9198f88c717cabd03559b99f68e58c868f502d4",
-    "scripts/build-dsl-lessons.ts": "6fc8d9121f33e2552dd3c8acfb2cb6c63f801477e906ec0b4d18a8f591ee4432",
+    "scripts/build-dsl-lessons.ts": "d5d424c03b65e25f2dbc552f6d6f9b8f82de68b59e03fa772bd0634301b09362",
     "scripts/lesson-dsl.ts": "00633205435308df70c51100877304ab77c9af14c586959eb8e82450975624b9",
     "story/course.json": "eb5164dda235e55ee57ee600e1dacd4db3365cef442a756618a8fb97b0147931",
     "story/lessons/refactoring-baseline.k4.yml": "31e84b5ee3fa5f341ab20d6f6d25b7fbe5590dc5cce5b2c467057662a1230b4c",
