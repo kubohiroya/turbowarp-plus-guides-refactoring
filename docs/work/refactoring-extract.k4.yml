@@ -31,17 +31,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
+        anchor: want
         text: 「遊ぶ」の受信処理が長くて、どこで星を取っているのか分かりにくいの。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 星を1個取るときの手順を一つにまとめて、名前を付けたいということかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: うん。得点に10を足して、残りを1減らす。この2つをひとかたまりにしたい。
         waitFor: advance
     - goto: feature
@@ -54,27 +54,27 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 長いスクリプトは、とにかく短く切ればいいんだよね？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text: 短くするのが目的じゃないよ。一言で名前を言える仕事を、ブロック定義に取り出すんだ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-2
+        anchor: feature-2
         text: 取り出したら呼び出しに置き換えて、Tで確かめる。ハット・関数一覧では「2か所で使用」のように、使われている数も見られるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「かたまりを取り出す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -87,27 +87,27 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「遊ぶ」の受信処理が得点と残りを変える。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         text: 「ブロック定義」で「星を1個取る」を作ろう。入力は付けず、「画面を再描画せずに実行する」も選ばないよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: 受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 残ったもう一組をパレットへ戻して消し、受信処理の最後に「星を1個取る」を2つつなごう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。
         waitFor: advance
     - goto: more
@@ -120,7 +120,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           ブロック定義に取り出すのはどちら？
           A：一言で名前を言える、まとまった仕事
@@ -129,23 +129,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: A。名前で仕事が伝わると、呼び出す側を読むだけで流れが分かる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 取り出したブロックが、ほかの場所の値に頼っていないか確かめよう。必要な値を入力として渡すと、定義だけを読んでも分かる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: この単元は、取り出す前の作品から始まる。前の単元で作った定義はないから、ここで新しく作るね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           名前を言える仕事を取り出すね。
           取り出したあとも、同じ確かめ方で結果を比べられる。

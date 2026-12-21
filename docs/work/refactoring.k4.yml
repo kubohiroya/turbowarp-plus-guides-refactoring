@@ -45,19 +45,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-baseline__want
+        anchor: refactoring-baseline__want
         text: 右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__clarify
+        anchor: refactoring-baseline__clarify
         text: 書き直したあとも、星を3個取ったら30点という結果は同じにしたいのかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-baseline__answer
+        anchor: refactoring-baseline__answer
         text: うん。書き方は変えても、得点はそのままにしたい。
         waitFor: advance
     - goto: refactoring-baseline__feature
@@ -86,31 +86,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__capability
+        anchor: refactoring-baseline__capability
         text: 変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-baseline__feature-0
+        anchor: refactoring-baseline__feature-0
         text: よし、さっそく書き直そう。動いたかどうかは、あとで見ればいいよね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__feature-1
+        anchor: refactoring-baseline__feature-1
         text: 先に確かめ方を決めておこう。書き直してから比べようとしても、元の結果を覚えていないことがあるよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__feature-2
+        anchor: refactoring-baseline__feature-2
         text: 外から見える動きを保ったまま、中の書き方を整えることをリファクタリングというよ。この練習では、Tのかたまりが得点30になるかを調べる確かめ方だよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-baseline__how
+        anchor: refactoring-baseline__how
         text: 「先に確かめ方を用意する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: refactoring-baseline__practice
@@ -139,31 +139,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__prepare
+        anchor: refactoring-baseline__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、Tのかたまりが整理の前後を比べる確かめ方になる。GとTのかたまりは、コード画面でクリックして実行しよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__practice-0
+        anchor: refactoring-baseline__practice-0
         text: まだ何も変えずに、Tのかたまりをクリックしよう。ステージに「成功」と出れば、今の動きを記録できたことになるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-baseline__practice-1
+        anchor: refactoring-baseline__practice-1
         text: 右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消すよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__practice-2
+        anchor: refactoring-baseline__practice-2
         text: もう一度Tを実行しよう。成功のままなら、得点30という動きは変わっていないよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-baseline__practice-3
+        anchor: refactoring-baseline__practice-3
         text: 試しに繰り返しを2回にしてTを実行すると、失敗になった。違いを見分けられると分かったから、3回に戻して成功を確かめるね。
         waitFor: advance
     - goto: refactoring-baseline__more
@@ -192,7 +192,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__question
+        anchor: refactoring-baseline__question
         text: |-
           この場面で、先にするのはどちら？
           A：書き直してから、動くか見てみる
@@ -202,26 +202,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__explanation
+        anchor: refactoring-baseline__explanation
         text: B。先に今の結果を記録しておけば、書き直したあとに同じかどうかを比べられる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-baseline__caution-0
+        anchor: refactoring-baseline__caution-0
         text: Tが成功しても、調べていないことまで同じとは限らない。何を確かめたのかを言えるようにしておこう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-baseline__caution-1
+        anchor: refactoring-baseline__caution-1
         text: この単元は、整理する前の作品から始まる。前の単元の変更を引き継いだと決めつけず、最初にTを実行して確かめる。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-baseline__takeaway
+        anchor: refactoring-baseline__takeaway
         text: |-
           整理する前に、確かめ方を決めるね。
           先に今の結果を記録すれば、整理の前後を比べられる。
@@ -252,19 +252,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-rename__want
+        anchor: refactoring-rename__want
         text: 変数の「a」と「n」、メッセージの「m1」が何なのか、作った私でも忘れちゃった。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__clarify
+        anchor: refactoring-rename__clarify
         text: 名前を分かりやすくしたいけれど、得点の計算は変えたくない、ということかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-rename__answer
+        anchor: refactoring-rename__answer
         text: うん。名前だけを直して、星を取ったら10点のままにしたい。
         waitFor: advance
     - goto: refactoring-rename__feature
@@ -293,31 +293,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__capability
+        anchor: refactoring-rename__capability
         text: 名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直せます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-rename__feature-0
+        anchor: refactoring-rename__feature-0
         text: 新しく「得点」という変数を作って、ブロックを一つずつ入れ替えればいいかな？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__feature-1
+        anchor: refactoring-rename__feature-1
         text: 作り直すと、入れ替え忘れたブロックが古い変数を使い続けるよ。名前の変更機能なら、その変数を使うすべてのブロックの表示が一緒に変わる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__feature-2
+        anchor: refactoring-rename__feature-2
         text: メッセージも、メッセージパネルの▼から名前を変更できる。送る側と受け取る側の両方が新しい名前になるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-rename__how
+        anchor: refactoring-rename__how
         text: 「名前で意図を伝える」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: refactoring-rename__practice
@@ -346,31 +346,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__prepare
+        anchor: refactoring-rename__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、変数「a」「n」とメッセージ「m1」を使う。まずTのかたまりをクリックし、成功になることを確かめよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__practice-0
+        anchor: refactoring-rename__practice-0
         text: パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-rename__practice-1
+        anchor: refactoring-rename__practice-1
         text: 「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選び、「星を取った」にするね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__practice-2
+        anchor: refactoring-rename__practice-2
         text: 受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-rename__practice-3
+        anchor: refactoring-rename__practice-3
         text: Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。
         waitFor: advance
     - goto: refactoring-rename__more
@@ -399,7 +399,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__question
+        anchor: refactoring-rename__question
         text: |-
           変数の名前を直したいとき、使うのはどちら？
           A：名前の変更機能で、今の変数の名前を変える
@@ -409,26 +409,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__explanation
+        anchor: refactoring-rename__explanation
         text: A。名前の変更機能なら、その変数を使うブロックがすべて新しい名前を表示する。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-rename__caution-0
+        anchor: refactoring-rename__caution-0
         text: 名前は、中身が何を表すかで付けよう。「得点2」のように順番だけを表す名前では、意図が伝わりにくい。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-rename__caution-1
+        anchor: refactoring-rename__caution-1
         text: 同じ名前の変数がすでにあると、統合の確認画面が出る。統合は値を一つ捨てる別の変更だから、内容を読んでから選ぶね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-rename__takeaway
+        anchor: refactoring-rename__takeaway
         text: |-
           名前は変更機能で直すね。
           使っているブロックをまとめて直せば、意図が伝わる名前にできる。
@@ -459,19 +459,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-extract__want
+        anchor: refactoring-extract__want
         text: 「遊ぶ」の受信処理が長くて、どこで星を取っているのか分かりにくいの。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__clarify
+        anchor: refactoring-extract__clarify
         text: 星を1個取るときの手順を一つにまとめて、名前を付けたいということかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-extract__answer
+        anchor: refactoring-extract__answer
         text: うん。得点に10を足して、残りを1減らす。この2つをひとかたまりにしたい。
         waitFor: advance
     - goto: refactoring-extract__feature
@@ -500,31 +500,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__capability
+        anchor: refactoring-extract__capability
         text: まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-extract__feature-0
+        anchor: refactoring-extract__feature-0
         text: 長いスクリプトは、とにかく短く切ればいいんだよね？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__feature-1
+        anchor: refactoring-extract__feature-1
         text: 短くするのが目的じゃないよ。一言で名前を言える仕事を、ブロック定義に取り出すんだ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__feature-2
+        anchor: refactoring-extract__feature-2
         text: 取り出したら呼び出しに置き換えて、Tで確かめる。ハット・関数一覧では「2か所で使用」のように、使われている数も見られるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-extract__how
+        anchor: refactoring-extract__how
         text: 「かたまりを取り出す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: refactoring-extract__practice
@@ -553,31 +553,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__prepare
+        anchor: refactoring-extract__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「遊ぶ」の受信処理が得点と残りを変える。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__practice-0
+        anchor: refactoring-extract__practice-0
         text: 「ブロック定義」で「星を1個取る」を作ろう。入力は付けず、「画面を再描画せずに実行する」も選ばないよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-extract__practice-1
+        anchor: refactoring-extract__practice-1
         text: 受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__practice-2
+        anchor: refactoring-extract__practice-2
         text: 残ったもう一組をパレットへ戻して消し、受信処理の最後に「星を1個取る」を2つつなごう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-extract__practice-3
+        anchor: refactoring-extract__practice-3
         text: Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。
         waitFor: advance
     - goto: refactoring-extract__more
@@ -606,7 +606,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__question
+        anchor: refactoring-extract__question
         text: |-
           ブロック定義に取り出すのはどちら？
           A：一言で名前を言える、まとまった仕事
@@ -616,26 +616,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__explanation
+        anchor: refactoring-extract__explanation
         text: A。名前で仕事が伝わると、呼び出す側を読むだけで流れが分かる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-extract__caution-0
+        anchor: refactoring-extract__caution-0
         text: 取り出したブロックが、ほかの場所の値に頼っていないか確かめよう。必要な値を入力として渡すと、定義だけを読んでも分かる。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-extract__caution-1
+        anchor: refactoring-extract__caution-1
         text: この単元は、取り出す前の作品から始まる。前の単元で作った定義はないから、ここで新しく作るね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-extract__takeaway
+        anchor: refactoring-extract__takeaway
         text: |-
           名前を言える仕事を取り出すね。
           取り出したあとも、同じ確かめ方で結果を比べられる。
@@ -666,19 +666,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-duplicate__want
+        anchor: refactoring-duplicate__want
         text: 金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__clarify
+        anchor: refactoring-duplicate__clarify
         text: 三つとも同じルールで動いているのか、形が似ているだけなのか、先に見分けたいかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-duplicate__answer
+        anchor: refactoring-duplicate__answer
         text: うん。まとめても、得点と残り時間の結果は変えたくない。
         waitFor: advance
     - goto: refactoring-duplicate__feature
@@ -707,31 +707,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__capability
+        anchor: refactoring-duplicate__capability
         text: 重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-duplicate__feature-0
+        anchor: refactoring-duplicate__feature-0
         text: 似ているなら、三つとも一つにまとめるのがいちばんだよね？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__feature-1
+        anchor: refactoring-duplicate__feature-1
         text: 星はどちらも「1個で10点」という同じルールだね。時計は残り時間を増やす別のルールで、たまたま形が似ているだけだよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__feature-2
+        anchor: refactoring-duplicate__feature-2
         text: 同じルールの重複をまとめれば、点数を変えるとき一か所で済む。違うルールまでまとめると、片方だけ変えたいときに困るよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-duplicate__how
+        anchor: refactoring-duplicate__how
         text: 「まとめる重複・残す重複」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: refactoring-duplicate__practice
@@ -760,31 +760,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__prepare
+        anchor: refactoring-duplicate__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変える。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__practice-0
+        anchor: refactoring-duplicate__practice-0
         text: 「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索しよう。似た処理の候補が並ぶよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-duplicate__practice-1
+        anchor: refactoring-duplicate__practice-1
         text: 候補を一つずつ開いて読むね。金と銀の星は同じルール、時計は別のルールだと分かった。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__practice-2
+        anchor: refactoring-duplicate__practice-2
         text: 「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-duplicate__practice-3
+        anchor: refactoring-duplicate__practice-3
         text: 時計の受信処理はそのまま残したよ。Tを実行すると成功のまま。重複コードの検索をもう一度実行して、残った候補も読み直すね。
         waitFor: advance
     - goto: refactoring-duplicate__more
@@ -813,7 +813,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__question
+        anchor: refactoring-duplicate__question
         text: |-
           時計の受信処理は、星の定義にまとめる？
           A：形がそっくりなので、まとめる
@@ -823,26 +823,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__explanation
+        anchor: refactoring-duplicate__explanation
         text: B。形が同じでも、変わる理由が違う処理は分けておくほうが直しやすい。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-duplicate__caution-0
+        anchor: refactoring-duplicate__caution-0
         text: まとめた定義に「もし」や入力が増え続けるなら、違う仕事を混ぜていないか見直そう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-duplicate__caution-1
+        anchor: refactoring-duplicate__caution-1
         text: この単元は、まとめる前の作品から始まる。重複コードの検索の結果は作品によって変わるから、自分で読んで決めるね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-duplicate__takeaway
+        anchor: refactoring-duplicate__takeaway
         text: |-
           同じルールの重複だけをまとめるね。
           形ではなく、変わる理由が同じかどうかで決められる。
@@ -873,19 +873,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-move__want
+        anchor: refactoring-move__want
         text: 演出の処理を止めたら、なぜか得点が増えなくなったの。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__clarify
+        anchor: refactoring-move__clarify
         text: 得点を足すブロックが、演出の処理に入っているのかもしれないね。採点の処理へ移したいということかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-move__answer
+        anchor: refactoring-move__answer
         text: うん。移したあとも、星1個で10点、取った数は1という結果は同じにしたい。
         waitFor: advance
     - goto: refactoring-move__feature
@@ -914,31 +914,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__capability
+        anchor: refactoring-move__capability
         text: 変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-move__feature-0
+        anchor: refactoring-move__feature-0
         text: 得点のブロックがどこにあっても、動けば同じじゃない？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__feature-1
+        anchor: refactoring-move__feature-1
         text: 今は同じでも、演出を外したとき得点まで消えてしまう。値を変える場所は、その値に責任を持つ処理に置こう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__feature-2
+        anchor: refactoring-move__feature-2
         text: 「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-move__how
+        anchor: refactoring-move__how
         text: 「持ち主へ移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: refactoring-move__practice
@@ -967,31 +967,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__prepare
+        anchor: refactoring-move__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取る。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__practice-0
+        anchor: refactoring-move__practice-0
         text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-move__practice-1
+        anchor: refactoring-move__practice-1
         text: 演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__practice-2
+        anchor: refactoring-move__practice-2
         text: Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-move__practice-3
+        anchor: refactoring-move__practice-3
         text: 試しに演出の「やった！と言う」をハットから外しても、Tは成功だった。確かめたら、元のハットへ戻すね。
         waitFor: advance
     - goto: refactoring-move__more
@@ -1020,7 +1020,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__question
+        anchor: refactoring-move__question
         text: |-
           得点を足すブロックを置くのはどちら？
           A：得点に責任を持つ、採点の処理
@@ -1030,26 +1030,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__explanation
+        anchor: refactoring-move__explanation
         text: A。値を変える場所が持ち主にまとまっていれば、演出を変えても得点は壊れない。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-move__caution-0
+        anchor: refactoring-move__caution-0
         text: 移す前に、そのブロックが前後の処理の順番に頼っていないか読もう。同じ合図を受け取る処理は、動く順番を決めつけられない。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-move__caution-1
+        anchor: refactoring-move__caution-1
         text: この単元は、移す前の作品から始まる。ほかのスプライトにも同じ変数を変える処理があれば、一覧の数で確かめるね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-move__takeaway
+        anchor: refactoring-move__takeaway
         text: |-
           値を変える場所は持ち主にまとめるね。
           変更の数を数えれば、移す場所と影響の範囲が分かる。
@@ -1080,19 +1080,19 @@ scenes:
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-steps__want
+        anchor: refactoring-steps__want
         text: 「古いボーナス」の処理を消して、ついでに星を20点にしたいの。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__clarify
+        anchor: refactoring-steps__clarify
         text: 整理と点数の変更を、一度にまとめて進めるつもりかな？
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-steps__answer
+        anchor: refactoring-steps__answer
         text: うん。でも、どっちの変更でTの結果が変わったのか分からなくなりそう。
         waitFor: advance
     - goto: refactoring-steps__feature
@@ -1121,31 +1121,31 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__capability
+        anchor: refactoring-steps__capability
         text: 使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録できます。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-steps__feature-0
+        anchor: refactoring-steps__feature-0
         text: 消すのも点数を変えるのも、まとめて保存すれば一回で終わるよね？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__feature-1
+        anchor: refactoring-steps__feature-1
         text: 整理は動きを変えない変更、点数は動きを変える変更だよ。分けて進めれば、どちらで結果が変わったか分かる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__feature-2
+        anchor: refactoring-steps__feature-2
         text: 消す前に、使われていないことを確かめよう。メッセージパネルでは、送るブロックがないメッセージに警告の印が付くよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-steps__how
+        anchor: refactoring-steps__how
         text: 「小さく記録して進める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: refactoring-steps__practice
@@ -1174,38 +1174,38 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__prepare
+        anchor: refactoring-steps__prepare
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「古いボーナス」を受け取る処理が右下にある。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__practice-0
+        anchor: refactoring-steps__practice-0
         text: メニューバーの検索欄で「古いボーナス」を検索しよう。受け取るブロックだけで、送るブロックがないことを確かめるよ。
         waitFor: advance
     - broadcastMessageAndWait: refactoring-steps__講座の操作を確かめる
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-steps__practice-1
+        anchor: refactoring-steps__practice-1
         text: 送る場所がないから、右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__practice-2
+        anchor: refactoring-steps__practice-2
         text: ここで一度保存しよう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットする。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-steps__practice-3
+        anchor: refactoring-steps__practice-3
         text: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__practice-4
+        anchor: refactoring-steps__practice-4
         text: これも別に保存して記録しよう。ブロックの差分を見ると、二つの変更を分けて読めるよ。
         waitFor: advance
     - goto: refactoring-steps__more
@@ -1234,7 +1234,7 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__question
+        anchor: refactoring-steps__question
         text: |-
           整理と点数の変更は、どう記録する？
           A：別々に確かめて、別々に記録する
@@ -1244,26 +1244,26 @@ scenes:
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__explanation
+        anchor: refactoring-steps__explanation
         text: A。分けて記録すれば、結果が変わったときに、どの変更が原因かをたどれる。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
-        stableId: refactoring-steps__caution-0
+        anchor: refactoring-steps__caution-0
         text: 送るブロックが見つからなくても、ほかのスプライトや拡張から使う場合がある。消す前に作品の中を広く調べ、消したあともTで確かめよう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-steps__caution-1
+        anchor: refactoring-steps__caution-1
         text: Gitの作品フォルダがなくても、保存したSB3を別の名前で残せば、変更ごとの区切りを作れるね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
           - moko
-        stableId: refactoring-steps__takeaway
+        anchor: refactoring-steps__takeaway
         text: |-
           整理と機能の変更は分けて進めるね。
           一つずつ確かめて記録すれば、変わった理由をたどれる。
