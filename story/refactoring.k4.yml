@@ -46,7 +46,7 @@ scenes:
         styles:
           - moko
         anchor: refactoring-baseline__want
-        text: 右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。
+        text: 右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。掃除の前に、どこに何があったか写真を撮っておかなきゃ。
         waitFor: advance
     - Pura.say:
         styles:
@@ -253,7 +253,7 @@ scenes:
         styles:
           - moko
         anchor: refactoring-rename__want
-        text: 変数の「a」と「n」、メッセージの「m1」が何なのか、作った私でも忘れちゃった。
+        text: 変数の「a」と「n」、メッセージの「m1」が何なのか、作った私でも忘れちゃった。「a」って、あれのaだっけ……？
         waitFor: advance
     - Pura.say:
         styles:
@@ -460,7 +460,7 @@ scenes:
         styles:
           - moko
         anchor: refactoring-extract__want
-        text: 「遊ぶ」の受信処理が長くて、どこで星を取っているのか分かりにくいの。
+        text: 「遊ぶ」の受信処理が長くて、どこで星を取っているのか分かりにくいの。長すぎて、途中で迷子になりそう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -667,7 +667,7 @@ scenes:
         styles:
           - moko
         anchor: refactoring-duplicate__want
-        text: 金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。
+        text: 金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。三つ子みたい。でも中身はちょっとずつ違うかも。
         waitFor: advance
     - Pura.say:
         styles:
@@ -874,7 +874,7 @@ scenes:
         styles:
           - moko
         anchor: refactoring-move__want
-        text: 演出の処理を止めたら、なぜか得点が増えなくなったの。
+        text: 演出の処理を止めたら、なぜか得点が増えなくなったの。照明を消したら、レジまで止まっちゃったみたい。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1081,7 +1081,7 @@ scenes:
         styles:
           - moko
         anchor: refactoring-steps__want
-        text: 「古いボーナス」の処理を消して、ついでに星を20点にしたいの。
+        text: 「古いボーナス」の処理を消して、ついでに星を20点にしたいの。掃除のついでに模様替えまですると、あとで何をしたか忘れちゃうんだよね。
         waitFor: advance
     - Pura.say:
         styles:
