@@ -70,6 +70,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-2
+        point: panel.variables
         text: 「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。
         waitFor: advance
     - Moko.say:
@@ -88,21 +89,25 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取る。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
+        point: panel.variables
         text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
+        point: {block: add}
         text: 演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
+        point: {block: tkey}
         text: Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。
         waitFor: advance
     - Moko.say:

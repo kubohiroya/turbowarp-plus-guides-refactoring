@@ -88,26 +88,31 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、変数「a」「n」とメッセージ「m1」を使う。まずTのかたまりをクリックし、成功になることを確かめよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
+        point: palette.variables
         text: パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
+        point: panel.messages
         text: 「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選び、「星を取った」にするね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
+        point: {block: receive}
         text: 受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
+        point: {block: tkey}
         text: Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。
         waitFor: advance
     - goto: more

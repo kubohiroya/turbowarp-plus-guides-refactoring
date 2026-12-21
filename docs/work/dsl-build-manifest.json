@@ -11,10 +11,10 @@
   "artifacts": [
     {
       "filename": "refactoring-baseline-4.0.sb3",
-      "bytes": 84924,
-      "sha256": "1d7a0213e502ac64002598f2bdb79039f8d4fe018615a8f2e85705804558f315",
+      "bytes": 85175,
+      "sha256": "7f9017f8caa72c1b7d48f3654b77fcf072b4c629986cb8ca7808507951ef26ba",
       "source": "story/lessons/refactoring-baseline.k4.yml",
-      "sourceSha256": "874d2a7657273c7bdbe92c95c1cd186371be72fb009c452c65723138affc9761",
+      "sourceSha256": "f8e3969c72f05648b6736b4bec42803f099b34d8c6fc4eb6528d6b59039923a4",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -28,10 +28,10 @@
     },
     {
       "filename": "refactoring-rename-4.0.sb3",
-      "bytes": 84934,
-      "sha256": "49864e76125ba95770ff78b1ac8eac8f83c784e44d97a849ce607ca3beb268d1",
+      "bytes": 85292,
+      "sha256": "001a531624138235cd6bc9e3afcd6a32b55b49675f4e7e85b851b317b0df98db",
       "source": "story/lessons/refactoring-rename.k4.yml",
-      "sourceSha256": "c9d678cb0ec0c152729983c574d767fd335a6a0e57d0c2d202edc38534373956",
+      "sourceSha256": "8c2fc3bbf33834d1f13adc2ca6bbee3457d6c313c7742d9229e5fedadef2911a",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -45,10 +45,10 @@
     },
     {
       "filename": "refactoring-extract-4.0.sb3",
-      "bytes": 85087,
-      "sha256": "f3ba3640b0b8adf8110924d36eb7a596469daaddaa94924706ae7049d4e80ffc",
+      "bytes": 85334,
+      "sha256": "76cd249087e825f2ac89a880cf9d24a8c64c5aaa456355532d8b2f54e2f8fd46",
       "source": "story/lessons/refactoring-extract.k4.yml",
-      "sourceSha256": "544bae8c9467b123dbeebb7bac4d149dd01d18604f064e81551d3b0b6cc182a4",
+      "sourceSha256": "ef515023f50fe89c5c21f407df5a90278db7bc6b8c2684bacacee834b6c67495",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -62,10 +62,10 @@
     },
     {
       "filename": "refactoring-duplicate-4.0.sb3",
-      "bytes": 85375,
-      "sha256": "17dea0ed773e609922ba468478607922f0583f26df380d0725cd39179b681b5b",
+      "bytes": 85632,
+      "sha256": "a3d78f7c931729523d9e12d634622a13db7899cebed10f68dcd19cd1302c76df",
       "source": "story/lessons/refactoring-duplicate.k4.yml",
-      "sourceSha256": "df653d528a1dd9b429102475dac152360655007ba54920c746df7482cff2a59f",
+      "sourceSha256": "9671e7cd416a9bfedc70de4204b7df87405534f0f4066fab19496ba0bd764802",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -79,10 +79,10 @@
     },
     {
       "filename": "refactoring-move-4.0.sb3",
-      "bytes": 84955,
-      "sha256": "8e7ae05c471b6b525d8f0b2c69284733dd93f366ea420ccd6be7145b069a4dad",
+      "bytes": 85271,
+      "sha256": "2af8f186a9c22c37f19c8705bf292952b5cbd39db73e6b94ec0f06eb46eaaf42",
       "source": "story/lessons/refactoring-move.k4.yml",
-      "sourceSha256": "c9f174f2776f6e042aefcfcb650e9dfb6d0999f149f9c6c6b525cb3b30b7ec55",
+      "sourceSha256": "2a84500566fa0868d90ff029c2bbff4698df2a239d71bef8ee8390456791742b",
       "sections": 4,
       "speeches": 18,
       "targets": [
@@ -96,10 +96,10 @@
     },
     {
       "filename": "refactoring-steps-4.0.sb3",
-      "bytes": 85633,
-      "sha256": "27a76dd7132021ec4cc450a41ad5a728c9c65cb1e36d715fb8835445d3c7a451",
+      "bytes": 85946,
+      "sha256": "2a9cb7ef65d8183d293f003d985ef47cc783e3afbbc17dc217837cf579095f82",
       "source": "story/lessons/refactoring-steps.k4.yml",
-      "sourceSha256": "80700e24f49528bd50a4de77c101a9d790d7cda6aabf603ea970dd877366fa01",
+      "sourceSha256": "b080e0551e59fa717647b4c8bde4215d0052e6e94a155191768c8b2ae06d9e55",
       "sections": 4,
       "speeches": 19,
       "targets": [
@@ -113,10 +113,10 @@
     },
     {
       "filename": "refactoring-4.0.sb3",
-      "bytes": 120827,
-      "sha256": "b311109b070166908fd2851ffa1627a0caf86d78fb15dc94ac35cac778e588ee",
+      "bytes": 122006,
+      "sha256": "656551fbdd8a0ea7454e780b429af86f5c38c6f2a1ac584f88db63f0c02b3fde",
       "source": "story/refactoring.k4.yml",
-      "sourceSha256": "63f69133c41d6a6cfab9890e1b600e68cb3963b1949a1082995fb75120ff16fe",
+      "sourceSha256": "03a476efaf097290f3cfd70d155241ad638f1bc2a4fdae514ffef5e7ec748c86",
       "sections": 24,
       "speeches": 109,
       "targets": [

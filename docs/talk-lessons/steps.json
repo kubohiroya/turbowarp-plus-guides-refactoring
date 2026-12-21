@@ -162,6 +162,7 @@
           "id": "prepare",
           "actor": "pura",
           "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「古いボーナス」を受け取る処理が右下にある。まずTのかたまりをクリックし、成功を確かめよう。",
+          "point": "code.workspace",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -199,6 +200,7 @@
           "id": "practice-0",
           "actor": "pura",
           "text": "メニューバーの検索欄で「古いボーナス」を検索しよう。受け取るブロックだけで、送るブロックがないことを確かめるよ。",
+          "point": "project.search",
           "placement": {
             "pura": {
               "target": "project.search",
@@ -214,6 +216,9 @@
           "id": "practice-1",
           "actor": "moko",
           "text": "送る場所がないから、右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。",
+          "point": {
+            "block": "old"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -229,6 +234,7 @@
           "id": "practice-2",
           "actor": "pura",
           "text": "ここで一度保存しよう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットする。",
+          "point": "editor.fileMenu",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -244,6 +250,10 @@
           "id": "practice-3",
           "actor": "moko",
           "text": "次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。",
+          "point": {
+            "block": "add",
+            "input": "VALUE"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

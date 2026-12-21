@@ -140,24 +140,31 @@ scenes:
         styles:
           - pura
         anchor: refactoring-baseline__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、Tのかたまりが整理の前後を比べる確かめ方になる。GとTのかたまりは、コード画面でクリックして実行しよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-baseline__practice-0
+        point:
+          block: tkey
         text: まだ何も変えずに、Tのかたまりをクリックしよう。ステージに「成功」と出れば、今の動きを記録できたことになるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: refactoring-baseline__practice-1
+        point:
+          block: add
         text: 右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消すよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-baseline__practice-2
+        point:
+          block: tkey
         text: もう一度Tを実行しよう。成功のままなら、得点30という動きは変わっていないよ。
         waitFor: advance
     - Moko.say:
@@ -347,30 +354,37 @@ scenes:
         styles:
           - pura
         anchor: refactoring-rename__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、変数「a」「n」とメッセージ「m1」を使う。まずTのかたまりをクリックし、成功になることを確かめよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-rename__practice-0
+        point: palette.variables
         text: パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: refactoring-rename__practice-1
+        point: panel.messages
         text: 「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選び、「星を取った」にするね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-rename__practice-2
+        point:
+          block: receive
         text: 受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: refactoring-rename__practice-3
+        point:
+          block: tkey
         text: Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。
         waitFor: advance
     - goto: refactoring-rename__more
@@ -519,6 +533,7 @@ scenes:
         styles:
           - pura
         anchor: refactoring-extract__feature-2
+        point: panel.functions
         text: 取り出したら呼び出しに置き換えて、Tで確かめる。ハット・関数一覧では「2か所で使用」のように、使われている数も見られるよ。
         waitFor: advance
     - Moko.say:
@@ -554,6 +569,7 @@ scenes:
         styles:
           - pura
         anchor: refactoring-extract__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「遊ぶ」の受信処理が得点と残りを変える。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
@@ -566,6 +582,8 @@ scenes:
         styles:
           - moko
         anchor: refactoring-extract__practice-1
+        point:
+          block: add
         text: 受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。
         waitFor: advance
     - Pura.say:
@@ -578,6 +596,8 @@ scenes:
         styles:
           - moko
         anchor: refactoring-extract__practice-3
+        point:
+          block: tkey
         text: Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。
         waitFor: advance
     - goto: refactoring-extract__more
@@ -761,12 +781,14 @@ scenes:
         styles:
           - pura
         anchor: refactoring-duplicate__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変える。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-duplicate__practice-0
+        point: editor.codeMenu
         text: 「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索しよう。似た処理の候補が並ぶよ。
         waitFor: advance
     - Moko.say:
@@ -779,6 +801,8 @@ scenes:
         styles:
           - pura
         anchor: refactoring-duplicate__practice-2
+        point:
+          block: gold
         text: 「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。
         waitFor: advance
     - Moko.say:
@@ -933,6 +957,7 @@ scenes:
         styles:
           - pura
         anchor: refactoring-move__feature-2
+        point: panel.variables
         text: 「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。
         waitFor: advance
     - Moko.say:
@@ -968,24 +993,30 @@ scenes:
         styles:
           - pura
         anchor: refactoring-move__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取る。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-move__practice-0
+        point: panel.variables
         text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: refactoring-move__practice-1
+        point:
+          block: add
         text: 演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-move__practice-2
+        point:
+          block: tkey
         text: Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。
         waitFor: advance
     - Moko.say:
@@ -1175,12 +1206,14 @@ scenes:
         styles:
           - pura
         anchor: refactoring-steps__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「古いボーナス」を受け取る処理が右下にある。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-steps__practice-0
+        point: project.search
         text: メニューバーの検索欄で「古いボーナス」を検索しよう。受け取るブロックだけで、送るブロックがないことを確かめるよ。
         waitFor: advance
     - broadcastMessageAndWait: refactoring-steps__講座の操作を確かめる
@@ -1188,18 +1221,24 @@ scenes:
         styles:
           - moko
         anchor: refactoring-steps__practice-1
+        point:
+          block: old
         text: 送る場所がないから、右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-steps__practice-2
+        point: editor.fileMenu
         text: ここで一度保存しよう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットする。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: refactoring-steps__practice-3
+        point:
+          block: add
+          input: VALUE
         text: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
         waitFor: advance
     - Pura.say:
