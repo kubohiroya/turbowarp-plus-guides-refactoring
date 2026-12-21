@@ -38,18 +38,18 @@ export function lessonManifest(document: any, presentation: any) {
                 return [];
             }
             assert.ok(['Pura.say', 'Moko.say'].includes(command));
-            assert.equal(typeof value.stableId, 'string');
+            assert.equal(typeof value.anchor, 'string');
             assert.equal(typeof value.text, 'string');
             assert.ok(value.text.trim());
             assert.equal(value.waitFor, 'advance');
             // Each speaker keeps its own bubble colour (bubbleStyles.pura / bubbleStyles.moko).
             assert.deepEqual(value.styles, [command.startsWith('Pura.') ? 'pura' : 'moko'],
-                `${value.stableId}: ${command} needs styles: [${command.startsWith('Pura.') ? 'pura' : 'moko'}]`);
-            assert.ok(!seen.has(value.stableId), `Duplicate utterance: ${value.stableId}`);
-            seen.add(value.stableId);
-            const detail = presentation.annotations[value.stableId] ?? {};
+                `${value.anchor}: ${command} needs styles: [${command.startsWith('Pura.') ? 'pura' : 'moko'}]`);
+            assert.ok(!seen.has(value.anchor), `Duplicate utterance: ${value.anchor}`);
+            seen.add(value.anchor);
+            const detail = presentation.annotations[value.anchor] ?? {};
             assert.ok(!('text' in detail || 'actor' in detail || 'id' in detail), 'Speech belongs in the DSL');
-            return [{id: value.stableId, actor: command.startsWith('Pura.') ? 'pura' : 'moko', text: value.text,
+            return [{id: value.anchor, actor: command.startsWith('Pura.') ? 'pura' : 'moko', text: value.text,
                 placement: presentation.placement, ...detail}];
         });
         assert.equal(transitions, index < sectionIds.length - 1 ? 1 : 0, `${id}: missing section transition`);
@@ -112,7 +112,7 @@ export function combineCourse(course: any, lessons: any[]) {
                 if (heading?.text?.interpolate) heading.text = resolveText(heading.text.interpolate, lesson.document.variables);
                 if (copy.goto) copy.goto = prefix + copy.goto;
                 if (copy.broadcastMessageAndWait) copy.broadcastMessageAndWait = prefix + copy.broadcastMessageAndWait;
-                for (const command of ['Pura.say', 'Moko.say']) if (copy[command]) copy[command].stableId = prefix + copy[command].stableId;
+                for (const command of ['Pura.say', 'Moko.say']) if (copy[command]) copy[command].anchor = prefix + copy[command].anchor;
                 return copy;
             });
         }
