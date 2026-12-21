@@ -88,6 +88,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「遊ぶ」の受信処理が得点と残りを変える。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
@@ -98,6 +99,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         stableId: practice-1
+        point: {block: add}
         text: 受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。
         waitFor: advance
     - Pura.say:
@@ -108,6 +110,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         stableId: practice-3
+        point: {block: tkey}
         text: Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。
         waitFor: advance
     - goto: more

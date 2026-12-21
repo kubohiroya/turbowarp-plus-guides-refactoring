@@ -162,6 +162,7 @@
           "id": "prepare",
           "actor": "pura",
           "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、変数「a」「n」とメッセージ「m1」を使う。まずTのかたまりをクリックし、成功になることを確かめよう。",
+          "point": "code.workspace",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -221,6 +222,9 @@
           "id": "practice-2",
           "actor": "pura",
           "text": "受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。",
+          "point": {
+            "block": "receive"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -236,6 +240,9 @@
           "id": "practice-3",
           "actor": "moko",
           "text": "Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。",
+          "point": {
+            "block": "tkey"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

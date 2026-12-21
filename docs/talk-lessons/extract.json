@@ -162,6 +162,7 @@
           "id": "prepare",
           "actor": "pura",
           "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「遊ぶ」の受信処理が得点と残りを変える。まずTのかたまりをクリックし、成功を確かめよう。",
+          "point": "code.workspace",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -206,6 +207,9 @@
           "id": "practice-1",
           "actor": "moko",
           "text": "受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。",
+          "point": {
+            "block": "add"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -236,6 +240,9 @@
           "id": "practice-3",
           "actor": "moko",
           "text": "Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。",
+          "point": {
+            "block": "tkey"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

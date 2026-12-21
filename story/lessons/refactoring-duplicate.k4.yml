@@ -88,6 +88,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変える。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
@@ -103,6 +104,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: practice-2
+        point: {block: gold}
         text: 「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。
         waitFor: advance
     - Moko.say:

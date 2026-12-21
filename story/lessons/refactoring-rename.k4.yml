@@ -88,6 +88,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、変数「a」「n」とメッセージ「m1」を使う。まずTのかたまりをクリックし、成功になることを確かめよう。
         waitFor: advance
     - Pura.say:
@@ -103,11 +104,13 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: practice-2
+        point: {block: receive}
         text: 受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         stableId: practice-3
+        point: {block: tkey}
         text: Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。
         waitFor: advance
     - goto: more
