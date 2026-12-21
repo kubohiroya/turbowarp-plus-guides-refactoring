@@ -32,7 +32,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。
+        text: "金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。三つ子みたい。でも中身はちょっとずつ違うかも。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

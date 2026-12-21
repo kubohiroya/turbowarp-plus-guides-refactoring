@@ -32,7 +32,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。
+        text: "右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。掃除の前に、どこに何があったか写真を撮っておかなきゃ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

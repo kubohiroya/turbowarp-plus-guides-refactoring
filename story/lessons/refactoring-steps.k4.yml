@@ -32,7 +32,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 「古いボーナス」の処理を消して、ついでに星を20点にしたいの。
+        text: "「古いボーナス」の処理を消して、ついでに星を20点にしたいの。掃除のついでに模様替えまですると、あとで何をしたか忘れちゃうんだよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

@@ -32,7 +32,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 演出の処理を止めたら、なぜか得点が増えなくなったの。
+        text: "演出の処理を止めたら、なぜか得点が増えなくなったの。照明を消したら、レジまで止まっちゃったみたい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
