@@ -31,17 +31,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。
+        anchor: want
+        text: "右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。掃除の前に、どこに何があったか写真を撮っておかなきゃ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 書き直したあとも、星を3個取ったら30点という結果は同じにしたいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: うん。書き方は変えても、得点はそのままにしたい。
         waitFor: advance
     - goto: feature
@@ -54,27 +54,27 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: よし、さっそく書き直そう。動いたかどうかは、あとで見ればいいよね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text: 先に確かめ方を決めておこう。書き直してから比べようとしても、元の結果を覚えていないことがあるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-2
+        anchor: feature-2
         text: 外から見える動きを保ったまま、中の書き方を整えることをリファクタリングというよ。この練習では、Tのかたまりが得点30になるかを調べる確かめ方だよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「先に確かめ方を用意する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -87,31 +87,31 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、Tのかたまりが整理の前後を比べる確かめ方になる。GとTのかたまりは、コード画面でクリックして実行しよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         point: {block: tkey}
         text: まだ何も変えずに、Tのかたまりをクリックしよう。ステージに「成功」と出れば、今の動きを記録できたことになるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         point: {block: add}
         text: 右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消すよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         point: {block: tkey}
         text: もう一度Tを実行しよう。成功のままなら、得点30という動きは変わっていないよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 試しに繰り返しを2回にしてTを実行すると、失敗になった。違いを見分けられると分かったから、3回に戻して成功を確かめるね。
         waitFor: advance
     - goto: more
@@ -124,7 +124,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           この場面で、先にするのはどちら？
           A：書き直してから、動くか見てみる
@@ -133,23 +133,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: B。先に今の結果を記録しておけば、書き直したあとに同じかどうかを比べられる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: Tが成功しても、調べていないことまで同じとは限らない。何を確かめたのかを言えるようにしておこう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: この単元は、整理する前の作品から始まる。前の単元の変更を引き継いだと決めつけず、最初にTを実行して確かめる。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           整理する前に、確かめ方を決めるね。
           先に今の結果を記録すれば、整理の前後を比べられる。

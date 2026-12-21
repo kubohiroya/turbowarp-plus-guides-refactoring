@@ -31,17 +31,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 演出の処理を止めたら、なぜか得点が増えなくなったの。
+        anchor: want
+        text: "演出の処理を止めたら、なぜか得点が増えなくなったの。照明を消したら、レジまで止まっちゃったみたい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 得点を足すブロックが、演出の処理に入っているのかもしれないね。採点の処理へ移したいということかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: うん。移したあとも、星1個で10点、取った数は1という結果は同じにしたい。
         waitFor: advance
     - goto: feature
@@ -54,28 +54,28 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 得点のブロックがどこにあっても、動けば同じじゃない？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text: 今は同じでも、演出を外したとき得点まで消えてしまう。値を変える場所は、その値に責任を持つ処理に置こう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-2
+        anchor: feature-2
         point: panel.variables
         text: 「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「持ち主へ移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -88,31 +88,31 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取る。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         point: panel.variables
         text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         point: {block: add}
         text: 演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         point: {block: tkey}
         text: Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 試しに演出の「やった！と言う」をハットから外しても、Tは成功だった。確かめたら、元のハットへ戻すね。
         waitFor: advance
     - goto: more
@@ -125,7 +125,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           得点を足すブロックを置くのはどちら？
           A：得点に責任を持つ、採点の処理
@@ -134,23 +134,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: A。値を変える場所が持ち主にまとまっていれば、演出を変えても得点は壊れない。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 移す前に、そのブロックが前後の処理の順番に頼っていないか読もう。同じ合図を受け取る処理は、動く順番を決めつけられない。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: この単元は、移す前の作品から始まる。ほかのスプライトにも同じ変数を変える処理があれば、一覧の数で確かめるね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           値を変える場所は持ち主にまとめるね。
           変更の数を数えれば、移す場所と影響の範囲が分かる。

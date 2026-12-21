@@ -31,17 +31,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 「古いボーナス」の処理を消して、ついでに星を20点にしたいの。
+        anchor: want
+        text: "「古いボーナス」の処理を消して、ついでに星を20点にしたいの。掃除のついでに模様替えまですると、あとで何をしたか忘れちゃうんだよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 整理と点数の変更を、一度にまとめて進めるつもりかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: うん。でも、どっちの変更でTの結果が変わったのか分からなくなりそう。
         waitFor: advance
     - goto: feature
@@ -54,27 +54,27 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録できます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 消すのも点数を変えるのも、まとめて保存すれば一回で終わるよね？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text: 整理は動きを変えない変更、点数は動きを変える変更だよ。分けて進めれば、どちらで結果が変わったか分かる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-2
+        anchor: feature-2
         text: 消す前に、使われていないことを確かめよう。メッセージパネルでは、送るブロックがないメッセージに警告の印が付くよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「小さく記録して進める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -87,38 +87,38 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「古いボーナス」を受け取る処理が右下にある。まずTのかたまりをクリックし、成功を確かめよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         point: project.search
         text: メニューバーの検索欄で「古いボーナス」を検索しよう。受け取るブロックだけで、送るブロックがないことを確かめるよ。
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         point: {block: old}
         text: 送る場所がないから、右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         point: editor.fileMenu
         text: ここで一度保存しよう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットする。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         point: {block: add, input: VALUE}
         text: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-4
+        anchor: practice-4
         text: これも別に保存して記録しよう。ブロックの差分を見ると、二つの変更を分けて読めるよ。
         waitFor: advance
     - goto: more
@@ -131,7 +131,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           整理と点数の変更は、どう記録する？
           A：別々に確かめて、別々に記録する
@@ -140,23 +140,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: A。分けて記録すれば、結果が変わったときに、どの変更が原因かをたどれる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 送るブロックが見つからなくても、ほかのスプライトや拡張から使う場合がある。消す前に作品の中を広く調べ、消したあともTで確かめよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: Gitの作品フォルダがなくても、保存したSB3を別の名前で残せば、変更ごとの区切りを作れるね。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           整理と機能の変更は分けて進めるね。
           一つずつ確かめて記録すれば、変わった理由をたどれる。

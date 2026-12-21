@@ -25,7 +25,7 @@
 
 ## 台本を編集する
 
-正本は [story/lessons/](story/lessons/) の各 `.k4.yml` です。`variables.title`、`variables.summary`、4場面の `Pura.say` / `Moko.say` を編集します。会話は「動機 → 機能 → 使い方 → 補足」の順です。セリフの追加は台本だけで行えます。各セリフに重複しない `stableId` と、話者に合わせた `styles: [pura]`（薄い青の吹き出し）または `styles: [moko]`（薄い緑の吹き出し）を付け、`waitFor: advance` を指定します。
+正本は [story/lessons/](story/lessons/) の各 `.k4.yml` です。`variables.title`、`variables.summary`、4場面の `Pura.say` / `Moko.say` を編集します。会話は「動機 → 機能 → 使い方 → 補足」の順です。セリフの追加は台本だけで行えます。各セリフに重複しない `anchor` と、話者に合わせた `styles: [pura]`（薄い青の吹き出し）または `styles: [moko]`（薄い緑の吹き出し）を付け、`waitFor: advance` を指定します。
 
 同名の `.presentation.json` は、会話画面用の配置・スタンプ・参照先と実操作待ちの接続情報です。セリフや会話の順序は持ちません。[story/course.json](story/course.json) は単元の一覧と順序を持ちます。`story/refactoring.k4.yml` は各単元から生成する通し台本なので、直接編集しません。
 
