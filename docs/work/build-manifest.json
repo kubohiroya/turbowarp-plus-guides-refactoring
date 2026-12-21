@@ -27,7 +27,7 @@
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
     "scripts/kamishibai-loader.ts": "779d7308f028f49beef6f6dde9198f88c717cabd03559b99f68e58c868f502d4",
-    "scripts/build-dsl-lessons.ts": "ecc80451773fb99cfe37d145614ce7bf5419d67f12c5965e6e4ba26805647002",
+    "scripts/build-dsl-lessons.ts": "05d43dd7e05d0789bc2e268972ca2d5a3ef5e74303e50cf64d6b17c86cec8a76",
     "scripts/lesson-dsl.ts": "6cd55a142728a4517d892dbdc0736119b6fa63edc211e2ea5a7f9028dee9db4f",
     "story/course.json": "eb5164dda235e55ee57ee600e1dacd4db3365cef442a756618a8fb97b0147931",
     "story/lessons/refactoring-baseline.k4.yml": "874d2a7657273c7bdbe92c95c1cd186371be72fb009c452c65723138affc9761",
@@ -40,8 +40,8 @@
   },
   "artifact": {
     "filename": "refactoring-4.0.sb3",
-    "bytes": 307190,
-    "sha256": "d9206ed83e32022373dce22640e8bb259370b07ae7bf06039dfbea1189589ef1",
+    "bytes": 120736,
+    "sha256": "ee22c0792dd56019f659a61264ca844d908a32225ebb483c6ad69daaf33b6991",
     "source": "story/refactoring.k4.yml",
     "sourceSha256": "63f69133c41d6a6cfab9890e1b600e68cb3963b1949a1082995fb75120ff16fe",
     "sections": 24,
@@ -63,8 +63,8 @@
   "artifacts": [
     {
       "filename": "refactoring-baseline-4.0.sb3",
-      "bytes": 271288,
-      "sha256": "e1ef033ecf19d2fa88551ec01afcbc443827c010909beb22c5e8ad2b741ffbb8",
+      "bytes": 84832,
+      "sha256": "9f126a606bc5c0100d330f1d69d8da0e387f24985875aefc4468e6ae259a30f7",
       "source": "story/lessons/refactoring-baseline.k4.yml",
       "sourceSha256": "874d2a7657273c7bdbe92c95c1cd186371be72fb009c452c65723138affc9761",
       "sections": 4,
@@ -80,8 +80,8 @@
     },
     {
       "filename": "refactoring-rename-4.0.sb3",
-      "bytes": 271298,
-      "sha256": "42f886f7508b1b1425ebf3ef3c363c11b6ede7d6111adb6308becc2604c93df6",
+      "bytes": 84845,
+      "sha256": "03611d1943581cdead35b00f14d62a1d7b9943bd62d04811dac714eeffd0073f",
       "source": "story/lessons/refactoring-rename.k4.yml",
       "sourceSha256": "c9d678cb0ec0c152729983c574d767fd335a6a0e57d0c2d202edc38534373956",
       "sections": 4,
@@ -97,8 +97,8 @@
     },
     {
       "filename": "refactoring-extract-4.0.sb3",
-      "bytes": 271451,
-      "sha256": "4998dd85852b2645b9547e6c65f698b9b57a66cb5df3cbff20d808bf9d62d917",
+      "bytes": 84998,
+      "sha256": "e25af9a4c1f4e1c7f0a4008686d5d0ad30de7484099e974f233741fc9e93f219",
       "source": "story/lessons/refactoring-extract.k4.yml",
       "sourceSha256": "544bae8c9467b123dbeebb7bac4d149dd01d18604f064e81551d3b0b6cc182a4",
       "sections": 4,
@@ -114,8 +114,8 @@
     },
     {
       "filename": "refactoring-duplicate-4.0.sb3",
-      "bytes": 271741,
-      "sha256": "0f9614e9eecda43279b3fdac53d7cb53ab414c904921065be000f4faffcb72fa",
+      "bytes": 85286,
+      "sha256": "22af2dfd4b43733d7cdd8bf46278d794d39c8c5982a843f95e15341bf7ad8e2e",
       "source": "story/lessons/refactoring-duplicate.k4.yml",
       "sourceSha256": "df653d528a1dd9b429102475dac152360655007ba54920c746df7482cff2a59f",
       "sections": 4,
@@ -131,8 +131,8 @@
     },
     {
       "filename": "refactoring-move-4.0.sb3",
-      "bytes": 271318,
-      "sha256": "9f3ae342053b85cf7f1cd2ed5c36040578915ae4f5fd1bc133bdcdb4e641918b",
+      "bytes": 84863,
+      "sha256": "174d7d1da1cc2b6345d61417dfd7ee25f458319919470f5fd1d2aef44e9a8d0f",
       "source": "story/lessons/refactoring-move.k4.yml",
       "sourceSha256": "c9f174f2776f6e042aefcfcb650e9dfb6d0999f149f9c6c6b525cb3b30b7ec55",
       "sections": 4,
@@ -148,8 +148,8 @@
     },
     {
       "filename": "refactoring-steps-4.0.sb3",
-      "bytes": 271996,
-      "sha256": "c90c6d87b739717bf2ba5d7749713a5cd0440c8762221e220a2ef7da8b4140d4",
+      "bytes": 85540,
+      "sha256": "7dd3ef240c234ae62ff75ce14f42191d4cd0b06c596dbe3d15ee13b16e70147f",
       "source": "story/lessons/refactoring-steps.k4.yml",
       "sourceSha256": "80700e24f49528bd50a4de77c101a9d790d7cda6aabf603ea970dd877366fa01",
       "sections": 4,
@@ -165,8 +165,8 @@
     },
     {
       "filename": "refactoring-4.0.sb3",
-      "bytes": 307190,
-      "sha256": "d9206ed83e32022373dce22640e8bb259370b07ae7bf06039dfbea1189589ef1",
+      "bytes": 120736,
+      "sha256": "ee22c0792dd56019f659a61264ca844d908a32225ebb483c6ad69daaf33b6991",
       "source": "story/refactoring.k4.yml",
       "sourceSha256": "63f69133c41d6a6cfab9890e1b600e68cb3963b1949a1082995fb75120ff16fe",
       "sections": 24,
