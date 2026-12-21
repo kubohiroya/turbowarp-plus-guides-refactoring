@@ -192,6 +192,7 @@
           "id": "practice-0",
           "actor": "pura",
           "text": "「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索しよう。似た処理の候補が並ぶよ。",
+          "point": "editor.codeMenu",
           "placement": {
             "pura": {
               "target": "code.workspace",

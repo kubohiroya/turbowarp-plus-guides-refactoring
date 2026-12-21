@@ -192,6 +192,7 @@
           "id": "practice-0",
           "actor": "pura",
           "text": "パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。",
+          "point": "palette.variables",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -207,6 +208,7 @@
           "id": "practice-1",
           "actor": "moko",
           "text": "「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選び、「星を取った」にするね。",
+          "point": "panel.messages",
           "placement": {
             "pura": {
               "target": "code.workspace",

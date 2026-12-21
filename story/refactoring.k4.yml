@@ -361,12 +361,14 @@ scenes:
         styles:
           - pura
         stableId: refactoring-rename__practice-0
+        point: palette.variables
         text: パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: refactoring-rename__practice-1
+        point: panel.messages
         text: 「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選び、「星を取った」にするね。
         waitFor: advance
     - Pura.say:
@@ -531,6 +533,7 @@ scenes:
         styles:
           - pura
         stableId: refactoring-extract__feature-2
+        point: panel.functions
         text: 取り出したら呼び出しに置き換えて、Tで確かめる。ハット・関数一覧では「2か所で使用」のように、使われている数も見られるよ。
         waitFor: advance
     - Moko.say:
@@ -785,6 +788,7 @@ scenes:
         styles:
           - pura
         stableId: refactoring-duplicate__practice-0
+        point: editor.codeMenu
         text: 「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索しよう。似た処理の候補が並ぶよ。
         waitFor: advance
     - Moko.say:
@@ -953,6 +957,7 @@ scenes:
         styles:
           - pura
         stableId: refactoring-move__feature-2
+        point: panel.variables
         text: 「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。
         waitFor: advance
     - Moko.say:
@@ -995,6 +1000,7 @@ scenes:
         styles:
           - pura
         stableId: refactoring-move__practice-0
+        point: panel.variables
         text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
         waitFor: advance
     - Moko.say:

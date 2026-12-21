@@ -126,6 +126,7 @@
           "id": "feature-2",
           "actor": "pura",
           "text": "取り出したら呼び出しに置き換えて、Tで確かめる。ハット・関数一覧では「2か所で使用」のように、使われている数も見られるよ。",
+          "point": "panel.functions",
           "placement": {
             "pura": {
               "target": "code.workspace",

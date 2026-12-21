@@ -94,11 +94,13 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: practice-0
+        point: palette.variables
         text: パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         stableId: practice-1
+        point: panel.messages
         text: 「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選び、「星を取った」にするね。
         waitFor: advance
     - Pura.say:

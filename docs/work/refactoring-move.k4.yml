@@ -70,6 +70,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-2
+        point: panel.variables
         text: 「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。
         waitFor: advance
     - Moko.say:
@@ -94,6 +95,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: practice-0
+        point: panel.variables
         text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
         waitFor: advance
     - Moko.say:

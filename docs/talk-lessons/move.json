@@ -126,6 +126,7 @@
           "id": "feature-2",
           "actor": "pura",
           "text": "「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。",
+          "point": "panel.variables",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -192,6 +193,7 @@
           "id": "practice-0",
           "actor": "pura",
           "text": "「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。",
+          "point": "panel.variables",
           "placement": {
             "pura": {
               "target": "code.workspace",

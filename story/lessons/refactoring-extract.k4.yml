@@ -70,6 +70,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-2
+        point: panel.functions
         text: 取り出したら呼び出しに置き換えて、Tで確かめる。ハット・関数一覧では「2か所で使用」のように、使われている数も見られるよ。
         waitFor: advance
     - Moko.say:
