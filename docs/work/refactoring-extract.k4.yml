@@ -102,11 +102,19 @@ scenes:
         anchor: practice-1
         point: {block: add}
         text: 受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。
+        figure:
+          asset: blocks_extract_move
+          alt: "「遊ぶを受け取ったとき」の台本。得点と残りを初期化した後、得点と残りを変える組が二つ続きます。一番下の「得点を10ずつ変える」と「残りを-1ずつ変える」が赤い枠で囲まれています。"
+          caption: "定義の下へ移す、一番下の二つ（赤い枠：得点を10・残りを-1ずつ変える）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         text: 残ったもう一組をパレットへ戻して消し、受信処理の最後に「星を1個取る」を2つつなごう。
+        figure:
+          asset: blocks_extract_rest
+          alt: "編集前の「遊ぶを受け取ったとき」の台本。初期化の直後にある「得点を10ずつ変える」と「残りを-1ずつ変える」の組が赤い枠で囲まれています。"
+          caption: "パレットへ戻して消す、もう一組（赤い枠）。消した後に「星を1個取る」を2つつなぐ"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -162,6 +170,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_extract_move:
+    kind: image
+    file: figures/blocks/extract-move.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_extract_rest:
+    kind: image
+    file: figures/blocks/extract-rest.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

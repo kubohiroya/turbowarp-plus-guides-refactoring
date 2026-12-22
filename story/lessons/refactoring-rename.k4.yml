@@ -96,6 +96,10 @@ scenes:
         anchor: practice-0
         point: palette.variables
         text: パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。
+        figure:
+          asset: blocks_rename_vars
+          alt: "「m1を受け取ったとき」の台本。「aをnずつ変える」が赤い枠で囲まれています。aは「得点」、nは「星1個の点数」に名前を変えます。"
+          caption: "名前を変える変数 a と n を使うブロック（赤い枠：aをnずつ変える）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -108,6 +112,10 @@ scenes:
         anchor: practice-2
         point: {block: receive}
         text: 受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。
+        figure:
+          asset: blocks_rename_message
+          alt: "上からGキー、m1の受信、Tキーの台本です。Gの「m1を送って待つ」、受信の帽子、Tの「m1を送って待つ」が赤い枠で囲まれています。名前を変えた後は、三つとも「星を取った」になります。"
+          caption: "メッセージ名が変わるブロック（赤い枠：Gの送って待つ・受信のハット・Tの送って待つ）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -163,6 +171,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_rename_vars:
+    kind: image
+    file: figures/blocks/rename-vars.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_rename_message:
+    kind: image
+    file: figures/blocks/rename-message.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

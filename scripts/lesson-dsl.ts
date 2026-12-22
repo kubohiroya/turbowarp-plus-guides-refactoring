@@ -95,7 +95,9 @@ function resolveText(node: any, variables: Record<string, any>): string {
 /** Combine units for existing course URLs without creating menu/helper sprites. */
 export function combineCourse(course: any, lessons: any[]) {
     const first = lessons[0].document;
-    const assets = structuredClone(first.assets);
+    // Figures (kind: image) belong to each unit; the cast, backdrop and heading are shared.
+    const sharedAssets = (document: any) => Object.fromEntries(Object.entries(document.assets).filter(([, a]: any) => a.kind !== 'image'));
+    const assets: Record<string, any> = structuredClone(sharedAssets(first));
     const variables: Record<string, any> = {title: course.title, summary: course.summary};
     const scenes: Record<string, any[]> = {}, waits: Record<string, any> = {};
     for (const [index, lesson] of lessons.entries()) {
@@ -103,7 +105,14 @@ export function combineCourse(course: any, lessons: any[]) {
         assert.deepEqual(lesson.document.presentation, first.presentation, `${lesson.entry.id}: presentation differs from the first unit`);
         const prefix = lesson.entry.id + '__';
         // All units share the cast, the heading style and the single board backdrop.
-        assert.deepEqual(lesson.document.assets, first.assets, `${lesson.entry.id}: assets differ from the first unit`);
+        assert.deepEqual(sharedAssets(lesson.document), sharedAssets(first), `${lesson.entry.id}: shared assets differ from the first unit`);
+        for (const [id, value] of Object.entries(lesson.document.assets) as [string, any][]) {
+            if (value.kind !== 'image') continue;
+            const asset = {...value, file: path.posix.join(path.posix.dirname(lesson.entry.source), value.file)};
+            assert.ok(!Object.hasOwn(assets, id) || assets[id].kind === 'image', `Asset collision: ${id}`);
+            if (Object.hasOwn(assets, id)) assert.deepEqual(assets[id], asset, `Conflicting image asset: ${id}`);
+            else assets[id] = asset;
+        }
         assert.deepEqual(lesson.document.textStyles, first.textStyles, `${lesson.entry.id}: text styles differ from the first unit`);
         for (const [id, actions] of Object.entries(lesson.document.scenes) as any) {
             scenes[prefix + id] = actions.map((action: any) => {

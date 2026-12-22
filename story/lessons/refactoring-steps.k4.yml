@@ -103,6 +103,10 @@ scenes:
         anchor: practice-1
         point: {block: old}
         text: 送る場所がないから、右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。
+        figure:
+          asset: blocks_steps_unused
+          alt: "上は「星を取ったを受け取ったとき」、下は「古いボーナスを受け取ったとき」の台本です。古いボーナスの帽子が赤い枠で囲まれています。"
+          caption: "消すのは送る場所がない「古いボーナス」の処理（赤い枠）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -115,6 +119,10 @@ scenes:
         anchor: practice-3
         point: {block: add, input: VALUE}
         text: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
+        figure:
+          asset: blocks_steps_points
+          alt: "上は「星を取ったを受け取ったとき」の台本で「得点を10ずつ変える」が赤い枠、下はTキーの確認の台本で条件「得点＝10」が赤い枠です。"
+          caption: "どちらも20にする二か所（赤い枠：得点を10ずつ変える・Tの得点＝10）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -169,6 +177,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_steps_unused:
+    kind: image
+    file: figures/blocks/steps-unused.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_steps_points:
+    kind: image
+    file: figures/blocks/steps-points.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

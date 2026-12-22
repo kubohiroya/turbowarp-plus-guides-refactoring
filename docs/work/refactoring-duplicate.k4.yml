@@ -101,6 +101,10 @@ scenes:
         styles: [moko]
         anchor: practice-1
         text: 候補を一つずつ開いて読むね。金と銀の星は同じルール、時計は別のルールだと分かった。
+        figure:
+          asset: blocks_duplicate_rules
+          alt: "上から金の星、銀の星、時計の受信スクリプトです。金と銀の「得点を10ずつ変える」「取った星を1ずつ変える」が赤い枠で囲まれ、時計の「残り時間」「取った時計」を変えるブロックは枠なしです。"
+          caption: "金と銀の星は同じルール（赤い枠：得点を10・取った星を1ずつ変える）。下の時計は別のルール"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -112,6 +116,10 @@ scenes:
         styles: [moko]
         anchor: practice-3
         text: 時計の受信処理はそのまま残したよ。Tを実行すると成功のまま。重複コードの検索をもう一度実行して、残った候補も読み直すね。
+        figure:
+          asset: blocks_duplicate_clock
+          alt: "「時計を取ったを受け取ったとき」の台本。残り時間を10ずつ、取った時計を1ずつ変えます。帽子が赤い枠で囲まれています。"
+          caption: "そのまま残す時計の受信処理（赤い枠）"
         waitFor: advance
     - goto: more
   more:
@@ -161,6 +169,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_duplicate_rules:
+    kind: image
+    file: figures/blocks/duplicate-rules.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_duplicate_clock:
+    kind: image
+    file: figures/blocks/duplicate-clock.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
