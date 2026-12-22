@@ -97,12 +97,20 @@ scenes:
         anchor: practice-0
         point: panel.variables
         text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
+        figure:
+          asset: blocks_move_owner
+          alt: "上は採点の処理で「取った数を1ずつ変える」、下は演出の処理で「やった！と言う」と「得点を10ずつ変える」です。演出の「得点を10ずつ変える」が赤い枠で囲まれています。"
+          caption: "得点を変えるブロックは下の演出の処理にある（赤い枠）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: add}
         text: 演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。
+        figure:
+          asset: blocks_move_target
+          alt: "上の採点の処理の「取った数を1ずつ変える」と、下の演出の処理の「得点を10ずつ変える」が赤い枠で囲まれています。下のブロックを上のブロックの下へ移します。"
+          caption: "下の「得点を10ずつ変える」（赤い枠）を、上の「取った数を1ずつ変える」（赤い枠）の下へ移す"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -114,6 +122,10 @@ scenes:
         styles: [moko]
         anchor: practice-3
         text: 試しに演出の「やった！と言う」をハットから外しても、Tは成功だった。確かめたら、元のハットへ戻すね。
+        figure:
+          asset: blocks_move_say
+          alt: "演出の処理の台本。帽子の下の「やった！と言う」が赤い枠で囲まれています。得点を移した後なので、外してもTは成功します。"
+          caption: "試しにハットから外す「やった！と言う」（赤い枠）"
         waitFor: advance
     - goto: more
   more:
@@ -163,6 +175,25 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_move_owner:
+    kind: image
+    file: figures/blocks/move-owner.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_move_target:
+    kind: image
+    file: figures/blocks/move-target.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_move_say:
+    kind: image
+    file: figures/blocks/move-say.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

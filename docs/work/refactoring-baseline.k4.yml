@@ -96,12 +96,20 @@ scenes:
         anchor: practice-0
         point: {block: tkey}
         text: まだ何も変えずに、Tのかたまりをクリックしよう。ステージに「成功」と出れば、今の動きを記録できたことになるよ。
+        figure:
+          asset: blocks_baseline_t
+          alt: "Tキーの確認の台本。得点を0にして「星を3個取る」を送って待ち、もし得点＝30なら確認結果を成功にします。帽子と条件「得点＝30」が赤い枠で囲まれています。"
+          caption: "クリックするTのかたまり（赤い枠：帽子・得点＝30を調べる条件）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: add}
         text: 右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消すよ。
+        figure:
+          asset: blocks_baseline_repeat
+          alt: "「星を3個取るを受け取ったとき」の台本。同じ「得点を10ずつ変える」が三つ続き、三つとも赤い枠で囲まれています。"
+          caption: "「3回繰り返す」一つにまとめる、三つの「得点を10ずつ変える」（赤い枠）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -162,6 +170,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_baseline_t:
+    kind: image
+    file: figures/blocks/baseline-t.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_baseline_repeat:
+    kind: image
+    file: figures/blocks/baseline-repeat.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

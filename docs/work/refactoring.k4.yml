@@ -150,6 +150,10 @@ scenes:
         point:
           block: tkey
         text: まだ何も変えずに、Tのかたまりをクリックしよう。ステージに「成功」と出れば、今の動きを記録できたことになるよ。
+        figure:
+          asset: blocks_baseline_t
+          alt: Tキーの確認の台本。得点を0にして「星を3個取る」を送って待ち、もし得点＝30なら確認結果を成功にします。帽子と条件「得点＝30」が赤い枠で囲まれています。
+          caption: クリックするTのかたまり（赤い枠：帽子・得点＝30を調べる条件）
         waitFor: advance
     - Moko.say:
         styles:
@@ -158,6 +162,10 @@ scenes:
         point:
           block: add
         text: 右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消すよ。
+        figure:
+          asset: blocks_baseline_repeat
+          alt: 「星を3個取るを受け取ったとき」の台本。同じ「得点を10ずつ変える」が三つ続き、三つとも赤い枠で囲まれています。
+          caption: 「3回繰り返す」一つにまとめる、三つの「得点を10ずつ変える」（赤い枠）
         waitFor: advance
     - Pura.say:
         styles:
@@ -363,6 +371,10 @@ scenes:
         anchor: refactoring-rename__practice-0
         point: palette.variables
         text: パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。
+        figure:
+          asset: blocks_rename_vars
+          alt: 「m1を受け取ったとき」の台本。「aをnずつ変える」が赤い枠で囲まれています。aは「得点」、nは「星1個の点数」に名前を変えます。
+          caption: 名前を変える変数 a と n を使うブロック（赤い枠：aをnずつ変える）
         waitFor: advance
     - Moko.say:
         styles:
@@ -378,6 +390,10 @@ scenes:
         point:
           block: receive
         text: 受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。
+        figure:
+          asset: blocks_rename_message
+          alt: 上からGキー、m1の受信、Tキーの台本です。Gの「m1を送って待つ」、受信の帽子、Tの「m1を送って待つ」が赤い枠で囲まれています。名前を変えた後は、三つとも「星を取った」になります。
+          caption: メッセージ名が変わるブロック（赤い枠：Gの送って待つ・受信のハット・Tの送って待つ）
         waitFor: advance
     - Moko.say:
         styles:
@@ -585,12 +601,20 @@ scenes:
         point:
           block: add
         text: 受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。
+        figure:
+          asset: blocks_extract_move
+          alt: 「遊ぶを受け取ったとき」の台本。得点と残りを初期化した後、得点と残りを変える組が二つ続きます。一番下の「得点を10ずつ変える」と「残りを-1ずつ変える」が赤い枠で囲まれています。
+          caption: 定義の下へ移す、一番下の二つ（赤い枠：得点を10・残りを-1ずつ変える）
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: refactoring-extract__practice-2
         text: 残ったもう一組をパレットへ戻して消し、受信処理の最後に「星を1個取る」を2つつなごう。
+        figure:
+          asset: blocks_extract_rest
+          alt: 編集前の「遊ぶを受け取ったとき」の台本。初期化の直後にある「得点を10ずつ変える」と「残りを-1ずつ変える」の組が赤い枠で囲まれています。
+          caption: パレットへ戻して消す、もう一組（赤い枠）。消した後に「星を1個取る」を2つつなぐ
         waitFor: advance
     - Moko.say:
         styles:
@@ -796,6 +820,10 @@ scenes:
           - moko
         anchor: refactoring-duplicate__practice-1
         text: 候補を一つずつ開いて読むね。金と銀の星は同じルール、時計は別のルールだと分かった。
+        figure:
+          asset: blocks_duplicate_rules
+          alt: 上から金の星、銀の星、時計の受信スクリプトです。金と銀の「得点を10ずつ変える」「取った星を1ずつ変える」が赤い枠で囲まれ、時計の「残り時間」「取った時計」を変えるブロックは枠なしです。
+          caption: 金と銀の星は同じルール（赤い枠：得点を10・取った星を1ずつ変える）。下の時計は別のルール
         waitFor: advance
     - Pura.say:
         styles:
@@ -810,6 +838,10 @@ scenes:
           - moko
         anchor: refactoring-duplicate__practice-3
         text: 時計の受信処理はそのまま残したよ。Tを実行すると成功のまま。重複コードの検索をもう一度実行して、残った候補も読み直すね。
+        figure:
+          asset: blocks_duplicate_clock
+          alt: 「時計を取ったを受け取ったとき」の台本。残り時間を10ずつ、取った時計を1ずつ変えます。帽子が赤い枠で囲まれています。
+          caption: そのまま残す時計の受信処理（赤い枠）
         waitFor: advance
     - goto: refactoring-duplicate__more
   refactoring-duplicate__more:
@@ -1002,6 +1034,10 @@ scenes:
         anchor: refactoring-move__practice-0
         point: panel.variables
         text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
+        figure:
+          asset: blocks_move_owner
+          alt: 上は採点の処理で「取った数を1ずつ変える」、下は演出の処理で「やった！と言う」と「得点を10ずつ変える」です。演出の「得点を10ずつ変える」が赤い枠で囲まれています。
+          caption: 得点を変えるブロックは下の演出の処理にある（赤い枠）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1010,6 +1046,10 @@ scenes:
         point:
           block: add
         text: 演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。
+        figure:
+          asset: blocks_move_target
+          alt: 上の採点の処理の「取った数を1ずつ変える」と、下の演出の処理の「得点を10ずつ変える」が赤い枠で囲まれています。下のブロックを上のブロックの下へ移します。
+          caption: 下の「得点を10ずつ変える」（赤い枠）を、上の「取った数を1ずつ変える」（赤い枠）の下へ移す
         waitFor: advance
     - Pura.say:
         styles:
@@ -1024,6 +1064,10 @@ scenes:
           - moko
         anchor: refactoring-move__practice-3
         text: 試しに演出の「やった！と言う」をハットから外しても、Tは成功だった。確かめたら、元のハットへ戻すね。
+        figure:
+          asset: blocks_move_say
+          alt: 演出の処理の台本。帽子の下の「やった！と言う」が赤い枠で囲まれています。得点を移した後なので、外してもTは成功します。
+          caption: 試しにハットから外す「やった！と言う」（赤い枠）
         waitFor: advance
     - goto: refactoring-move__more
   refactoring-move__more:
@@ -1224,6 +1268,10 @@ scenes:
         point:
           block: old
         text: 送る場所がないから、右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。
+        figure:
+          asset: blocks_steps_unused
+          alt: 上は「星を取ったを受け取ったとき」、下は「古いボーナスを受け取ったとき」の台本です。古いボーナスの帽子が赤い枠で囲まれています。
+          caption: 消すのは送る場所がない「古いボーナス」の処理（赤い枠）
         waitFor: advance
     - Pura.say:
         styles:
@@ -1240,6 +1288,10 @@ scenes:
           block: add
           input: VALUE
         text: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
+        figure:
+          asset: blocks_steps_points
+          alt: 上は「星を取ったを受け取ったとき」の台本で「得点を10ずつ変える」が赤い枠、下はTキーの確認の台本で条件「得点＝10」が赤い枠です。
+          caption: どちらも20にする二か所（赤い枠：得点を10ずつ変える・Tの得点＝10）
         waitFor: advance
     - Pura.say:
         styles:
@@ -1338,6 +1390,84 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  blocks_baseline_t:
+    kind: image
+    file: lessons/figures/blocks/baseline-t.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_baseline_repeat:
+    kind: image
+    file: lessons/figures/blocks/baseline-repeat.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_rename_vars:
+    kind: image
+    file: lessons/figures/blocks/rename-vars.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_rename_message:
+    kind: image
+    file: lessons/figures/blocks/rename-message.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_extract_move:
+    kind: image
+    file: lessons/figures/blocks/extract-move.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_extract_rest:
+    kind: image
+    file: lessons/figures/blocks/extract-rest.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_duplicate_rules:
+    kind: image
+    file: lessons/figures/blocks/duplicate-rules.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_duplicate_clock:
+    kind: image
+    file: lessons/figures/blocks/duplicate-clock.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_move_owner:
+    kind: image
+    file: lessons/figures/blocks/move-owner.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_move_target:
+    kind: image
+    file: lessons/figures/blocks/move-target.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_move_say:
+    kind: image
+    file: lessons/figures/blocks/move-say.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_steps_unused:
+    kind: image
+    file: lessons/figures/blocks/steps-unused.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_steps_points:
+    kind: image
+    file: lessons/figures/blocks/steps-points.svg
+    delivery: embedded
+    loading: eager
+    retention: story
 actors:
   Pura: PuraExplain
   Moko: MokoThink

@@ -1,0 +1,125 @@
+# 会話に添えるブロック図の定義です。npm run figures:blocks で figures/blocks/*.svg を作ります
+# （Playwright が要ります。入っていなければ先に npm i --no-save playwright）。
+# 図は練習作品のブロックを Plus Editor で描き、そのまま静的な SVG に写したものです。PNG は使いません。
+#
+# anchors: 図を添えるセリフ。project: ブロックを読む作品。target: スプライト名。
+# parts: 上から並べる台本。script は帽子ブロックから下まで、block はそのブロックだけ。
+# highlight: 赤い枠で囲むブロック。opcode（カテゴリなしの名前でもよい）・hat（所属する台本の
+#            帽子ブロック）・label（値の一致）・has（値の一部）・nth（何番目か、0から）で選びます。
+# 同じメッセージを受け取る台本が二つある単元（move）は、nth で区別します（0 が右上、1 が右下）。
+output: figures/blocks
+figures:
+  baseline:
+    - anchors: [practice-0]
+      file: baseline-t.svg
+      project: docs/work/refactoring-baseline-4.0.sb3
+      target: 講座：先に確かめ方を用意する
+      parts: [{script: {opcode: whenkeypressed, label: t}}]
+      highlight: [{opcode: whenkeypressed, label: t}, {opcode: equals}]
+      caption: クリックするTのかたまり（赤い枠：帽子・得点＝30を調べる条件）
+      alt: Tキーの確認の台本。得点を0にして「星を3個取る」を送って待ち、もし得点＝30なら確認結果を成功にします。帽子と条件「得点＝30」が赤い枠で囲まれています。
+    - anchors: [practice-1]
+      file: baseline-repeat.svg
+      project: docs/work/refactoring-baseline-4.0.sb3
+      target: 講座：先に確かめ方を用意する
+      parts: [{script: {opcode: whenbroadcastreceived}}]
+      highlight: [{opcode: changevariableby, nth: 0}, {opcode: changevariableby, nth: 1}, {opcode: changevariableby, nth: 2}]
+      caption: 「3回繰り返す」一つにまとめる、三つの「得点を10ずつ変える」（赤い枠）
+      alt: 「星を3個取るを受け取ったとき」の台本。同じ「得点を10ずつ変える」が三つ続き、三つとも赤い枠で囲まれています。
+  duplicate:
+    - anchors: [practice-1]
+      file: duplicate-rules.svg
+      project: docs/work/refactoring-duplicate-4.0.sb3
+      target: 講座：まとめる重複・残す重複
+      parts: [{script: {opcode: whenbroadcastreceived, label: 金の星を取った}}, {script: {opcode: whenbroadcastreceived, label: 銀の星を取った}}, {script: {opcode: whenbroadcastreceived, label: 時計を取った}}]
+      highlight:
+        - {opcode: changevariableby, label: 得点, hat: {opcode: whenbroadcastreceived, label: 金の星を取った}}
+        - {opcode: changevariableby, label: 取った星, hat: {opcode: whenbroadcastreceived, label: 金の星を取った}}
+        - {opcode: changevariableby, label: 得点, hat: {opcode: whenbroadcastreceived, label: 銀の星を取った}}
+        - {opcode: changevariableby, label: 取った星, hat: {opcode: whenbroadcastreceived, label: 銀の星を取った}}
+      caption: 金と銀の星は同じルール（赤い枠：得点を10・取った星を1ずつ変える）。下の時計は別のルール
+      alt: 上から金の星、銀の星、時計の受信スクリプトです。金と銀の「得点を10ずつ変える」「取った星を1ずつ変える」が赤い枠で囲まれ、時計の「残り時間」「取った時計」を変えるブロックは枠なしです。
+    - anchors: [practice-3]
+      file: duplicate-clock.svg
+      project: docs/work/refactoring-duplicate-4.0.sb3
+      target: 講座：まとめる重複・残す重複
+      parts: [{script: {opcode: whenbroadcastreceived, label: 時計を取った}}]
+      highlight: [{opcode: whenbroadcastreceived, label: 時計を取った}]
+      caption: そのまま残す時計の受信処理（赤い枠）
+      alt: 「時計を取ったを受け取ったとき」の台本。残り時間を10ずつ、取った時計を1ずつ変えます。帽子が赤い枠で囲まれています。
+  extract:
+    - anchors: [practice-1]
+      file: extract-move.svg
+      project: docs/work/refactoring-extract-4.0.sb3
+      target: 講座：かたまりを取り出す
+      parts: [{script: {opcode: whenbroadcastreceived}}]
+      highlight: [{opcode: changevariableby, nth: 2}, {opcode: changevariableby, nth: 3}]
+      caption: 定義の下へ移す、一番下の二つ（赤い枠：得点を10・残りを-1ずつ変える）
+      alt: 「遊ぶを受け取ったとき」の台本。得点と残りを初期化した後、得点と残りを変える組が二つ続きます。一番下の「得点を10ずつ変える」と「残りを-1ずつ変える」が赤い枠で囲まれています。
+    - anchors: [practice-2]
+      file: extract-rest.svg
+      project: docs/work/refactoring-extract-4.0.sb3
+      target: 講座：かたまりを取り出す
+      parts: [{script: {opcode: whenbroadcastreceived}}]
+      highlight: [{opcode: changevariableby, nth: 0}, {opcode: changevariableby, nth: 1}]
+      caption: パレットへ戻して消す、もう一組（赤い枠）。消した後に「星を1個取る」を2つつなぐ
+      alt: 編集前の「遊ぶを受け取ったとき」の台本。初期化の直後にある「得点を10ずつ変える」と「残りを-1ずつ変える」の組が赤い枠で囲まれています。
+  move:
+    - anchors: [practice-0]
+      file: move-owner.svg
+      project: docs/work/refactoring-move-4.0.sb3
+      target: 講座：持ち主へ移す
+      parts: [{script: {opcode: whenbroadcastreceived, nth: 0}}, {script: {opcode: whenbroadcastreceived, nth: 1}}]
+      highlight: [{opcode: changevariableby, label: 得点}]
+      caption: 得点を変えるブロックは下の演出の処理にある（赤い枠）
+      alt: 上は採点の処理で「取った数を1ずつ変える」、下は演出の処理で「やった！と言う」と「得点を10ずつ変える」です。演出の「得点を10ずつ変える」が赤い枠で囲まれています。
+    - anchors: [practice-1]
+      file: move-target.svg
+      project: docs/work/refactoring-move-4.0.sb3
+      target: 講座：持ち主へ移す
+      parts: [{script: {opcode: whenbroadcastreceived, nth: 0}}, {script: {opcode: whenbroadcastreceived, nth: 1}}]
+      highlight: [{opcode: changevariableby, label: 取った数}, {opcode: changevariableby, label: 得点}]
+      caption: 下の「得点を10ずつ変える」（赤い枠）を、上の「取った数を1ずつ変える」（赤い枠）の下へ移す
+      alt: 上の採点の処理の「取った数を1ずつ変える」と、下の演出の処理の「得点を10ずつ変える」が赤い枠で囲まれています。下のブロックを上のブロックの下へ移します。
+    - anchors: [practice-3]
+      file: move-say.svg
+      project: docs/work/refactoring-move-4.0.sb3
+      target: 講座：持ち主へ移す
+      parts: [{script: {opcode: whenbroadcastreceived, nth: 1}}]
+      highlight: [{opcode: say, label: やった！}]
+      caption: 試しにハットから外す「やった！と言う」（赤い枠）
+      alt: 演出の処理の台本。帽子の下の「やった！と言う」が赤い枠で囲まれています。得点を移した後なので、外してもTは成功します。
+  rename:
+    - anchors: [practice-0]
+      file: rename-vars.svg
+      project: docs/work/refactoring-rename-4.0.sb3
+      target: 講座：名前で意図を伝える
+      parts: [{script: {opcode: whenbroadcastreceived}}]
+      highlight: [{opcode: changevariableby}]
+      caption: 名前を変える変数 a と n を使うブロック（赤い枠：aをnずつ変える）
+      alt: 「m1を受け取ったとき」の台本。「aをnずつ変える」が赤い枠で囲まれています。aは「得点」、nは「星1個の点数」に名前を変えます。
+    - anchors: [practice-2]
+      file: rename-message.svg
+      project: docs/work/refactoring-rename-4.0.sb3
+      target: 講座：名前で意図を伝える
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: whenbroadcastreceived}}, {script: {opcode: whenkeypressed, label: t}}]
+      highlight: [{opcode: broadcastandwait, hat: {opcode: whenkeypressed, label: g}}, {opcode: whenbroadcastreceived}, {opcode: broadcastandwait, hat: {opcode: whenkeypressed, label: t}}]
+      caption: メッセージ名が変わるブロック（赤い枠：Gの送って待つ・受信のハット・Tの送って待つ）
+      alt: 上からGキー、m1の受信、Tキーの台本です。Gの「m1を送って待つ」、受信の帽子、Tの「m1を送って待つ」が赤い枠で囲まれています。名前を変えた後は、三つとも「星を取った」になります。
+  steps:
+    - anchors: [practice-1]
+      file: steps-unused.svg
+      project: docs/work/refactoring-steps-4.0.sb3
+      target: 講座：小さく記録して進める
+      parts: [{script: {opcode: whenbroadcastreceived, label: 星を取った}}, {script: {opcode: whenbroadcastreceived, label: 古いボーナス}}]
+      highlight: [{opcode: whenbroadcastreceived, label: 古いボーナス}]
+      caption: 消すのは送る場所がない「古いボーナス」の処理（赤い枠）
+      alt: 上は「星を取ったを受け取ったとき」、下は「古いボーナスを受け取ったとき」の台本です。古いボーナスの帽子が赤い枠で囲まれています。
+    - anchors: [practice-3]
+      file: steps-points.svg
+      project: docs/work/refactoring-steps-4.0.sb3
+      target: 講座：小さく記録して進める
+      parts: [{script: {opcode: whenbroadcastreceived, label: 星を取った}}, {script: {opcode: whenkeypressed, label: t}}]
+      highlight: [{opcode: changevariableby, label: '10', hat: {opcode: whenbroadcastreceived, label: 星を取った}}, {opcode: equals}]
+      caption: どちらも20にする二か所（赤い枠：得点を10ずつ変える・Tの得点＝10）
+      alt: 上は「星を取ったを受け取ったとき」の台本で「得点を10ずつ変える」が赤い枠、下はTキーの確認の台本で条件「得点＝10」が赤い枠です。
