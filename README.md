@@ -66,8 +66,10 @@ npm run check:dsl
 
 ## 講座テンプレート
 
-アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://www.npmjs.com/package/@kubohiroya/turbowarp-plus-guides-template/v/0.2.0) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
+アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://www.npmjs.com/package/@kubohiroya/turbowarp-plus-guides-template/v/0.2.1) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
 
 ### 用語索引
 
 [用語索引](https://kubohiroya.github.io/turbowarp-plus-guides-refactoring/glossary.html)は、会話の初出に説明を添え、該当する台本にリンクします。見出しは story/terms.tsv に ID・用語・読み・定義の順で記入し、`npm run build:talk` で再生成、`npm run check:glossary` で確認します。共通処理の版は glossary.lock.json に固定しています。
+
+操作を案内する台詞に `point` を指定し、共通テンプレートで対象を検証して `guideAutoPopout` を有効にします。とびだすガイドをオフにすると、同じタブでは次の単元でもその選択を保ちます。
