@@ -23,6 +23,12 @@
 | 持ち主へ移す | 演出の処理にある加点を採点の処理へ移す | 変数の一覧の「変更」の数 |
 | 小さく記録して進める | 使われていない処理を消し、点数の変更は別に記録する | 検索、メッセージ、ブロックの差分 |
 
+## Webの学習記録
+
+[第4単元の「自分で試す」](https://kubohiroya.github.io/turbowarp-plus-guides-refactoring/talk-lessons/#chapter-04) では、問題を開く前に「この単元の学習記録」で保存欄 A〜D を選ぶと、正誤・回答回数・利用したヒント・実習の自己申告をこのブラウザーに残せます。再開するときは同じ欄を選んでください。一時利用のままならページを閉じると記録は消えます。
+
+保存欄は同じブラウザーを使う人にも見えます。共有端末では必要に応じて単元の記録をJSONに書き出し、「この欄を消す」で削除してください。同じ教材版で読み込めます。入力した答えや作品は保存されず、教員への自動送信もありません。
+
 ## 台本を編集する
 
 正本は [story/lessons/](story/lessons/) の各 `.k4.yml` です。`variables.title`、`variables.summary`、4場面の `Pura.say` / `Moko.say` を編集します。会話は「動機 → 機能 → 使い方 → 補足」の順です。セリフの追加は台本だけで行えます。各セリフに重複しない `anchor` と、話者に合わせた `styles: [pura]`（薄い青の吹き出し）または `styles: [moko]`（薄い緑の吹き出し）を付け、`waitFor: advance` を指定します。
@@ -66,7 +72,7 @@ npm run check:dsl
 
 ## 講座テンプレート
 
-アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://www.npmjs.com/package/@kubohiroya/turbowarp-plus-guides-template/v/0.3.1) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
+アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://www.npmjs.com/package/@kubohiroya/turbowarp-plus-guides-template/v/0.5.0) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
 
 ### 用語索引
 
