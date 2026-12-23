@@ -67,3 +67,7 @@ npm run check:dsl
 ## 講座テンプレート
 
 アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://github.com/kubohiroya/turbowarp-plus-guides-template/tree/d9f74936a3c149c3d3f5ae250f363ddc227d9c90) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
+
+### 用語索引
+
+[用語索引](https://kubohiroya.github.io/turbowarp-plus-guides-refactoring/glossary.html)は、会話の初出に説明を添え、該当する台本にリンクします。見出しは story/terms.tsv に ID・用語・読み・定義の順で記入し、`npm run build:talk` で再生成、`npm run check:glossary` で確認します。共通処理の版は glossary.lock.json に固定しています。
