@@ -180,19 +180,19 @@
             },
             {
               "label": "機能ガイド：メッセージ",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#messages"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#messages"
             },
             {
               "label": "機能ガイド：検索",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/search/#project-search"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/search/#project-search"
             },
             {
               "label": "機能ガイド：ブロックの差分",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#block-diff"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/git/#block-diff"
             },
             {
               "label": "機能ガイド：コミット",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/github/#commit"
             }
           ]
         },
@@ -371,19 +371,19 @@
             },
             {
               "label": "機能ガイド：メッセージ",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#messages"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#messages"
             },
             {
               "label": "機能ガイド：検索",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/search/#project-search"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/search/#project-search"
             },
             {
               "label": "機能ガイド：ブロックの差分",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/git/#block-diff"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/git/#block-diff"
             },
             {
               "label": "機能ガイド：コミット",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/github/#commit"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/github/#commit"
             }
           ]
         }

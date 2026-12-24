@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "title": "プラとモコのリファクタリング講座",
-  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "issue": "kubohiroya/turbowarp-plus-guides-editor#5",
   "app": {
     "formatVersion": 1,
     "repository": "kubohiroya/turbowarp-kamishibai-app",
@@ -27,7 +27,7 @@
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
     "scripts/kamishibai-loader.ts": "e4a9618a3547ea9e7807b8c9af78e6a586b10daa2cdf9378d313d67d126845eb",
-    "scripts/build-dsl-lessons.ts": "0c19d8ac562a7944af515cb2b9223ec9d69830e78e164b51ac2a7fb9bd7e25e2",
+    "scripts/build-dsl-lessons.ts": "5849b4ca6fdf36e7e726a2078ef6b3488cd197ad58d8e0c94830248fbff6764f",
     "scripts/lesson-dsl.ts": "0aa175ef465ee427418fd4cf645c93edf6f0430be36df34f0e779d48ecc8a4b6",
     "story/course.json": "eb5164dda235e55ee57ee600e1dacd4db3365cef442a756618a8fb97b0147931",
     "story/lessons/refactoring-baseline.k4.yml": "fb72f2a23a1e6a2623dffb14809d82434910c991219dd487b6f797a31214f615",
