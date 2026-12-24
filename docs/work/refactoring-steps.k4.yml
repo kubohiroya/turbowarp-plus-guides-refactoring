@@ -120,9 +120,9 @@ scenes:
         point: {block: add, input: VALUE}
         text: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
         figure:
-          asset: blocks_steps_points
-          alt: "上は「星を取ったを受け取ったとき」の台本で「得点を10ずつ変える」が赤い枠、下はTキーの確認の台本で条件「得点＝10」が赤い枠です。"
-          caption: "どちらも20にする二か所（赤い枠：得点を10ずつ変える・Tの得点＝10）"
+          asset: result_steps_practice_3
+          alt: "「得点を20ずつ変える」と、Tの「得点＝20」が赤い枠で囲まれている。得点は20、確認結果は成功。"
+          caption: "加点と期待値を、どちらも20に変えた後"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -177,16 +177,14 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_steps_practice_3:
+    kind: image
+    file: figures/results/steps-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_steps_unused:
     kind: image
     file: figures/blocks/steps-unused.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_steps_points:
-    kind: image
-    file: figures/blocks/steps-points.svg
     delivery: embedded
     loading: eager
     retention: story

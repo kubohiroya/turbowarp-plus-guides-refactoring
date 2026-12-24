@@ -121,6 +121,10 @@ scenes:
         anchor: practice-3
         point: {block: tkey}
         text: Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。
+        figure:
+          asset: result_extract_practice_3
+          alt: "「定義 星を1個取る」に「得点を10ずつ変える」と「残りを−1ずつ変える」が入り、受信処理では「星を1個取る」が二つ並んで赤い枠で囲まれている。得点は20、残りは1、確認結果は成功。"
+          caption: "取り出した後：2か所から呼び出し、Tは成功"
         waitFor: advance
     - goto: more
   more:
@@ -170,6 +174,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_extract_practice_3:
+    kind: image
+    file: figures/results/extract-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_extract_move:
     kind: image

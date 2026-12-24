@@ -15,7 +15,8 @@
     "build:dsl": "node scripts/build-dsl-lessons.ts",
     "check:dsl": "node --test test/lesson-dsl.test.ts",
     "build:figures": "node scripts/build-figures.ts",
-    "figures:blocks": "node scripts/render-block-figures.mjs"
+    "figures:blocks": "node scripts/render-block-figures.mjs",
+    "figures:results": "node scripts/render-result-figures.mjs"
   },
   "dependencies": {
     "@kubohiroya/turbowarp-kamishibai-app": "4.0.124",

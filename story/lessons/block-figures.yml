@@ -115,11 +115,3 @@ figures:
       highlight: [{opcode: whenbroadcastreceived, label: 古いボーナス}]
       caption: 消すのは送る場所がない「古いボーナス」の処理（赤い枠）
       alt: 上は「星を取ったを受け取ったとき」、下は「古いボーナスを受け取ったとき」の台本です。古いボーナスの帽子が赤い枠で囲まれています。
-    - anchors: [practice-3]
-      file: steps-points.svg
-      project: docs/work/refactoring-steps-4.0.sb3
-      target: 講座：小さく記録して進める
-      parts: [{script: {opcode: whenbroadcastreceived, label: 星を取った}}, {script: {opcode: whenkeypressed, label: t}}]
-      highlight: [{opcode: changevariableby, label: '10', hat: {opcode: whenbroadcastreceived, label: 星を取った}}, {opcode: equals}]
-      caption: どちらも20にする二か所（赤い枠：得点を10ずつ変える・Tの得点＝10）
-      alt: 上は「星を取ったを受け取ったとき」の台本で「得点を10ずつ変える」が赤い枠、下はTキーの確認の台本で条件「得点＝10」が赤い枠です。

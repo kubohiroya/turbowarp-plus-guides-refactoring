@@ -121,81 +121,89 @@
 <span class="ln" id="L121">121</span>        anchor: practice-3
 <span class="ln" id="L122">122</span>        point: {block: tkey}
 <span class="ln" id="L123">123</span>        text: Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。
-<span class="ln" id="L124">124</span>        waitFor: advance
-</div><span class="ln" id="L125">125</span>    - goto: more
-<span class="ln" id="L126">126</span><span id="scene-more"></span>  more:
-<span class="ln" id="L127">127</span>    # 4 補足
-<span class="ln" id="L128">128</span>    - stage: board
-<span class="ln" id="L129">129</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
-<span class="ln" id="L130">130</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
-<span class="ln" id="L131">131</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
-<span class="ln" id="L132">132</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
-<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--question">会話で読む</a><span class="ln" id="L133">133</span>    - Pura.say:
-<span class="ln" id="L134">134</span>        styles: [pura]
-<span class="ln" id="L135">135</span>        anchor: question
-<span class="ln" id="L136">136</span>        text: |-
-<span class="ln" id="L137">137</span>          ブロック定義に取り出すのはどちら？
-<span class="ln" id="L138">138</span>          A：一言で名前を言える、まとまった仕事
-<span class="ln" id="L139">139</span>          B：長くなった場所を、ちょうど半分で切ったもの
-<span class="ln" id="L140">140</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
-<span class="ln" id="L141">141</span>        waitFor: advance
-</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--explanation">会話で読む</a><span class="ln" id="L142">142</span>    - Pura.say:
-<span class="ln" id="L143">143</span>        styles: [pura]
-<span class="ln" id="L144">144</span>        anchor: explanation
-<span class="ln" id="L145">145</span>        text: A。名前で仕事が伝わると、呼び出す側を読むだけで流れが分かる。
-<span class="ln" id="L146">146</span>        waitFor: advance
-</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--caution-0">会話で読む</a><span class="ln" id="L147">147</span>    - Pura.say:
-<span class="ln" id="L148">148</span>        styles: [pura]
-<span class="ln" id="L149">149</span>        anchor: caution-0
-<span class="ln" id="L150">150</span>        text: 取り出したブロックが、ほかの場所の値に頼っていないか確かめよう。必要な値を入力として渡すと、定義だけを読んでも分かる。
-<span class="ln" id="L151">151</span>        waitFor: advance
-</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--caution-1">会話で読む</a><span class="ln" id="L152">152</span>    - Moko.say:
-<span class="ln" id="L153">153</span>        styles: [moko]
-<span class="ln" id="L154">154</span>        anchor: caution-1
-<span class="ln" id="L155">155</span>        text: この単元は、取り出す前の作品から始まる。前の単元で作った定義はないから、ここで新しく作るね。
-<span class="ln" id="L156">156</span>        waitFor: advance
-</div><span class="ln" id="L157">157</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--takeaway">会話で読む</a><span class="ln" id="L158">158</span>    - Moko.say:
-<span class="ln" id="L159">159</span>        styles: [moko]
-<span class="ln" id="L160">160</span>        anchor: takeaway
-<span class="ln" id="L161">161</span>        text: |-
-<span class="ln" id="L162">162</span>          名前を言える仕事を取り出すね。
-<span class="ln" id="L163">163</span>          取り出したあとも、同じ確かめ方で結果を比べられる。
-<span class="ln" id="L164">164</span>        waitFor: advance
-</div><span class="ln" id="L165">165</span>bubbleStyles:
-<span class="ln" id="L166">166</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L167">167</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L168">168</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L169">169</span>textStyles:
-<span class="ln" id="L170">170</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L171">171</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L172">172</span>assets:
-<span class="ln" id="L173">173</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L174">174</span>  blocks_extract_move:
-<span class="ln" id="L175">175</span>    kind: image
-<span class="ln" id="L176">176</span>    file: figures/blocks/extract-move.svg
-<span class="ln" id="L177">177</span>    delivery: embedded
-<span class="ln" id="L178">178</span>    loading: eager
-<span class="ln" id="L179">179</span>    retention: story
-<span class="ln" id="L180">180</span>  blocks_extract_rest:
-<span class="ln" id="L181">181</span>    kind: image
-<span class="ln" id="L182">182</span>    file: figures/blocks/extract-rest.svg
-<span class="ln" id="L183">183</span>    delivery: embedded
-<span class="ln" id="L184">184</span>    loading: eager
-<span class="ln" id="L185">185</span>    retention: story
-<span class="ln" id="L186">186</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L187">187</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L188">188</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L189">189</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L190">190</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L191">191</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L192">192</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L193">193</span>cover: { backdrop: board }
-<span class="ln" id="L194">194</span>controls:
-<span class="ln" id="L195">195</span>  keymaps:
-<span class="ln" id="L196">196</span>    tutorial:
-<span class="ln" id="L197">197</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L198">198</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L199">199</span>      ArrowUp: history.previousScene
-<span class="ln" id="L200">200</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L124">124</span>        figure:
+<span class="ln" id="L125">125</span>          asset: result_extract_practice_3
+<span class="ln" id="L126">126</span>          alt: &quot;「定義 星を1個取る」に「得点を10ずつ変える」と「残りを−1ずつ変える」が入り、受信処理では「星を1個取る」が二つ並んで赤い枠で囲まれている。得点は20、残りは1、確認結果は成功。&quot;
+<span class="ln" id="L127">127</span>          caption: &quot;取り出した後：2か所から呼び出し、Tは成功&quot;
+<span class="ln" id="L128">128</span>        waitFor: advance
+</div><span class="ln" id="L129">129</span>    - goto: more
+<span class="ln" id="L130">130</span><span id="scene-more"></span>  more:
+<span class="ln" id="L131">131</span>    # 4 補足
+<span class="ln" id="L132">132</span>    - stage: board
+<span class="ln" id="L133">133</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+<span class="ln" id="L134">134</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+<span class="ln" id="L135">135</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+<span class="ln" id="L136">136</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
+<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--question">会話で読む</a><span class="ln" id="L137">137</span>    - Pura.say:
+<span class="ln" id="L138">138</span>        styles: [pura]
+<span class="ln" id="L139">139</span>        anchor: question
+<span class="ln" id="L140">140</span>        text: |-
+<span class="ln" id="L141">141</span>          ブロック定義に取り出すのはどちら？
+<span class="ln" id="L142">142</span>          A：一言で名前を言える、まとまった仕事
+<span class="ln" id="L143">143</span>          B：長くなった場所を、ちょうど半分で切ったもの
+<span class="ln" id="L144">144</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L145">145</span>        waitFor: advance
+</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--explanation">会話で読む</a><span class="ln" id="L146">146</span>    - Pura.say:
+<span class="ln" id="L147">147</span>        styles: [pura]
+<span class="ln" id="L148">148</span>        anchor: explanation
+<span class="ln" id="L149">149</span>        text: A。名前で仕事が伝わると、呼び出す側を読むだけで流れが分かる。
+<span class="ln" id="L150">150</span>        waitFor: advance
+</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--caution-0">会話で読む</a><span class="ln" id="L151">151</span>    - Pura.say:
+<span class="ln" id="L152">152</span>        styles: [pura]
+<span class="ln" id="L153">153</span>        anchor: caution-0
+<span class="ln" id="L154">154</span>        text: 取り出したブロックが、ほかの場所の値に頼っていないか確かめよう。必要な値を入力として渡すと、定義だけを読んでも分かる。
+<span class="ln" id="L155">155</span>        waitFor: advance
+</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--caution-1">会話で読む</a><span class="ln" id="L156">156</span>    - Moko.say:
+<span class="ln" id="L157">157</span>        styles: [moko]
+<span class="ln" id="L158">158</span>        anchor: caution-1
+<span class="ln" id="L159">159</span>        text: この単元は、取り出す前の作品から始まる。前の単元で作った定義はないから、ここで新しく作るね。
+<span class="ln" id="L160">160</span>        waitFor: advance
+</div><span class="ln" id="L161">161</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#refactoring-extract--takeaway">会話で読む</a><span class="ln" id="L162">162</span>    - Moko.say:
+<span class="ln" id="L163">163</span>        styles: [moko]
+<span class="ln" id="L164">164</span>        anchor: takeaway
+<span class="ln" id="L165">165</span>        text: |-
+<span class="ln" id="L166">166</span>          名前を言える仕事を取り出すね。
+<span class="ln" id="L167">167</span>          取り出したあとも、同じ確かめ方で結果を比べられる。
+<span class="ln" id="L168">168</span>        waitFor: advance
+</div><span class="ln" id="L169">169</span>bubbleStyles:
+<span class="ln" id="L170">170</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L171">171</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L172">172</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L173">173</span>textStyles:
+<span class="ln" id="L174">174</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L175">175</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L176">176</span>assets:
+<span class="ln" id="L177">177</span>  result_extract_practice_3:
+<span class="ln" id="L178">178</span>    kind: image
+<span class="ln" id="L179">179</span>    file: figures/results/extract-practice-3.svg
+<span class="ln" id="L180">180</span>    delivery: embedded
+<span class="ln" id="L181">181</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L182">182</span>  blocks_extract_move:
+<span class="ln" id="L183">183</span>    kind: image
+<span class="ln" id="L184">184</span>    file: figures/blocks/extract-move.svg
+<span class="ln" id="L185">185</span>    delivery: embedded
+<span class="ln" id="L186">186</span>    loading: eager
+<span class="ln" id="L187">187</span>    retention: story
+<span class="ln" id="L188">188</span>  blocks_extract_rest:
+<span class="ln" id="L189">189</span>    kind: image
+<span class="ln" id="L190">190</span>    file: figures/blocks/extract-rest.svg
+<span class="ln" id="L191">191</span>    delivery: embedded
+<span class="ln" id="L192">192</span>    loading: eager
+<span class="ln" id="L193">193</span>    retention: story
+<span class="ln" id="L194">194</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L195">195</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L196">196</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L197">197</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L198">198</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L199">199</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L200">200</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L201">201</span>cover: { backdrop: board }
+<span class="ln" id="L202">202</span>controls:
+<span class="ln" id="L203">203</span>  keymaps:
+<span class="ln" id="L204">204</span>    tutorial:
+<span class="ln" id="L205">205</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L206">206</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L207">207</span>      ArrowUp: history.previousScene
+<span class="ln" id="L208">208</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>
