@@ -181,11 +181,11 @@
             },
             {
               "label": "機能ガイド：ハットと関数",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#functions"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#functions"
             },
             {
               "label": "機能ガイド：呼び出し関係",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#call-graph"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#call-graph"
             }
           ]
         },
@@ -346,11 +346,11 @@
             },
             {
               "label": "機能ガイド：ハットと関数",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#functions"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#functions"
             },
             {
               "label": "機能ガイド：呼び出し関係",
-              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#call-graph"
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#call-graph"
             }
           ]
         }
