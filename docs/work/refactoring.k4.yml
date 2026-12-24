@@ -268,7 +268,7 @@ scenes:
         styles:
           - moko
         anchor: refactoring-rename__want
-        text: 変数の「a」と「n」、メッセージの「m1」が何なのか、作った私でも忘れちゃった。「a」って、あれのaだっけ……？
+        text: 変数の「a」と「n」、メッセージの「m1」が何なのか、作ったぼくでも忘れちゃった。「a」って、あれのaだっけ……？
         waitFor: advance
     - Pura.say:
         styles:
