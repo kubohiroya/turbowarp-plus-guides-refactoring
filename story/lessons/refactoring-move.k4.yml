@@ -117,6 +117,10 @@ scenes:
         anchor: practice-2
         point: {block: tkey}
         text: Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。
+        figure:
+          asset: result_move_practice_2
+          alt: "採点の処理に「取った数を1ずつ変える」と「得点を10ずつ変える」が並び、移したブロックが赤い枠で囲まれている。演出は「やった！と言う」だけ。確認結果は成功。"
+          caption: "得点の加点を採点の処理へ移した後"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -175,6 +179,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_move_practice_2:
+    kind: image
+    file: figures/results/move-practice-2.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_move_owner:
     kind: image

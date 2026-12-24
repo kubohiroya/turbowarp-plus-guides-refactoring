@@ -111,6 +111,10 @@ scenes:
         anchor: practice-2
         point: {block: gold}
         text: 「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。
+        figure:
+          asset: result_duplicate_practice_2
+          alt: "「定義 星を1個数える」の中に得点と取った星の処理が入り、金と銀の受信処理は、赤い枠の呼び出し一つだけになっている。得点は20、残り時間は40、確認結果は成功。"
+          caption: "同じルールの二つだけを、一つの定義にまとめた後"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -169,6 +173,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_duplicate_practice_2:
+    kind: image
+    file: figures/results/duplicate-practice-2.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_duplicate_rules:
     kind: image

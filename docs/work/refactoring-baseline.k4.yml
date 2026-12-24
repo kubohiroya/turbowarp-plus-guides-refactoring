@@ -116,11 +116,19 @@ scenes:
         anchor: practice-2
         point: {block: tkey}
         text: もう一度Tを実行しよう。成功のままなら、得点30という動きは変わっていないよ。
+        figure:
+          asset: result_baseline_practice_2
+          alt: "「3回繰り返す」の中に「得点を10ずつ変える」が一つ入り、赤い枠で囲まれている。得点は30、確認結果は成功。"
+          caption: "まとめた後も、Tは成功"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
         text: 試しに繰り返しを2回にしてTを実行すると、失敗になった。違いを見分けられると分かったから、3回に戻して成功を確かめるね。
+        figure:
+          asset: result_baseline_practice_3
+          alt: "「2回繰り返す」が赤い枠で囲まれている。得点は20、確認結果は失敗。"
+          caption: "2回にすると、Tは失敗を見つける"
         waitFor: advance
     - goto: more
   more:
@@ -170,6 +178,14 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_baseline_practice_3:
+    kind: image
+    file: figures/results/baseline-practice-3.svg
+    delivery: embedded
+  result_baseline_practice_2:
+    kind: image
+    file: figures/results/baseline-practice-2.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_baseline_t:
     kind: image

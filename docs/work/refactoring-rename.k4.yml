@@ -32,7 +32,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "変数の「a」と「n」、メッセージの「m1」が何なのか、作った私でも忘れちゃった。「a」って、あれのaだっけ……？"
+        text: "変数の「a」と「n」、メッセージの「m1」が何なのか、作ったぼくでも忘れちゃった。「a」って、あれのaだっけ……？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -122,6 +122,10 @@ scenes:
         anchor: practice-3
         point: {block: tkey}
         text: Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。
+        figure:
+          asset: result_rename_practice_3
+          alt: "「星を取ったを受け取ったとき」「得点を星1個の点数ずつ変える」に変わっている。得点は10、確認結果は成功。"
+          caption: "名前を変えた後も、Tは成功"
         waitFor: advance
     - goto: more
   more:
@@ -171,6 +175,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_rename_practice_3:
+    kind: image
+    file: figures/results/rename-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_rename_vars:
     kind: image

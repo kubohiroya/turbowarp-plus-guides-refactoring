@@ -174,12 +174,20 @@ scenes:
         point:
           block: tkey
         text: もう一度Tを実行しよう。成功のままなら、得点30という動きは変わっていないよ。
+        figure:
+          asset: result_baseline_practice_2
+          alt: 「3回繰り返す」の中に「得点を10ずつ変える」が一つ入り、赤い枠で囲まれている。得点は30、確認結果は成功。
+          caption: まとめた後も、Tは成功
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: refactoring-baseline__practice-3
         text: 試しに繰り返しを2回にしてTを実行すると、失敗になった。違いを見分けられると分かったから、3回に戻して成功を確かめるね。
+        figure:
+          asset: result_baseline_practice_3
+          alt: 「2回繰り返す」が赤い枠で囲まれている。得点は20、確認結果は失敗。
+          caption: 2回にすると、Tは失敗を見つける
         waitFor: advance
     - goto: refactoring-baseline__more
   refactoring-baseline__more:
@@ -268,7 +276,7 @@ scenes:
         styles:
           - moko
         anchor: refactoring-rename__want
-        text: 変数の「a」と「n」、メッセージの「m1」が何なのか、作った私でも忘れちゃった。「a」って、あれのaだっけ……？
+        text: 変数の「a」と「n」、メッセージの「m1」が何なのか、作ったぼくでも忘れちゃった。「a」って、あれのaだっけ……？
         waitFor: advance
     - Pura.say:
         styles:
@@ -402,6 +410,10 @@ scenes:
         point:
           block: tkey
         text: Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。
+        figure:
+          asset: result_rename_practice_3
+          alt: 「星を取ったを受け取ったとき」「得点を星1個の点数ずつ変える」に変わっている。得点は10、確認結果は成功。
+          caption: 名前を変えた後も、Tは成功
         waitFor: advance
     - goto: refactoring-rename__more
   refactoring-rename__more:
@@ -623,6 +635,10 @@ scenes:
         point:
           block: tkey
         text: Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。
+        figure:
+          asset: result_extract_practice_3
+          alt: 「定義 星を1個取る」に「得点を10ずつ変える」と「残りを−1ずつ変える」が入り、受信処理では「星を1個取る」が二つ並んで赤い枠で囲まれている。得点は20、残りは1、確認結果は成功。
+          caption: 取り出した後：2か所から呼び出し、Tは成功
         waitFor: advance
     - goto: refactoring-extract__more
   refactoring-extract__more:
@@ -832,6 +848,10 @@ scenes:
         point:
           block: gold
         text: 「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。
+        figure:
+          asset: result_duplicate_practice_2
+          alt: 「定義 星を1個数える」の中に得点と取った星の処理が入り、金と銀の受信処理は、赤い枠の呼び出し一つだけになっている。得点は20、残り時間は40、確認結果は成功。
+          caption: 同じルールの二つだけを、一つの定義にまとめた後
         waitFor: advance
     - Moko.say:
         styles:
@@ -1058,6 +1078,10 @@ scenes:
         point:
           block: tkey
         text: Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。
+        figure:
+          asset: result_move_practice_2
+          alt: 採点の処理に「取った数を1ずつ変える」と「得点を10ずつ変える」が並び、移したブロックが赤い枠で囲まれている。演出は「やった！と言う」だけ。確認結果は成功。
+          caption: 得点の加点を採点の処理へ移した後
         waitFor: advance
     - Moko.say:
         styles:
@@ -1289,9 +1313,9 @@ scenes:
           input: VALUE
         text: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
         figure:
-          asset: blocks_steps_points
-          alt: 上は「星を取ったを受け取ったとき」の台本で「得点を10ずつ変える」が赤い枠、下はTキーの確認の台本で条件「得点＝10」が赤い枠です。
-          caption: どちらも20にする二か所（赤い枠：得点を10ずつ変える・Tの得点＝10）
+          asset: result_steps_practice_3
+          alt: 「得点を20ずつ変える」と、Tの「得点＝20」が赤い枠で囲まれている。得点は20、確認結果は成功。
+          caption: 加点と期待値を、どちらも20に変えた後
         waitFor: advance
     - Pura.say:
         styles:
@@ -1390,6 +1414,14 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  result_baseline_practice_3:
+    kind: image
+    file: lessons/figures/results/baseline-practice-3.svg
+    delivery: embedded
+  result_baseline_practice_2:
+    kind: image
+    file: lessons/figures/results/baseline-practice-2.svg
+    delivery: embedded
   blocks_baseline_t:
     kind: image
     file: lessons/figures/blocks/baseline-t.svg
@@ -1402,6 +1434,10 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_rename_practice_3:
+    kind: image
+    file: lessons/figures/results/rename-practice-3.svg
+    delivery: embedded
   blocks_rename_vars:
     kind: image
     file: lessons/figures/blocks/rename-vars.svg
@@ -1414,6 +1450,10 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_extract_practice_3:
+    kind: image
+    file: lessons/figures/results/extract-practice-3.svg
+    delivery: embedded
   blocks_extract_move:
     kind: image
     file: lessons/figures/blocks/extract-move.svg
@@ -1426,6 +1466,10 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_duplicate_practice_2:
+    kind: image
+    file: lessons/figures/results/duplicate-practice-2.svg
+    delivery: embedded
   blocks_duplicate_rules:
     kind: image
     file: lessons/figures/blocks/duplicate-rules.svg
@@ -1438,6 +1482,10 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_move_practice_2:
+    kind: image
+    file: lessons/figures/results/move-practice-2.svg
+    delivery: embedded
   blocks_move_owner:
     kind: image
     file: lessons/figures/blocks/move-owner.svg
@@ -1456,15 +1504,13 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_steps_practice_3:
+    kind: image
+    file: lessons/figures/results/steps-practice-3.svg
+    delivery: embedded
   blocks_steps_unused:
     kind: image
     file: lessons/figures/blocks/steps-unused.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_steps_points:
-    kind: image
-    file: lessons/figures/blocks/steps-points.svg
     delivery: embedded
     loading: eager
     retention: story
