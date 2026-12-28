@@ -1,0 +1,1529 @@
+# The whole course, generated from the translated units. You can edit it inside the project.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+variables:
+  title: Refactoring with Pura and Moko
+  summary: Prepare a check first, then tidy up names, chunks, duplicates and owners little by little, keeping what you see from the outside the same.
+scenes:
+  refactoring-baseline__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Prepare the check first
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-baseline__want
+        text: There are three "change score by 10" blocks in a row at the top right, and they're hard to read. I want to rewrite them neatly. Before you clean a room, you should take a photo of where everything was.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__clarify
+        text: So after rewriting, you still want 3 stars to give 30 points?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-baseline__answer
+        text: Yes. I want to change how it's written, but keep the score as it is.
+        waitFor: advance
+    - goto: refactoring-baseline__feature
+  refactoring-baseline__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Prepare the check first
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__capability
+        text: You can decide how to check the result before you change anything, and see that it is the same before and after tidying up.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-baseline__feature-0
+        text: Right, let's rewrite it now. I can see later whether it works.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__feature-1
+        text: Let's decide on the check first. If you wait until you've rewritten it, you may not remember what the original result was.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__feature-2
+        text: "Tidying up how code is written while keeping what you see from the outside the same is called refactoring. In this practice, the T script is the check: it looks at whether the score becomes 30."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-baseline__how
+        text: I want to try "Prepare the check first" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: refactoring-baseline__practice
+  refactoring-baseline__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Prepare the check first
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the T script is the check that compares before and after you tidy up. Run the G and T scripts by clicking them in the code area.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__practice-0
+        point:
+          block: tkey
+        text: Before you change anything, click the T script. If "pass" shows on the stage, you've recorded how it works now.
+        figure:
+          asset: blocks_baseline_t
+          alt: The T key check. It sets score to 0, broadcasts "take three stars" and waits, and if score = 30, sets check result to pass. The hat and the condition "score = 30" are outlined in red.
+          caption: The T script to click (the hat and the condition score = 30 outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-baseline__practice-1
+        point:
+          block: add
+        text: I'll put the three "change score by 10" blocks at the top right into just one inside "repeat 3". I'll drag the extra blocks back to the palette to delete them.
+        figure:
+          asset: blocks_baseline_repeat
+          alt: The "when I receive take three stars" script. The same "change score by 10" appears three times in a row, all outlined in red.
+          caption: The three "change score by 10" blocks to put into one "repeat 3" (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__practice-2
+        point:
+          block: tkey
+        text: Run T again. If it still says "pass", the score of 30 hasn't changed.
+        figure:
+          asset: result_baseline_practice_2
+          alt: Inside "repeat 3" there is one "change score by 10", outlined in red. Score is 30 and check result is pass.
+          caption: After combining them, T still says "pass"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-baseline__practice-3
+        text: I tried repeating just 2 times and ran T, and it said "fail". Now I know it can tell the difference, so I'll put it back to 3 and check for "pass".
+        figure:
+          asset: result_baseline_practice_3
+          alt: '"repeat 2" is outlined in red. Score is 20 and check result is fail.'
+          caption: With 2 repeats, T finds the mistake
+        waitFor: advance
+    - goto: refactoring-baseline__more
+  refactoring-baseline__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Prepare the check first
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__question
+        text: |-
+          Which do you do first here?
+          A: Rewrite it, then see if it works
+          B: Decide on a check, and record the result now
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__explanation
+        text: B. If you record the result first, you can compare it after rewriting to see whether it's the same.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-baseline__caution-0
+        text: Even if T says "pass", things it doesn't look at aren't always the same. Be ready to say what you checked.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-baseline__caution-1
+        text: This unit starts from the project before tidying up. I won't assume my changes from another unit are here. I'll run T first and check.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-baseline__takeaway
+        text: |-
+          I'll decide on a check before I tidy up.
+          If I record the result first, I can compare before and after.
+        waitFor: advance
+    - goto: refactoring-rename__motivation
+  refactoring-rename__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Say what you mean with names
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-rename__want
+        text: There are variables called "a" and "n", and a message called "m1". I made them, and even I forget what they are. "a"... a for what?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__clarify
+        text: So you want clearer names, but you don't want to change how the score is worked out?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-rename__answer
+        text: Yes. I want to fix just the names, and still get 10 points for taking a star.
+        waitFor: advance
+    - goto: refactoring-rename__feature
+  refactoring-rename__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Say what you mean with names
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__capability
+        text: You can use Rename to give variables and messages names that show their roles, and update every block that uses them at once.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-rename__feature-0
+        text: Should I make a new variable called "score", and swap the blocks one by one?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__feature-1
+        text: If you make a new one, any block you forget to swap keeps using the old variable. With Rename, every block that uses the variable changes its label together.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__feature-2
+        text: You can rename messages too, from the ▼ in the Messages panel. Both the sender and the receiver get the new name.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-rename__how
+        text: I want to try "Say what you mean with names" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: refactoring-rename__practice
+  refactoring-rename__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Say what you mean with names
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, you use the variables "a" and "n" and the message "m1". First click the T script, and check that it says "pass".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__practice-0
+        point: palette.variables
+        text: Right-click the variable "a" in the palette, and use "Rename variable" to call it "score". In the same way, call "n" "points per star".
+        figure:
+          asset: blocks_rename_vars
+          alt: The "when I receive m1" script. "change a by n" is outlined in red. a will be renamed "score", and n "points per star".
+          caption: The block that uses the variables a and n, which you rename ("change a by n" outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-rename__practice-1
+        point: panel.messages
+        text: I'll open "Messages" under "Variables", choose "Rename message" from the ▼ of "m1", and call it "star taken".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__practice-2
+        point:
+          block: receive
+        text: See whether the receiver's hat and the "broadcast and wait" blocks in G and T show the new name too.
+        figure:
+          asset: blocks_rename_message
+          alt: "From the top: the G key, the m1 receiver and the T key scripts. \"broadcast m1 and wait\" in G, the receiver's hat and \"broadcast m1 and wait\" in T are outlined in red. After renaming, all three say \"star taken\"."
+          caption: Blocks where the message name changes (broadcast and wait in G, the receiver's hat, and broadcast and wait in T outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-rename__practice-3
+        point:
+          block: tkey
+        text: I ran T, and it still says "pass". Now I know that the connections and the score are the same, even with new names.
+        figure:
+          asset: result_rename_practice_3
+          alt: The blocks now say "when I receive star taken" and "change score by points per star". Score is 10 and check result is pass.
+          caption: After renaming, T still says "pass"
+        waitFor: advance
+    - goto: refactoring-rename__more
+  refactoring-rename__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Say what you mean with names
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__question
+        text: |-
+          You want a better name for a variable. Which do you use?
+          A: Use Rename to change the name of the variable you have
+          B: Make a new variable, and replace the blocks one by one
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__explanation
+        text: A. With Rename, every block that uses the variable shows the new name.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-rename__caution-0
+        text: Choose a name by what the value stands for. A name that only gives an order, like "score2", doesn't say much about what you mean.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-rename__caution-1
+        text: If there's already a variable with the same name, it asks whether to merge them. Merging is a different change that throws one value away, so I'll read the message before I choose.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-rename__takeaway
+        text: |-
+          I'll fix names with Rename.
+          If I update all the blocks that use them at once, the names can say what I mean.
+        waitFor: advance
+    - goto: refactoring-extract__motivation
+  refactoring-extract__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Extract a chunk
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-extract__want
+        text: The script that receives "play" is long, and it's hard to see where it takes a star. It's so long I might get lost halfway.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__clarify
+        text: So you want to put the steps for taking one star together, and give them a name?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-extract__answer
+        text: Yes. Add 10 to the score, and take 1 off the stars left. I want those two in one chunk.
+        waitFor: advance
+    - goto: refactoring-extract__feature
+  refactoring-extract__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Extract a chunk
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__capability
+        text: You can extract steps that belong together into a block of your own, and check that calling it by name gives the same result.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-extract__feature-0
+        text: With a long script, you just cut it into short pieces, right?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__feature-1
+        text: Making it short isn't the goal. You extract a job that you can name in a few words into a block of its own.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__feature-2
+        point: panel.functions
+        text: Once it's extracted, replace the steps with calls, and check with T. Hats and functions also shows how much a block is used, such as "Used 2 times".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-extract__how
+        text: I want to try "Extract a chunk" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: refactoring-extract__practice
+  refactoring-extract__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Extract a chunk
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the script that receives "play" changes score and stars left. First click the T script, and check for "pass".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__practice-0
+        text: In "My Blocks", make a block called "take one star". Don't add any inputs, and don't choose "Run without screen refresh".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-extract__practice-1
+        point:
+          block: add
+        text: I'll move "change score by 10" and "change stars left by -1" from the bottom of the receiving script to under the definition.
+        figure:
+          asset: blocks_extract_move
+          alt: The "when I receive play" script. After score and stars left are reset, the pair that changes them appears twice. The bottom "change score by 10" and "change stars left by -1" are outlined in red.
+          caption: The bottom two, to move under the definition ("change score by 10" and "change stars left by -1" outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__practice-2
+        text: Drag the other pair back to the palette to delete it, then join two "take one star" blocks to the end of the receiving script.
+        figure:
+          asset: blocks_extract_rest
+          alt: The "when I receive play" script before editing. The pair right after the reset, "change score by 10" and "change stars left by -1", is outlined in red.
+          caption: The other pair, to drag back to the palette (outlined in red). After deleting it, join two "take one star" blocks
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-extract__practice-3
+        point:
+          block: tkey
+        text: I ran T, and it still says "pass". I also saw in Hats and functions that "take one star" is used 2 times.
+        figure:
+          asset: result_extract_practice_3
+          alt: '"define take one star" contains "change score by 10" and "change stars left by −1". In the receiving script, two "take one star" blocks are in a row, outlined in red. Score is 20, stars left is 1 and check result is pass.'
+          caption: 'After extracting: called from two places, and T says "pass"'
+        waitFor: advance
+    - goto: refactoring-extract__more
+  refactoring-extract__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Extract a chunk
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__question
+        text: |-
+          Which one do you extract into a block of its own?
+          A: A job that belongs together, with a name in a few words
+          B: A long part, cut exactly in half
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__explanation
+        text: A. If the name tells you the job, you can follow the steps by reading just the caller.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-extract__caution-0
+        text: Check whether the blocks you extracted rely on values from somewhere else. If you pass the values it needs as inputs, you can understand it by reading just the definition.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-extract__caution-1
+        text: This unit starts from the project before extracting. The block I made in another unit isn't here, so I'll make a new one.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-extract__takeaway
+        text: |-
+          I'll extract jobs that I can name.
+          After extracting, I can compare the results with the same check.
+        waitFor: advance
+    - goto: refactoring-duplicate__motivation
+  refactoring-duplicate__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Duplicates to combine, duplicates to keep
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-duplicate__want
+        text: The scripts that receive the gold star, the silver star and the clock look just alike. I want to combine them all. They're like triplets! But maybe they're each a little different inside.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__clarify
+        text: So first you want to tell whether all three follow the same rule, or just look alike?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-duplicate__answer
+        text: Yes. Even if I combine them, I don't want the score or the time left to change.
+        waitFor: advance
+    - goto: refactoring-duplicate__feature
+  refactoring-duplicate__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Duplicates to combine, duplicates to keep
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__capability
+        text: You can find similar scripts by searching for duplicate code, and combine only duplicates of the same rule into one definition.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-duplicate__feature-0
+        text: If they're alike, it's best to put all three into one, isn't it?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__feature-1
+        text: "Both stars follow the same rule: 10 points each. The clock follows a different rule that adds time, and it just happens to look alike."
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__feature-2
+        text: If you combine duplicates of the same rule, you only change the points in one place. If you combine different rules too, you'll be stuck when you want to change just one of them.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-duplicate__how
+        text: I want to try "Duplicates to combine, duplicates to keep" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: refactoring-duplicate__practice
+  refactoring-duplicate__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Duplicates to combine, duplicates to keep
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, three receiving scripts change score, stars taken, time left and clocks taken. First click the T script, and check for "pass".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__practice-0
+        point: editor.codeMenu
+        text: Open "Find Duplicate Code…" in the "Code" menu, and search in this lesson sprite. You'll see a list of scripts that look alike.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-duplicate__practice-1
+        text: I'll open the candidates and read them one at a time. The gold and silver stars follow the same rule, and the clock follows another.
+        figure:
+          asset: blocks_duplicate_rules
+          alt: 'From the top: the scripts that receive the gold star, the silver star and the clock. "change score by 10" and "change stars taken by 1" are outlined in red for gold and silver. The blocks that change "time left" and "clocks taken" for the clock have no outline.'
+          caption: The gold and silver stars follow the same rule ("change score by 10" and "change stars taken by 1" outlined in red). The clock below follows another
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__practice-2
+        point:
+          block: gold
+        text: Define "count one star", and move "change score by 10" and "change stars taken by 1" there. In the scripts for gold and silver, replace them with calls to it.
+        figure:
+          asset: result_duplicate_practice_2
+          alt: '"define count one star" contains the blocks for score and stars taken, and the gold and silver scripts each have just one call, outlined in red. Score is 20, time left is 40 and check result is pass.'
+          caption: After combining only the two with the same rule into one definition
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-duplicate__practice-3
+        text: I kept the clock's script as it is. I ran T, and it still says "pass". I'll search for duplicate code once more, and read the candidates that are left.
+        figure:
+          asset: blocks_duplicate_clock
+          alt: The "when I receive clock taken" script. It changes time left by 10 and clocks taken by 1. The hat is outlined in red.
+          caption: The clock's script, which stays as it is (outlined in red)
+        waitFor: advance
+    - goto: refactoring-duplicate__more
+  refactoring-duplicate__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Duplicates to combine, duplicates to keep
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__question
+        text: |-
+          Do you combine the clock's script with the star's definition?
+          A: They look just alike, so combine them
+          B: They change for different reasons, so keep them apart
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__explanation
+        text: B. Even if they look alike, scripts that change for different reasons are easier to fix when they're kept apart.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-duplicate__caution-0
+        text: If a combined definition keeps getting more "if" blocks and inputs, check whether you've mixed different jobs together.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-duplicate__caution-1
+        text: This unit starts from the project before combining. What the search finds depends on the project, so I'll read it and decide for myself.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-duplicate__takeaway
+        text: |-
+          I'll combine only duplicates of the same rule.
+          I can decide by whether they change for the same reason, not by how they look.
+        waitFor: advance
+    - goto: refactoring-move__motivation
+  refactoring-move__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Move it to its owner
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-move__want
+        text: I turned off the effects, and the score stopped going up. It's as if switching off the lights had stopped the cash register too.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__clarify
+        text: The block that adds to the score may be inside the effects. Do you want to move it to the scoring script?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-move__answer
+        text: Yes. After moving it, I still want 10 points for one star, and a number taken of 1.
+        waitFor: advance
+    - goto: refactoring-move__feature
+  refactoring-move__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Move it to its owner
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__capability
+        text: You can find where a variable is changed, and gather the changes in the script that is responsible for the value.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-move__feature-0
+        text: Isn't it the same wherever the score block is, as long as it works?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__feature-1
+        text: It's the same now, but when you take out the effects, the points go too. Put the place that changes a value in the script that's responsible for that value.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__feature-2
+        point: panel.variables
+        text: In the Variables panel, the "Write" column shows how many blocks change each variable. Click the number to open those places in the search.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-move__how
+        text: I want to try "Move it to its owner" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: refactoring-move__practice
+  refactoring-move__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Move it to its owner
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, two scripts, scoring and effects, receive the same "star taken". First click the T script, and check for "pass".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__practice-0
+        point: panel.variables
+        text: In the Variables panel, click the "Write" number for "score". You'll see that the block that changes the score is in the effects script at the bottom right.
+        figure:
+          asset: blocks_move_owner
+          alt: The scoring script is at the top, with "change number taken by 1". Below is the effects script, with "say Yay!" and "change score by 10". "change score by 10" in the effects is outlined in red.
+          caption: The block that changes the score is in the effects script below (outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-move__practice-1
+        point:
+          block: add
+        text: I'll move "change score by 10" from the bottom of the effects to the bottom of the scoring script at the top right.
+        figure:
+          asset: blocks_move_target
+          alt: '"change number taken by 1" in the scoring script at the top, and "change score by 10" in the effects script below, are outlined in red. The lower block moves to under the upper one.'
+          caption: Move "change score by 10" from below (outlined in red) to under "change number taken by 1" above (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__practice-2
+        point:
+          block: tkey
+        text: Run T, and check that it still says "pass". Now the scoring script looks after both the score and the number taken.
+        figure:
+          asset: result_move_practice_2
+          alt: The scoring script now has "change number taken by 1" and "change score by 10", with the moved block outlined in red. The effects only have "say Yay!". Check result is pass.
+          caption: After moving the points into the scoring script
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-move__practice-3
+        text: I tried taking "say Yay!" off its hat in the effects, and T still said "pass". Now that I've checked, I'll put it back under its hat.
+        figure:
+          asset: blocks_move_say
+          alt: The effects script. "say Yay!" under the hat is outlined in red. The score has already been moved, so T says "pass" even without it.
+          caption: '"say Yay!", to take off its hat as a test (outlined in red)'
+        waitFor: advance
+    - goto: refactoring-move__more
+  refactoring-move__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Move it to its owner
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__question
+        text: |-
+          Where do you put the block that adds to the score?
+          A: The scoring script, which is responsible for the score
+          B: Any script that receives the same signal
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__explanation
+        text: A. If the places that change a value are gathered with its owner, changing the effects doesn't break the score.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-move__caution-0
+        text: Before you move a block, read whether it relies on the order of what comes before and after it. You can't assume an order for scripts that receive the same signal.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-move__caution-1
+        text: This unit starts from the project before moving. If other sprites change the same variable, I'll check with the numbers in the panel.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-move__takeaway
+        text: |-
+          I'll gather the places that change a value with its owner.
+          If I count the writes, I can see what to move and how far the effect goes.
+        waitFor: advance
+    - goto: refactoring-steps__motivation
+  refactoring-steps__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Record it in small steps
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-steps__want
+        text: I want to delete the "old bonus" script, and make a star worth 20 points while I'm at it. When I rearrange my room while cleaning it, I can't remember later what I did.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__clarify
+        text: So you're planning to tidy up and change the points all in one go?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-steps__answer
+        text: Yes. But then I might not know which change made T give a different result.
+        waitFor: advance
+    - goto: refactoring-steps__feature
+  refactoring-steps__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Record it in small steps
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__capability
+        text: You can check and delete scripts that are not used, and check and record tidying up separately from changing features.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-steps__feature-0
+        text: If I delete it, change the points and save it all together, it's done in one go, right?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__feature-1
+        text: Tidying up is a change that keeps how it works, and changing the points is a change to how it works. If you do them separately, you can tell which one changed the result.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__feature-2
+        text: Before you delete something, check that it isn't used. In the Messages panel, a message that no block sends has a warning mark.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-steps__how
+        text: I want to try "Record it in small steps" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: refactoring-steps__practice
+  refactoring-steps__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Record it in small steps
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the script that receives "old bonus" is at the bottom right. First click the T script, and check for "pass".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__practice-0
+        point: project.search
+        text: Search for "old bonus" in the search box in the menu bar. Check that there's only a block that receives it, and none that sends it.
+        waitFor: advance
+    - broadcastMessageAndWait: refactoring-steps__check lesson action
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-steps__practice-1
+        point:
+          block: old
+        text: Nothing sends it, so I'll delete the "old bonus" script at the bottom right. I ran T, and it still says "pass".
+        figure:
+          asset: blocks_steps_unused
+          alt: The "when I receive star taken" script is at the top, and the "when I receive old bonus" script is below. The hat of old bonus is outlined in red.
+          caption: 'What to delete: the "old bonus" script, which nothing sends (outlined in red)'
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__practice-2
+        point: editor.fileMenu
+        text: Save it once here. In a project folder with Git, make a commit that just says "Delete the unused old bonus".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-steps__practice-3
+        point:
+          block: add
+          input: VALUE
+        text: Next, I'll change the points separately. I'll set both "change score by 10" and the expected value in T to 20, and check with T for "pass".
+        figure:
+          asset: result_steps_practice_3
+          alt: '"change score by 20" and "score = 20" in T are outlined in red. Score is 20 and check result is pass.'
+          caption: After changing both the points and the expected value to 20
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__practice-4
+        text: Save and record this separately too. In the block diff, you can read the two changes one at a time.
+        waitFor: advance
+    - goto: refactoring-steps__more
+  refactoring-steps__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Refactoring: Record it in small steps
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__question
+        text: |-
+          How do you record tidying up and changing the points?
+          A: Check them separately, and record them separately
+          B: Check them together, and record them in one go
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__explanation
+        text: A. If you record them separately, you can trace which change was the cause when the result is different.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: refactoring-steps__caution-0
+        text: Even if you can't find a block that sends it, another sprite or an extension might use it. Search widely in the project before you delete it, and check with T afterwards too.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-steps__caution-1
+        text: Even without a Git project folder, I can keep each change separate by saving the SB3 under different names.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: refactoring-steps__takeaway
+        text: |-
+          I'll keep tidying up separate from changing features.
+          If I check and record them one at a time, I can trace why something changed.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+  result_baseline_practice_3:
+    kind: image
+    file: lessons/figures/results/baseline-practice-3.svg
+    delivery: embedded
+  result_baseline_practice_2:
+    kind: image
+    file: lessons/figures/results/baseline-practice-2.svg
+    delivery: embedded
+  blocks_baseline_t:
+    kind: image
+    file: lessons/figures/blocks/baseline-t.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_baseline_repeat:
+    kind: image
+    file: lessons/figures/blocks/baseline-repeat.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_rename_practice_3:
+    kind: image
+    file: lessons/figures/results/rename-practice-3.svg
+    delivery: embedded
+  blocks_rename_vars:
+    kind: image
+    file: lessons/figures/blocks/rename-vars.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_rename_message:
+    kind: image
+    file: lessons/figures/blocks/rename-message.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_extract_practice_3:
+    kind: image
+    file: lessons/figures/results/extract-practice-3.svg
+    delivery: embedded
+  blocks_extract_move:
+    kind: image
+    file: lessons/figures/blocks/extract-move.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_extract_rest:
+    kind: image
+    file: lessons/figures/blocks/extract-rest.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_duplicate_practice_2:
+    kind: image
+    file: lessons/figures/results/duplicate-practice-2.svg
+    delivery: embedded
+  blocks_duplicate_rules:
+    kind: image
+    file: lessons/figures/blocks/duplicate-rules.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_duplicate_clock:
+    kind: image
+    file: lessons/figures/blocks/duplicate-clock.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_move_practice_2:
+    kind: image
+    file: lessons/figures/results/move-practice-2.svg
+    delivery: embedded
+  blocks_move_owner:
+    kind: image
+    file: lessons/figures/blocks/move-owner.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_move_target:
+    kind: image
+    file: lessons/figures/blocks/move-target.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_move_say:
+    kind: image
+    file: lessons/figures/blocks/move-say.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_steps_practice_3:
+    kind: image
+    file: lessons/figures/results/steps-practice-3.svg
+    delivery: embedded
+  blocks_steps_unused:
+    kind: image
+    file: lessons/figures/blocks/steps-unused.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

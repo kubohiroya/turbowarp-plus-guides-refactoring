@@ -1,0 +1,107 @@
+# refactoring-move の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リファクタリング：持ち主へ移す
+    en: "Refactoring: Move it to its owner"
+  - ja: 講座：持ち主へ移す
+    en: "Lesson: Move it to its owner"
+  - ja: 変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。
+    en: Find where a variable is changed, and gather the changes in the script that is responsible for the value.
+lines:
+  want:
+    ja: 演出の処理を止めたら、なぜか得点が増えなくなったの。照明を消したら、レジまで止まっちゃったみたい。
+    en: I turned off the effects, and the score stopped going up. It's as if switching off the lights had stopped the cash register too.
+  clarify:
+    ja: 得点を足すブロックが、演出の処理に入っているのかもしれないね。採点の処理へ移したいということかな？
+    en: The block that adds to the score may be inside the effects. Do you want to move it to the scoring script?
+  answer:
+    ja: うん。移したあとも、星1個で10点、取った数は1という結果は同じにしたい。
+    en: Yes. After moving it, I still want 10 points for one star, and a number taken of 1.
+  capability:
+    ja: 変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。
+    en: You can find where a variable is changed, and gather the changes in the script that is responsible for the value.
+  feature-0:
+    ja: 得点のブロックがどこにあっても、動けば同じじゃない？
+    en: Isn't it the same wherever the score block is, as long as it works?
+  feature-1:
+    ja: 今は同じでも、演出を外したとき得点まで消えてしまう。値を変える場所は、その値に責任を持つ処理に置こう。
+    en: It's the same now, but when you take out the effects, the points go too. Put the place that changes a value in the script that's responsible for that value.
+  feature-2:
+    ja: 「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。
+    en: In the Variables panel, the "Write" column shows how many blocks change each variable. Click the number to open those places in the search.
+  how:
+    ja: 「持ち主へ移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Move it to its owner" for myself. What do I use, and what should I check?
+  prepare:
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取る。まずTのかたまりをクリックし、成功を確かめよう。
+    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, two scripts, scoring and effects, receive the same "star taken". First click the T script, and check for "pass".
+  practice-0:
+    ja: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
+    en: In the Variables panel, click the "Write" number for "score". You'll see that the block that changes the score is in the effects script at the bottom right.
+    figure:
+      alt:
+        ja: 上は採点の処理で「取った数を1ずつ変える」、下は演出の処理で「やった！と言う」と「得点を10ずつ変える」です。演出の「得点を10ずつ変える」が赤い枠で囲まれています。
+        en: The scoring script is at the top, with "change number taken by 1". Below is the effects script, with "say Yay!" and "change score by 10". "change score by 10" in the effects is outlined in red.
+      caption:
+        ja: 得点を変えるブロックは下の演出の処理にある（赤い枠）
+        en: The block that changes the score is in the effects script below (outlined in red)
+  practice-1:
+    ja: 演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。
+    en: I'll move "change score by 10" from the bottom of the effects to the bottom of the scoring script at the top right.
+    figure:
+      alt:
+        ja: 上の採点の処理の「取った数を1ずつ変える」と、下の演出の処理の「得点を10ずつ変える」が赤い枠で囲まれています。下のブロックを上のブロックの下へ移します。
+        en: '"change number taken by 1" in the scoring script at the top, and "change score by 10" in the effects script below, are outlined in red. The lower block moves to under the upper one.'
+      caption:
+        ja: 下の「得点を10ずつ変える」（赤い枠）を、上の「取った数を1ずつ変える」（赤い枠）の下へ移す
+        en: Move "change score by 10" from below (outlined in red) to under "change number taken by 1" above (outlined in red)
+  practice-2:
+    ja: Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。
+    en: Run T, and check that it still says "pass". Now the scoring script looks after both the score and the number taken.
+    figure:
+      alt:
+        ja: 採点の処理に「取った数を1ずつ変える」と「得点を10ずつ変える」が並び、移したブロックが赤い枠で囲まれている。演出は「やった！と言う」だけ。確認結果は成功。
+        en: The scoring script now has "change number taken by 1" and "change score by 10", with the moved block outlined in red. The effects only have "say Yay!". Check result is pass.
+      caption:
+        ja: 得点の加点を採点の処理へ移した後
+        en: After moving the points into the scoring script
+  practice-3:
+    ja: 試しに演出の「やった！と言う」をハットから外しても、Tは成功だった。確かめたら、元のハットへ戻すね。
+    en: I tried taking "say Yay!" off its hat in the effects, and T still said "pass". Now that I've checked, I'll put it back under its hat.
+    figure:
+      alt:
+        ja: 演出の処理の台本。帽子の下の「やった！と言う」が赤い枠で囲まれています。得点を移した後なので、外してもTは成功します。
+        en: The effects script. "say Yay!" under the hat is outlined in red. The score has already been moved, so T says "pass" even without it.
+      caption:
+        ja: 試しにハットから外す「やった！と言う」（赤い枠）
+        en: '"say Yay!", to take off its hat as a test (outlined in red)'
+  question:
+    ja: |-
+      得点を足すブロックを置くのはどちら？
+      A：得点に責任を持つ、採点の処理
+      B：同じ合図を受け取る処理なら、どこでもよい
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Where do you put the block that adds to the score?
+      A: The scoring script, which is responsible for the score
+      B: Any script that receives the same signal
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。値を変える場所が持ち主にまとまっていれば、演出を変えても得点は壊れない。
+    en: A. If the places that change a value are gathered with its owner, changing the effects doesn't break the score.
+  caution-0:
+    ja: 移す前に、そのブロックが前後の処理の順番に頼っていないか読もう。同じ合図を受け取る処理は、動く順番を決めつけられない。
+    en: Before you move a block, read whether it relies on the order of what comes before and after it. You can't assume an order for scripts that receive the same signal.
+  caution-1:
+    ja: この単元は、移す前の作品から始まる。ほかのスプライトにも同じ変数を変える処理があれば、一覧の数で確かめるね。
+    en: This unit starts from the project before moving. If other sprites change the same variable, I'll check with the numbers in the panel.
+  takeaway:
+    ja: |-
+      値を変える場所は持ち主にまとめるね。
+      変更の数を数えれば、移す場所と影響の範囲が分かる。
+    en: |-
+      I'll gather the places that change a value with its owner.
+      If I count the writes, I can see what to move and how far the effect goes.
+resultLabels:
+  - ja: Tを実行した後
+    en: After running T

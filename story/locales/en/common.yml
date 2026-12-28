@@ -1,0 +1,104 @@
+# 全単元に共通する英訳。ja は原文と一致しなければならず、違えばビルドが止まります。
+strings:
+  - ja: プラとモコ
+    en: Pura and Moko
+  - ja: プラ
+    en: Pura
+  - ja: モコ
+    en: Moko
+  - ja: 動機
+    en: Motivation
+  - ja: 機能
+    en: What it does
+  - ja: 使い方
+    en: Try it
+  - ja: 補足
+    en: More
+  - ja: ステージをクリックして進む　Space で一時停止・再生
+    en: Click the stage to continue. Press Space to pause or play.
+  - ja: 講座の操作結果
+    en: "lesson action result "
+  - ja: 講座の操作を確かめる
+    en: check lesson action
+  - ja: やりたいことを考えるモコ
+    en: Moko thinking about what to do
+  - ja: 確認するポイントを整理したモコ
+    en: Moko with the points to check worked out
+  - ja: この単元の詳しい操作と確認事項
+    en: Detailed steps for this unit (Japanese)
+  - ja: 機能ガイド：ブレークポイント
+    en: "Feature guide: Blocks and breakpoints"
+  - ja: 機能ガイド：コミット
+    en: "Feature guide: Commits"
+  - ja: 機能ガイド：テスト
+    en: "Feature guide: Test projects"
+  - ja: 機能ガイド：ハットと関数
+    en: "Feature guide: Hats and functions"
+  - ja: 機能ガイド：ブロックの差分
+    en: "Feature guide: Block diffs"
+  - ja: 機能ガイド：メッセージ
+    en: "Feature guide: Messages"
+  - ja: 機能ガイド：呼び出し関係
+    en: "Feature guide: Calls"
+  - ja: 機能ガイド：変数の一覧
+    en: "Feature guide: Variables panel"
+  - ja: 機能ガイド：検索
+    en: "Feature guide: Search and replace"
+  - ja: 機能ガイド：重複コードの検索
+    en: "Feature guide: Find duplicate code"
+  - ja: 関数講座：育てる・直す
+    en: "Functions course: Grow it, fix it (Japanese)"
+  - ja: 星
+    en: star
+  - ja: 得点
+    en: score
+  - ja: 確認結果
+    en: check result
+  - ja: 未実行
+    en: not run
+  - ja: 成功
+    en: pass
+  - ja: 失敗
+    en: fail
+  - ja: 残り
+    en: stars left
+  - ja: 取った星
+    en: stars taken
+  - ja: 残り時間
+    en: time left
+  - ja: 取った時計
+    en: clocks taken
+  - ja: 取った数
+    en: number taken
+  - ja: やった！
+    en: Yay!
+  - ja: 星を3個取る
+    en: take three stars
+  - ja: 遊ぶ
+    en: play
+  - ja: 金の星を取った
+    en: gold star taken
+  - ja: 銀の星を取った
+    en: silver star taken
+  - ja: 時計を取った
+    en: clock taken
+  - ja: 星を取った
+    en: star taken
+  - ja: 古いボーナス
+    en: old bonus
+  - ja: Tが確かめ方です。まずTで成功を確かめます。右上に3つ並んだ「得点を10ずつ変える」を「3回繰り返す」1つにまとめ、もう一度Tで成功を確かめます。
+    en: T is the check. First, see that T says "pass". Put the three "change score by 10" blocks at the top right into one "repeat 3", then see that T still says "pass".
+  - ja: aは得点、nは星1個の点数、m1は星を取った合図です。新しく作り直さず、名前の変更機能で直します。直した後もTが成功なら、つながりは保たれています。
+    en: a is the score, n is the points for one star, and m1 is the signal that a star was taken. Use Rename instead of making new ones. If T still says "pass", the connections are unbroken.
+  - ja: 「得点を10ずつ変える」と「残りを-1ずつ変える」の組が星1個ぶんの仕事です。ブロック定義「星を1個取る」に取り出し、2か所を呼び出しに置き換えてから、Tで成功を確かめます。
+    en: '"change score by 10" and "change stars left by -1" together are the job for one star. Extract them into a block called "take one star", replace both places with calls, then see that T says "pass".'
+  - ja: 金と銀の星は「1個で10点」という同じルールです。時計は残り時間を増やす別のルールです。形が似ていても、変わる理由が同じ重複だけをまとめます。
+    en: "The gold and silver stars follow the same rule: 10 points each. The clock follows another rule: it adds time. Even if they look alike, combine only duplicates that change for the same reason."
+  - ja: 右上が採点、右下が演出の処理です。得点を足すブロックが演出の中にあります。採点の処理へ移してから、Tで成功を確かめます。
+    en: The scoring script is at the top right, and the effects script is below it. The block that adds to the score is in the effects. Move it to the scoring script, then see that T says "pass".
+  - ja: 右下の「古いボーナス」を送るブロックは、この作品にありません。消してTで確かめ、保存します。星を20点にする変更は、その後で別に行います。
+    en: No block in this project sends "old bonus" at the bottom right. Delete the script, check with T, and save. Making a star worth 20 points is a separate change for later.
+lines:
+  prepare:
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、Tのかたまりが整理の前後を比べる確かめ方になる。GとTのかたまりは、コード画面でクリックして実行しよう。
+    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the T script is the check that compares before and after you tidy up. Run the G and T scripts by clicking them in the code area.

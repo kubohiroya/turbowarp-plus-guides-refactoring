@@ -1,0 +1,344 @@
+# Refactoring: Prepare the check first
+# Generated from the Japanese source story/lessons/refactoring-baseline.k4.yml and story/locales/en/refactoring-baseline.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+variables:
+  title: "Refactoring: Prepare the check first"
+  summary: Decide how to check the result before you change anything, and see that it is the same before and after tidying up.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: There are three "change score by 10" blocks in a row at the top right, and they're hard to read. I want to rewrite them neatly. Before you clean a room, you should take a photo of where everything was.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So after rewriting, you still want 3 stars to give 30 points?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I want to change how it's written, but keep the score as it is.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can decide how to check the result before you change anything, and see that it is the same before and after tidying up.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: Right, let's rewrite it now. I can see later whether it works.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text: Let's decide on the check first. If you wait until you've rewritten it, you may not remember what the original result was.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-2
+        text: "Tidying up how code is written while keeping what you see from the outside the same is called refactoring. In this practice, the T script is the check: it looks at whether the score becomes 30."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Prepare the check first" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the T script is the check that compares before and after you tidy up. Run the G and T scripts by clicking them in the code area.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point:
+          block: tkey
+        text: Before you change anything, click the T script. If "pass" shows on the stage, you've recorded how it works now.
+        figure:
+          asset: blocks_baseline_t
+          alt: The T key check. It sets score to 0, broadcasts "take three stars" and waits, and if score = 30, sets check result to pass. The hat and the condition "score = 30" are outlined in red.
+          caption: The T script to click (the hat and the condition score = 30 outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        point:
+          block: add
+        text: I'll put the three "change score by 10" blocks at the top right into just one inside "repeat 3". I'll drag the extra blocks back to the palette to delete them.
+        figure:
+          asset: blocks_baseline_repeat
+          alt: The "when I receive take three stars" script. The same "change score by 10" appears three times in a row, all outlined in red.
+          caption: The three "change score by 10" blocks to put into one "repeat 3" (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: tkey
+        text: Run T again. If it still says "pass", the score of 30 hasn't changed.
+        figure:
+          asset: result_baseline_practice_2
+          alt: Inside "repeat 3" there is one "change score by 10", outlined in red. Score is 30 and check result is pass.
+          caption: After combining them, T still says "pass"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: I tried repeating just 2 times and ran T, and it said "fail". Now I know it can tell the difference, so I'll put it back to 3 and check for "pass".
+        figure:
+          asset: result_baseline_practice_3
+          alt: '"repeat 2" is outlined in red. Score is 20 and check result is fail.'
+          caption: With 2 repeats, T finds the mistake
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which do you do first here?
+          A: Rewrite it, then see if it works
+          B: Decide on a check, and record the result now
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: B. If you record the result first, you can compare it after rewriting to see whether it's the same.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: Even if T says "pass", things it doesn't look at aren't always the same. Be ready to say what you checked.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: This unit starts from the project before tidying up. I won't assume my changes from another unit are here. I'll run T first and check.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll decide on a check before I tidy up.
+          If I record the result first, I can compare before and after.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_baseline_practice_3:
+    kind: image
+    file: figures/results/baseline-practice-3.svg
+    delivery: embedded
+  result_baseline_practice_2:
+    kind: image
+    file: figures/results/baseline-practice-2.svg
+    delivery: embedded
+  blocks_baseline_t:
+    kind: image
+    file: figures/blocks/baseline-t.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_baseline_repeat:
+    kind: image
+    file: figures/blocks/baseline-repeat.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

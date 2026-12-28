@@ -2,7 +2,7 @@
 const R='確認結果',run=[['key','t'],['wait',400]];
 const loop=(t,times)=>{const hat=t.blocks.add.parent;t.remove(t.blocks.add.next);t.remove(t.blocks.add.next);t.unhook('add');const k=t.make('control_repeat',{TIMES:[1,[6,String(times)]],SUBSTACK:[2,'add']});t.after(hat,t.mark(k));return [{script:hat}]};
 /** ブロック定義を作り、渡したブロックを中へ移す。 */
-const define=(t,name,body)=>{const m={tagName:'mutation',children:[],proccode:name,argumentids:'[]',warp:'false'};
+const define=(t,name,body)=>{const m={tagName:'mutation',children:[],proccode:t.say(name),argumentids:'[]',warp:'false'};
  const p=t.make('procedures_prototype');Object.assign(t.blocks[p],{shadow:true,mutation:{...m,argumentnames:'[]',argumentdefaults:'[]'}});
  const d=t.make('procedures_definition',{custom_block:[1,p]});Object.assign(t.blocks[d],{topLevel:true,x:900,y:40});
  let at=d;for(const k of body){t.unhook(k);t.after(at,k);at=k}
@@ -12,7 +12,7 @@ export const results={
   'practice-3':{expect:{"確認結果":"失敗"},caption:'2回にすると、Tは失敗を見つける',alt:'「2回繰り返す」が赤い枠で囲まれている。得点は20、確認結果は失敗。',show:['得点',R],edit:t=>loop(t,2),do:[...run,['snap','Tを実行した後']]}},
  'refactoring-rename':{'practice-3':{expect:{"得点":10,"確認結果":"成功"},caption:'名前を変えた後も、Tは成功',alt:'「星を取ったを受け取ったとき」「得点を星1個の点数ずつ変える」に変わっている。得点は10、確認結果は成功。',show:['得点','星1個の点数',R],
   edit(t,project){t.rename('variables','a','得点');t.rename('variables','n','星1個の点数');
-   const from=t.blocks.receive.fields.BROADCAST_OPTION;const [,key]=from;project.targets[1].broadcasts[key]='星を取った';for(const b of Object.values(t.blocks)){for(const f of Object.values(b.fields))if(f[1]===key)f[0]='星を取った';for(const i of Object.values(b.inputs))if(Array.isArray(i[1])&&i[1][0]===11&&i[1][2]===key)i[1][1]='星を取った'}
+   const from=t.blocks.receive.fields.BROADCAST_OPTION;const [,key]=from;project.targets[1].broadcasts[key]=t.say('星を取った');for(const b of Object.values(t.blocks)){for(const f of Object.values(b.fields))if(f[1]===key)f[0]=t.say('星を取った');for(const i of Object.values(b.inputs))if(Array.isArray(i[1])&&i[1][0]===11&&i[1][2]===key)i[1][1]=t.say('星を取った')}
    t.mark('receive');t.mark(t.blocks.receive.next);return [{script:'receive'}]},do:[...run,['snap','Tを実行した後']]}},
  'refactoring-extract':{'practice-3':{expect:{"確認結果":"成功"},caption:'取り出した後：2か所から呼び出し、Tは成功',alt:'「定義 星を1個取る」に「得点を10ずつ変える」と「残りを−1ずつ変える」が入り、受信処理では「星を1個取る」が二つ並んで赤い枠で囲まれている。得点は20、残りは1、確認結果は成功。',show:['得点','残り',R],
   edit(t){let hat='add';while(t.blocks[hat].parent)hat=t.blocks[hat].parent;const one=t.blocks[t.blocks.add.parent].parent,two=t.blocks.add.parent,last=t.blocks.add.next;t.remove(one);t.remove(two);const f=define(t,'星を1個取る',['add',last]);t.after(t.last(hat),f.call());t.after(t.last(hat),f.call());return [{script:f.d},{script:hat}]},do:[...run,['snap','Tを実行した後']]}},
