@@ -78,6 +78,14 @@ npm run check:dsl
 
 切り戻しは、このリポジトリの台本・生成処理・生成物を同じコミットへ戻します。保存済みの学習者の作品は変更しません。[素材とライセンス](NOTICE.md)も参照してください。
 
+## 英語版
+
+英語版は日本語の台本から生成します。場面、ブロック、配置、案内先は日本語版と共通で、訳文だけを `story/locales/en/` に置きます。書き方は[講座テンプレートの説明](https://github.com/kubohiroya/turbowarp-plus-guides-template#英語版を作る専門講座)を参照してください。
+
+- `npm run build` で `docs/en/` に目次、用語索引、図、SB3を作ります。原文を直すと、訳を見直して `ja` をそろえるまでビルドが止まります。
+- 英語のブロック図と結果の図は `npm run figures:blocks -- --locale=en <単元>` と `npm run figures:results -- --locale=en refactoring-<単元>` で描きます。
+- `npm run check:locales` で日英のブロック構造の一致と、残った日本語、リンクを検査します。
+
 ## 講座テンプレート
 
 アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://www.npmjs.com/package/@kubohiroya/turbowarp-plus-guides-template/v/0.5.0) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。

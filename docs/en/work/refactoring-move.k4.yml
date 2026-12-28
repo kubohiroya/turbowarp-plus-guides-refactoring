@@ -1,0 +1,346 @@
+# Refactoring: Move it to its owner
+# Generated from the Japanese source story/lessons/refactoring-move.k4.yml and story/locales/en/refactoring-move.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+variables:
+  title: "Refactoring: Move it to its owner"
+  summary: Find where a variable is changed, and gather the changes in the script that is responsible for the value.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I turned off the effects, and the score stopped going up. It's as if switching off the lights had stopped the cash register too.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: The block that adds to the score may be inside the effects. Do you want to move it to the scoring script?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. After moving it, I still want 10 points for one star, and a number taken of 1.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can find where a variable is changed, and gather the changes in the script that is responsible for the value.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: Isn't it the same wherever the score block is, as long as it works?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text: It's the same now, but when you take out the effects, the points go too. Put the place that changes a value in the script that's responsible for that value.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-2
+        point: panel.variables
+        text: In the Variables panel, the "Write" column shows how many blocks change each variable. Click the number to open those places in the search.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Move it to its owner" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, two scripts, scoring and effects, receive the same "star taken". First click the T script, and check for "pass".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point: panel.variables
+        text: In the Variables panel, click the "Write" number for "score". You'll see that the block that changes the score is in the effects script at the bottom right.
+        figure:
+          asset: blocks_move_owner
+          alt: The scoring script is at the top, with "change number taken by 1". Below is the effects script, with "say Yay!" and "change score by 10". "change score by 10" in the effects is outlined in red.
+          caption: The block that changes the score is in the effects script below (outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        point:
+          block: add
+        text: I'll move "change score by 10" from the bottom of the effects to the bottom of the scoring script at the top right.
+        figure:
+          asset: blocks_move_target
+          alt: '"change number taken by 1" in the scoring script at the top, and "change score by 10" in the effects script below, are outlined in red. The lower block moves to under the upper one.'
+          caption: Move "change score by 10" from below (outlined in red) to under "change number taken by 1" above (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: tkey
+        text: Run T, and check that it still says "pass". Now the scoring script looks after both the score and the number taken.
+        figure:
+          asset: result_move_practice_2
+          alt: The scoring script now has "change number taken by 1" and "change score by 10", with the moved block outlined in red. The effects only have "say Yay!". Check result is pass.
+          caption: After moving the points into the scoring script
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: I tried taking "say Yay!" off its hat in the effects, and T still said "pass". Now that I've checked, I'll put it back under its hat.
+        figure:
+          asset: blocks_move_say
+          alt: The effects script. "say Yay!" under the hat is outlined in red. The score has already been moved, so T says "pass" even without it.
+          caption: '"say Yay!", to take off its hat as a test (outlined in red)'
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Where do you put the block that adds to the score?
+          A: The scoring script, which is responsible for the score
+          B: Any script that receives the same signal
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: A. If the places that change a value are gathered with its owner, changing the effects doesn't break the score.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: Before you move a block, read whether it relies on the order of what comes before and after it. You can't assume an order for scripts that receive the same signal.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: This unit starts from the project before moving. If other sprites change the same variable, I'll check with the numbers in the panel.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll gather the places that change a value with its owner.
+          If I count the writes, I can see what to move and how far the effect goes.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_move_practice_2:
+    kind: image
+    file: figures/results/move-practice-2.svg
+    delivery: embedded
+  blocks_move_owner:
+    kind: image
+    file: figures/blocks/move-owner.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_move_target:
+    kind: image
+    file: figures/blocks/move-target.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_move_say:
+    kind: image
+    file: figures/blocks/move-say.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

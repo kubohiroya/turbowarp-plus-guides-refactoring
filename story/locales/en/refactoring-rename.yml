@@ -1,0 +1,102 @@
+# refactoring-rename の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リファクタリング：名前で意図を伝える
+    en: "Refactoring: Say what you mean with names"
+  - ja: 講座：名前で意図を伝える
+    en: "Lesson: Say what you mean with names"
+  - ja: 名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直せます。
+    en: Use Rename to give variables and messages names that show their roles, and update every block that uses them at once.
+lines:
+  want:
+    ja: 変数の「a」と「n」、メッセージの「m1」が何なのか、作ったぼくでも忘れちゃった。「a」って、あれのaだっけ……？
+    en: There are variables called "a" and "n", and a message called "m1". I made them, and even I forget what they are. "a"... a for what?
+  clarify:
+    ja: 名前を分かりやすくしたいけれど、得点の計算は変えたくない、ということかな？
+    en: So you want clearer names, but you don't want to change how the score is worked out?
+  answer:
+    ja: うん。名前だけを直して、星を取ったら10点のままにしたい。
+    en: Yes. I want to fix just the names, and still get 10 points for taking a star.
+  capability:
+    ja: 名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直せます。
+    en: You can use Rename to give variables and messages names that show their roles, and update every block that uses them at once.
+  feature-0:
+    ja: 新しく「得点」という変数を作って、ブロックを一つずつ入れ替えればいいかな？
+    en: Should I make a new variable called "score", and swap the blocks one by one?
+  feature-1:
+    ja: 作り直すと、入れ替え忘れたブロックが古い変数を使い続けるよ。名前の変更機能なら、その変数を使うすべてのブロックの表示が一緒に変わる。
+    en: If you make a new one, any block you forget to swap keeps using the old variable. With Rename, every block that uses the variable changes its label together.
+  feature-2:
+    ja: メッセージも、メッセージパネルの▼から名前を変更できる。送る側と受け取る側の両方が新しい名前になるよ。
+    en: You can rename messages too, from the ▼ in the Messages panel. Both the sender and the receiver get the new name.
+  how:
+    ja: 「名前で意図を伝える」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Say what you mean with names" for myself. What do I use, and what should I check?
+  prepare:
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、変数「a」「n」とメッセージ「m1」を使う。まずTのかたまりをクリックし、成功になることを確かめよう。
+    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, you use the variables "a" and "n" and the message "m1". First click the T script, and check that it says "pass".
+  practice-0:
+    ja: パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。
+    en: Right-click the variable "a" in the palette, and use "Rename variable" to call it "score". In the same way, call "n" "points per star".
+    figure:
+      alt:
+        ja: 「m1を受け取ったとき」の台本。「aをnずつ変える」が赤い枠で囲まれています。aは「得点」、nは「星1個の点数」に名前を変えます。
+        en: The "when I receive m1" script. "change a by n" is outlined in red. a will be renamed "score", and n "points per star".
+      caption:
+        ja: 名前を変える変数 a と n を使うブロック（赤い枠：aをnずつ変える）
+        en: The block that uses the variables a and n, which you rename ("change a by n" outlined in red)
+  practice-1:
+    ja: 「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選び、「星を取った」にするね。
+    en: I'll open "Messages" under "Variables", choose "Rename message" from the ▼ of "m1", and call it "star taken".
+  practice-2:
+    ja: 受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。
+    en: See whether the receiver's hat and the "broadcast and wait" blocks in G and T show the new name too.
+    figure:
+      alt:
+        ja: 上からGキー、m1の受信、Tキーの台本です。Gの「m1を送って待つ」、受信の帽子、Tの「m1を送って待つ」が赤い枠で囲まれています。名前を変えた後は、三つとも「星を取った」になります。
+        en: "From the top: the G key, the m1 receiver and the T key scripts. \"broadcast m1 and wait\" in G, the receiver's hat and \"broadcast m1 and wait\" in T are outlined in red. After renaming, all three say \"star taken\"."
+      caption:
+        ja: メッセージ名が変わるブロック（赤い枠：Gの送って待つ・受信のハット・Tの送って待つ）
+        en: Blocks where the message name changes (broadcast and wait in G, the receiver's hat, and broadcast and wait in T outlined in red)
+  practice-3:
+    ja: Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。
+    en: I ran T, and it still says "pass". Now I know that the connections and the score are the same, even with new names.
+    figure:
+      alt:
+        ja: 「星を取ったを受け取ったとき」「得点を星1個の点数ずつ変える」に変わっている。得点は10、確認結果は成功。
+        en: The blocks now say "when I receive star taken" and "change score by points per star". Score is 10 and check result is pass.
+      caption:
+        ja: 名前を変えた後も、Tは成功
+        en: After renaming, T still says "pass"
+  question:
+    ja: |-
+      変数の名前を直したいとき、使うのはどちら？
+      A：名前の変更機能で、今の変数の名前を変える
+      B：新しい変数を作り、ブロックを一つずつ置き換える
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      You want a better name for a variable. Which do you use?
+      A: Use Rename to change the name of the variable you have
+      B: Make a new variable, and replace the blocks one by one
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。名前の変更機能なら、その変数を使うブロックがすべて新しい名前を表示する。
+    en: A. With Rename, every block that uses the variable shows the new name.
+  caution-0:
+    ja: 名前は、中身が何を表すかで付けよう。「得点2」のように順番だけを表す名前では、意図が伝わりにくい。
+    en: Choose a name by what the value stands for. A name that only gives an order, like "score2", doesn't say much about what you mean.
+  caution-1:
+    ja: 同じ名前の変数がすでにあると、統合の確認画面が出る。統合は値を一つ捨てる別の変更だから、内容を読んでから選ぶね。
+    en: If there's already a variable with the same name, it asks whether to merge them. Merging is a different change that throws one value away, so I'll read the message before I choose.
+  takeaway:
+    ja: |-
+      名前は変更機能で直すね。
+      使っているブロックをまとめて直せば、意図が伝わる名前にできる。
+    en: |-
+      I'll fix names with Rename.
+      If I update all the blocks that use them at once, the names can say what I mean.
+resultLabels:
+  - ja: Tを実行した後
+    en: After running T
+  - ja: 星1個の点数
+    en: points per star

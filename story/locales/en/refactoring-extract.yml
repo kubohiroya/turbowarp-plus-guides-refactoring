@@ -1,0 +1,102 @@
+# refactoring-extract の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リファクタリング：かたまりを取り出す
+    en: "Refactoring: Extract a chunk"
+  - ja: 講座：かたまりを取り出す
+    en: "Lesson: Extract a chunk"
+  - ja: まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。
+    en: Extract steps that belong together into a block of your own, and check that calling it by name gives the same result.
+lines:
+  want:
+    ja: 「遊ぶ」の受信処理が長くて、どこで星を取っているのか分かりにくいの。長すぎて、途中で迷子になりそう。
+    en: The script that receives "play" is long, and it's hard to see where it takes a star. It's so long I might get lost halfway.
+  clarify:
+    ja: 星を1個取るときの手順を一つにまとめて、名前を付けたいということかな？
+    en: So you want to put the steps for taking one star together, and give them a name?
+  answer:
+    ja: うん。得点に10を足して、残りを1減らす。この2つをひとかたまりにしたい。
+    en: Yes. Add 10 to the score, and take 1 off the stars left. I want those two in one chunk.
+  capability:
+    ja: まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。
+    en: You can extract steps that belong together into a block of your own, and check that calling it by name gives the same result.
+  feature-0:
+    ja: 長いスクリプトは、とにかく短く切ればいいんだよね？
+    en: With a long script, you just cut it into short pieces, right?
+  feature-1:
+    ja: 短くするのが目的じゃないよ。一言で名前を言える仕事を、ブロック定義に取り出すんだ。
+    en: Making it short isn't the goal. You extract a job that you can name in a few words into a block of its own.
+  feature-2:
+    ja: 取り出したら呼び出しに置き換えて、Tで確かめる。ハット・関数一覧では「2か所で使用」のように、使われている数も見られるよ。
+    en: Once it's extracted, replace the steps with calls, and check with T. Hats and functions also shows how much a block is used, such as "Used 2 times".
+  how:
+    ja: 「かたまりを取り出す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Extract a chunk" for myself. What do I use, and what should I check?
+  prepare:
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「遊ぶ」の受信処理が得点と残りを変える。まずTのかたまりをクリックし、成功を確かめよう。
+    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the script that receives "play" changes score and stars left. First click the T script, and check for "pass".
+  practice-0:
+    ja: 「ブロック定義」で「星を1個取る」を作ろう。入力は付けず、「画面を再描画せずに実行する」も選ばないよ。
+    en: In "My Blocks", make a block called "take one star". Don't add any inputs, and don't choose "Run without screen refresh".
+  practice-1:
+    ja: 受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。
+    en: I'll move "change score by 10" and "change stars left by -1" from the bottom of the receiving script to under the definition.
+    figure:
+      alt:
+        ja: 「遊ぶを受け取ったとき」の台本。得点と残りを初期化した後、得点と残りを変える組が二つ続きます。一番下の「得点を10ずつ変える」と「残りを-1ずつ変える」が赤い枠で囲まれています。
+        en: The "when I receive play" script. After score and stars left are reset, the pair that changes them appears twice. The bottom "change score by 10" and "change stars left by -1" are outlined in red.
+      caption:
+        ja: 定義の下へ移す、一番下の二つ（赤い枠：得点を10・残りを-1ずつ変える）
+        en: The bottom two, to move under the definition ("change score by 10" and "change stars left by -1" outlined in red)
+  practice-2:
+    ja: 残ったもう一組をパレットへ戻して消し、受信処理の最後に「星を1個取る」を2つつなごう。
+    en: Drag the other pair back to the palette to delete it, then join two "take one star" blocks to the end of the receiving script.
+    figure:
+      alt:
+        ja: 編集前の「遊ぶを受け取ったとき」の台本。初期化の直後にある「得点を10ずつ変える」と「残りを-1ずつ変える」の組が赤い枠で囲まれています。
+        en: The "when I receive play" script before editing. The pair right after the reset, "change score by 10" and "change stars left by -1", is outlined in red.
+      caption:
+        ja: パレットへ戻して消す、もう一組（赤い枠）。消した後に「星を1個取る」を2つつなぐ
+        en: The other pair, to drag back to the palette (outlined in red). After deleting it, join two "take one star" blocks
+  practice-3:
+    ja: Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。
+    en: I ran T, and it still says "pass". I also saw in Hats and functions that "take one star" is used 2 times.
+    figure:
+      alt:
+        ja: 「定義 星を1個取る」に「得点を10ずつ変える」と「残りを−1ずつ変える」が入り、受信処理では「星を1個取る」が二つ並んで赤い枠で囲まれている。得点は20、残りは1、確認結果は成功。
+        en: '"define take one star" contains "change score by 10" and "change stars left by −1". In the receiving script, two "take one star" blocks are in a row, outlined in red. Score is 20, stars left is 1 and check result is pass.'
+      caption:
+        ja: 取り出した後：2か所から呼び出し、Tは成功
+        en: 'After extracting: called from two places, and T says "pass"'
+  question:
+    ja: |-
+      ブロック定義に取り出すのはどちら？
+      A：一言で名前を言える、まとまった仕事
+      B：長くなった場所を、ちょうど半分で切ったもの
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which one do you extract into a block of its own?
+      A: A job that belongs together, with a name in a few words
+      B: A long part, cut exactly in half
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。名前で仕事が伝わると、呼び出す側を読むだけで流れが分かる。
+    en: A. If the name tells you the job, you can follow the steps by reading just the caller.
+  caution-0:
+    ja: 取り出したブロックが、ほかの場所の値に頼っていないか確かめよう。必要な値を入力として渡すと、定義だけを読んでも分かる。
+    en: Check whether the blocks you extracted rely on values from somewhere else. If you pass the values it needs as inputs, you can understand it by reading just the definition.
+  caution-1:
+    ja: この単元は、取り出す前の作品から始まる。前の単元で作った定義はないから、ここで新しく作るね。
+    en: This unit starts from the project before extracting. The block I made in another unit isn't here, so I'll make a new one.
+  takeaway:
+    ja: |-
+      名前を言える仕事を取り出すね。
+      取り出したあとも、同じ確かめ方で結果を比べられる。
+    en: |-
+      I'll extract jobs that I can name.
+      After extracting, I can compare the results with the same check.
+resultLabels:
+  - ja: Tを実行した後
+    en: After running T
+  - ja: 星を1個取る
+    en: take one star

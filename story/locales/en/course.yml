@@ -1,0 +1,205 @@
+# 目次と用語索引の英訳。ja を原文（story の各台本、story/terms.tsv）と照合します。
+title:
+  ja: プラとモコのリファクタリング講座
+  en: Refactoring with Pura and Moko
+summary:
+  ja: 外から見える動きを保ったまま、確かめ方を先に用意して、名前・かたまり・重複・持ち主を小さく整えます。
+  en: Prepare a check first, then tidy up names, chunks, duplicates and owners little by little, keeping what you see from the outside the same.
+units:
+  refactoring-baseline:
+    title:
+      ja: リファクタリング：先に確かめ方を用意する
+      en: "Refactoring: Prepare the check first"
+    summary:
+      ja: 変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられます。
+      en: Decide how to check the result before you change anything, and see that it is the same before and after tidying up.
+  refactoring-rename:
+    title:
+      ja: リファクタリング：名前で意図を伝える
+      en: "Refactoring: Say what you mean with names"
+    summary:
+      ja: 名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直せます。
+      en: Use Rename to give variables and messages names that show their roles, and update every block that uses them at once.
+  refactoring-extract:
+    title:
+      ja: リファクタリング：かたまりを取り出す
+      en: "Refactoring: Extract a chunk"
+    summary:
+      ja: まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。
+      en: Extract steps that belong together into a block of your own, and check that calling it by name gives the same result.
+  refactoring-duplicate:
+    title:
+      ja: リファクタリング：まとめる重複・残す重複
+      en: "Refactoring: Duplicates to combine, duplicates to keep"
+    summary:
+      ja: 重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。
+      en: Find similar scripts by searching for duplicate code, and combine only duplicates of the same rule into one definition.
+  refactoring-move:
+    title:
+      ja: リファクタリング：持ち主へ移す
+      en: "Refactoring: Move it to its owner"
+    summary:
+      ja: 変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。
+      en: Find where a variable is changed, and gather the changes in the script that is responsible for the value.
+  refactoring-steps:
+    title:
+      ja: リファクタリング：小さく記録して進める
+      en: "Refactoring: Record it in small steps"
+    summary:
+      ja: 使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録できます。
+      en: Check and delete scripts that are not used, and check and record tidying up separately from changing features.
+terms:
+  refactor:
+    term:
+      ja: リファクタリング
+      en: refactoring
+    definition:
+      ja: 外から見える動きを保ったまま、コードの名前や組み立て方を改善すること。
+      en: Improving the names and structure of code while keeping what you see from the outside the same.
+  scratch-stage:
+    term:
+      ja: ステージ
+      en: stage
+    definition:
+      ja: 作品が動いて表示される舞台の領域です。背景を持ち、スプライトはこの上で動きます。
+      en: The area where a project runs and is shown. It has a backdrop, and sprites move on top of it.
+  sprite:
+    term:
+      ja: スプライト
+      en: sprite
+    definition:
+      ja: ステージの上で動くキャラクターや物です。スプライトごとにコードや絵・音を持ちます。
+      en: A character or thing that moves on the stage. Each sprite has its own code, pictures and sounds.
+  palette:
+    term:
+      ja: パレット
+      en: palette
+    definition:
+      ja: カテゴリごとに使えるブロックが並ぶ、ブロックを取り出す場所です。
+      en: The place you take blocks from. It shows the blocks you can use, by category.
+  variable:
+    term:
+      ja: 変数
+      en: variable
+    definition:
+      ja: 数や文字などの値に名前を付けて覚えておく場所です。後で値を読み出したり、別の値に変えたりできます。
+      en: A place that remembers a value, such as a number or text, under a name. You can read the value later or change it to another.
+  message:
+    term:
+      ja: メッセージ
+      en: message
+    definition:
+      ja: ほかのスクリプトに処理を始めてもらうために送る、名前の付いた合図です。
+      en: A signal with a name that you send so that other scripts start.
+  broadcast-wait:
+    term:
+      ja: 送って待つ
+      en: broadcast and wait
+    definition:
+      ja: 送ったメッセージで始まった処理がすべて終わってから、送り手が次の命令へ進むこと。他の処理は動ける。
+      en: The sender goes on to its next block only after all the scripts started by the message have finished. Other scripts can keep running.
+  receiver:
+    term:
+      ja: 受信処理
+      en: receiver
+    definition:
+      ja: 決めたメッセージが届くと始まる処理。同じ合図で複数の採点係が動くこともある。
+      en: A script that starts when a certain message arrives. Several scoring scripts may run from the same signal.
+  script:
+    term:
+      ja: スクリプト
+      en: script
+    definition:
+      ja: つながったひとかたまりのブロックの列です。コードはいくつかのスクリプトでできています。
+      en: A row of blocks joined into one chunk. Code is made of several scripts.
+  custom:
+    term:
+      ja: ブロック定義
+      en: custom block
+    definition:
+      ja: 作品の中で複数の手順をひとまとめにし、名前を付けて呼び出せるようにする機能。
+      en: A feature that lets you put several steps of a project together and call them by a name.
+  call:
+    term:
+      ja: 呼び出し
+      en: call
+    definition:
+      ja: 定義した仕事を、その名前を使って実行すること。必要な材料もこのときに渡す。
+      en: To run a job you defined by using its name. You also pass the things it needs at that moment.
+  git:
+    term:
+      ja: Git
+      en: Git
+    definition:
+      ja: 作品の版を履歴として記録・管理する道具です。
+      en: A tool that records and manages the versions of a project as a history.
+  project-folder:
+    term:
+      ja: 作品フォルダ
+      en: project folder
+    definition:
+      ja: 作品を1つのファイルではなく、フォルダの中の複数のファイルとして保存したものです。
+      en: A project saved as several files in a folder instead of as one file.
+  commit:
+    term:
+      ja: コミット
+      en: commit
+    definition:
+      ja: 作品の状態をGitの履歴に一つの版として記録することです。その記録自体もコミットと呼びます。
+      en: To record the state of a project in the Git history as one version. The record itself is also called a commit.
+  expected-value:
+    term:
+      ja: 期待値
+      en: expected value
+    definition:
+      ja: テストで、操作の前に「こうなるはず」と決めておく値です。実際の値と比べて確かめます。
+      en: In a test, the value you decide beforehand that you should get. You check by comparing it with the real one.
+  diff:
+    term:
+      ja: 差分
+      en: diff
+    definition:
+      ja: 二つの版や状態を比べたときに、追加・削除・変更された部分です。
+      en: The parts that were added, deleted or changed when you compare two versions or states.
+  repeat:
+    term:
+      ja: 繰り返し
+      en: repeat
+    definition:
+      ja: 同じ手順を指定した回数だけ、または条件が満たされるまで実行することです。
+      en: To run the same steps a set number of times, or until a condition is met.
+  rename:
+    term:
+      ja: 名前の変更
+      en: rename
+    definition:
+      ja: 同じ変数やメッセージを使い続けながら、その名前を役割の分かるものに変える操作です。
+      en: To keep using the same variable or message but change its name to one that shows its role.
+  hat:
+    term:
+      ja: ハット
+      en: hat
+    definition:
+      ja: スクリプトの先頭で、どんな合図から処理を始めるかを決めるブロックです。
+      en: The block at the top of a script that decides which signal starts it.
+  duplicate:
+    term:
+      ja: 重複コード
+      en: duplicate code
+    definition:
+      ja: 複数の場所にある同じ、またはよく似た手順です。まとめる前に、同じルールで動くかを確かめます。
+      en: Steps that are the same or very similar in more than one place. Before you combine them, check whether they follow the same rule.
+  responsibility:
+    term:
+      ja: 責任
+      en: responsibility
+    definition:
+      ja: ある処理が受け持つ役割です。たとえば得点を増やす仕事を、演出ではなく採点の処理にまとめます。
+      en: The job that a script looks after. For example, you put adding to the score in the scoring script, not in the effects.
+  unused:
+    term:
+      ja: 使われていない処理
+      en: unused script
+    definition:
+      ja: 実行するきっかけや呼び出しがなく、作品を動かしても実行されない処理です。削除前にほかの場所から使われていないか確認します。
+      en: A script that has nothing to start or call it, so it never runs when you use the project. Before you delete it, check that it isn't used from somewhere else.

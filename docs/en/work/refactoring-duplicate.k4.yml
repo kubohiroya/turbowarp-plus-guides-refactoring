@@ -1,0 +1,333 @@
+# Refactoring: Duplicates to combine, duplicates to keep
+# Generated from the Japanese source story/lessons/refactoring-duplicate.k4.yml and story/locales/en/refactoring-duplicate.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+variables:
+  title: "Refactoring: Duplicates to combine, duplicates to keep"
+  summary: Find similar scripts by searching for duplicate code, and combine only duplicates of the same rule into one definition.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: The scripts that receive the gold star, the silver star and the clock look just alike. I want to combine them all. They're like triplets! But maybe they're each a little different inside.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So first you want to tell whether all three follow the same rule, or just look alike?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. Even if I combine them, I don't want the score or the time left to change.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can find similar scripts by searching for duplicate code, and combine only duplicates of the same rule into one definition.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: If they're alike, it's best to put all three into one, isn't it?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text: "Both stars follow the same rule: 10 points each. The clock follows a different rule that adds time, and it just happens to look alike."
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-2
+        text: If you combine duplicates of the same rule, you only change the points in one place. If you combine different rules too, you'll be stuck when you want to change just one of them.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Duplicates to combine, duplicates to keep" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, three receiving scripts change score, stars taken, time left and clocks taken. First click the T script, and check for "pass".
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point: editor.codeMenu
+        text: Open "Find Duplicate Code…" in the "Code" menu, and search in this lesson sprite. You'll see a list of scripts that look alike.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        text: I'll open the candidates and read them one at a time. The gold and silver stars follow the same rule, and the clock follows another.
+        figure:
+          asset: blocks_duplicate_rules
+          alt: 'From the top: the scripts that receive the gold star, the silver star and the clock. "change score by 10" and "change stars taken by 1" are outlined in red for gold and silver. The blocks that change "time left" and "clocks taken" for the clock have no outline.'
+          caption: The gold and silver stars follow the same rule ("change score by 10" and "change stars taken by 1" outlined in red). The clock below follows another
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: gold
+        text: Define "count one star", and move "change score by 10" and "change stars taken by 1" there. In the scripts for gold and silver, replace them with calls to it.
+        figure:
+          asset: result_duplicate_practice_2
+          alt: '"define count one star" contains the blocks for score and stars taken, and the gold and silver scripts each have just one call, outlined in red. Score is 20, time left is 40 and check result is pass.'
+          caption: After combining only the two with the same rule into one definition
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: I kept the clock's script as it is. I ran T, and it still says "pass". I'll search for duplicate code once more, and read the candidates that are left.
+        figure:
+          asset: blocks_duplicate_clock
+          alt: The "when I receive clock taken" script. It changes time left by 10 and clocks taken by 1. The hat is outlined in red.
+          caption: The clock's script, which stays as it is (outlined in red)
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Do you combine the clock's script with the star's definition?
+          A: They look just alike, so combine them
+          B: They change for different reasons, so keep them apart
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: B. Even if they look alike, scripts that change for different reasons are easier to fix when they're kept apart.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: If a combined definition keeps getting more "if" blocks and inputs, check whether you've mixed different jobs together.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: This unit starts from the project before combining. What the search finds depends on the project, so I'll read it and decide for myself.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll combine only duplicates of the same rule.
+          I can decide by whether they change for the same reason, not by how they look.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_duplicate_practice_2:
+    kind: image
+    file: figures/results/duplicate-practice-2.svg
+    delivery: embedded
+  blocks_duplicate_rules:
+    kind: image
+    file: figures/blocks/duplicate-rules.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_duplicate_clock:
+    kind: image
+    file: figures/blocks/duplicate-clock.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

@@ -1,0 +1,102 @@
+# refactoring-duplicate の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: リファクタリング：まとめる重複・残す重複
+    en: "Refactoring: Duplicates to combine, duplicates to keep"
+  - ja: 講座：まとめる重複・残す重複
+    en: "Lesson: Duplicates to combine, duplicates to keep"
+  - ja: 重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。
+    en: Find similar scripts by searching for duplicate code, and combine only duplicates of the same rule into one definition.
+lines:
+  want:
+    ja: 金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。三つ子みたい。でも中身はちょっとずつ違うかも。
+    en: The scripts that receive the gold star, the silver star and the clock look just alike. I want to combine them all. They're like triplets! But maybe they're each a little different inside.
+  clarify:
+    ja: 三つとも同じルールで動いているのか、形が似ているだけなのか、先に見分けたいかな？
+    en: So first you want to tell whether all three follow the same rule, or just look alike?
+  answer:
+    ja: うん。まとめても、得点と残り時間の結果は変えたくない。
+    en: Yes. Even if I combine them, I don't want the score or the time left to change.
+  capability:
+    ja: 重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。
+    en: You can find similar scripts by searching for duplicate code, and combine only duplicates of the same rule into one definition.
+  feature-0:
+    ja: 似ているなら、三つとも一つにまとめるのがいちばんだよね？
+    en: If they're alike, it's best to put all three into one, isn't it?
+  feature-1:
+    ja: 星はどちらも「1個で10点」という同じルールだね。時計は残り時間を増やす別のルールで、たまたま形が似ているだけだよ。
+    en: "Both stars follow the same rule: 10 points each. The clock follows a different rule that adds time, and it just happens to look alike."
+  feature-2:
+    ja: 同じルールの重複をまとめれば、点数を変えるとき一か所で済む。違うルールまでまとめると、片方だけ変えたいときに困るよ。
+    en: If you combine duplicates of the same rule, you only change the points in one place. If you combine different rules too, you'll be stuck when you want to change just one of them.
+  how:
+    ja: 「まとめる重複・残す重複」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Duplicates to combine, duplicates to keep" for myself. What do I use, and what should I check?
+  prepare:
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変える。まずTのかたまりをクリックし、成功を確かめよう。
+    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, three receiving scripts change score, stars taken, time left and clocks taken. First click the T script, and check for "pass".
+  practice-0:
+    ja: 「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索しよう。似た処理の候補が並ぶよ。
+    en: Open "Find Duplicate Code…" in the "Code" menu, and search in this lesson sprite. You'll see a list of scripts that look alike.
+  practice-1:
+    ja: 候補を一つずつ開いて読むね。金と銀の星は同じルール、時計は別のルールだと分かった。
+    en: I'll open the candidates and read them one at a time. The gold and silver stars follow the same rule, and the clock follows another.
+    figure:
+      alt:
+        ja: 上から金の星、銀の星、時計の受信スクリプトです。金と銀の「得点を10ずつ変える」「取った星を1ずつ変える」が赤い枠で囲まれ、時計の「残り時間」「取った時計」を変えるブロックは枠なしです。
+        en: 'From the top: the scripts that receive the gold star, the silver star and the clock. "change score by 10" and "change stars taken by 1" are outlined in red for gold and silver. The blocks that change "time left" and "clocks taken" for the clock have no outline.'
+      caption:
+        ja: 金と銀の星は同じルール（赤い枠：得点を10・取った星を1ずつ変える）。下の時計は別のルール
+        en: The gold and silver stars follow the same rule ("change score by 10" and "change stars taken by 1" outlined in red). The clock below follows another
+  practice-2:
+    ja: 「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。
+    en: Define "count one star", and move "change score by 10" and "change stars taken by 1" there. In the scripts for gold and silver, replace them with calls to it.
+    figure:
+      alt:
+        ja: 「定義 星を1個数える」の中に得点と取った星の処理が入り、金と銀の受信処理は、赤い枠の呼び出し一つだけになっている。得点は20、残り時間は40、確認結果は成功。
+        en: '"define count one star" contains the blocks for score and stars taken, and the gold and silver scripts each have just one call, outlined in red. Score is 20, time left is 40 and check result is pass.'
+      caption:
+        ja: 同じルールの二つだけを、一つの定義にまとめた後
+        en: After combining only the two with the same rule into one definition
+  practice-3:
+    ja: 時計の受信処理はそのまま残したよ。Tを実行すると成功のまま。重複コードの検索をもう一度実行して、残った候補も読み直すね。
+    en: I kept the clock's script as it is. I ran T, and it still says "pass". I'll search for duplicate code once more, and read the candidates that are left.
+    figure:
+      alt:
+        ja: 「時計を取ったを受け取ったとき」の台本。残り時間を10ずつ、取った時計を1ずつ変えます。帽子が赤い枠で囲まれています。
+        en: The "when I receive clock taken" script. It changes time left by 10 and clocks taken by 1. The hat is outlined in red.
+      caption:
+        ja: そのまま残す時計の受信処理（赤い枠）
+        en: The clock's script, which stays as it is (outlined in red)
+  question:
+    ja: |-
+      時計の受信処理は、星の定義にまとめる？
+      A：形がそっくりなので、まとめる
+      B：変わる理由が違うので、別のまま残す
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Do you combine the clock's script with the star's definition?
+      A: They look just alike, so combine them
+      B: They change for different reasons, so keep them apart
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。形が同じでも、変わる理由が違う処理は分けておくほうが直しやすい。
+    en: B. Even if they look alike, scripts that change for different reasons are easier to fix when they're kept apart.
+  caution-0:
+    ja: まとめた定義に「もし」や入力が増え続けるなら、違う仕事を混ぜていないか見直そう。
+    en: If a combined definition keeps getting more "if" blocks and inputs, check whether you've mixed different jobs together.
+  caution-1:
+    ja: この単元は、まとめる前の作品から始まる。重複コードの検索の結果は作品によって変わるから、自分で読んで決めるね。
+    en: This unit starts from the project before combining. What the search finds depends on the project, so I'll read it and decide for myself.
+  takeaway:
+    ja: |-
+      同じルールの重複だけをまとめるね。
+      形ではなく、変わる理由が同じかどうかで決められる。
+    en: |-
+      I'll combine only duplicates of the same rule.
+      I can decide by whether they change for the same reason, not by how they look.
+resultLabels:
+  - ja: Tを実行した後
+    en: After running T
+  - ja: 星を1個数える
+    en: count one star
