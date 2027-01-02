@@ -88,7 +88,7 @@ npm run check:dsl
 
 ## 講座テンプレート
 
-アプリの準備と上位目次などに [turbowarp-plus-guides-template](https://www.npmjs.com/package/@kubohiroya/turbowarp-plus-guides-template/v/0.5.0) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
+アプリの準備、上位目次、結果の図、会話の検査、プレビュー、練習用スプライトの部品などに [turbowarp-plus-guides-template](https://www.npmjs.com/package/@kubohiroya/turbowarp-plus-guides-template) を使用します。講座固有の教材・演習はこのリポジトリで管理します。テンプレートの更新時は package.json と lockfile の固定先を合わせ、再ビルドして作品とページの差分を確認してください。
 
 ### 用語索引
 

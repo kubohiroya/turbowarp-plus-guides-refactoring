@@ -7,6 +7,7 @@ const define=(t,name,body)=>{const m={tagName:'mutation',children:[],proccode:t.
  const d=t.make('procedures_definition',{custom_block:[1,p]});Object.assign(t.blocks[d],{topLevel:true,x:900,y:40});
  let at=d;for(const k of body){t.unhook(k);t.after(at,k);at=k}
  return {d,call:()=>{const c=t.make('procedures_call');t.blocks[c].mutation={...m};return t.mark(c)}}};
+export const settings={columns:1};
 export const results={
  'refactoring-baseline':{'practice-2':{expect:{"得点":30,"確認結果":"成功"},caption:'まとめた後も、Tは成功',alt:'「3回繰り返す」の中に「得点を10ずつ変える」が一つ入り、赤い枠で囲まれている。得点は30、確認結果は成功。',show:['得点',R],edit:t=>loop(t,3),do:[...run,['snap','Tを実行した後']]},
   'practice-3':{expect:{"確認結果":"失敗"},caption:'2回にすると、Tは失敗を見つける',alt:'「2回繰り返す」が赤い枠で囲まれている。得点は20、確認結果は失敗。',show:['得点',R],edit:t=>loop(t,2),do:[...run,['snap','Tを実行した後']]}},
