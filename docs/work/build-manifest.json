@@ -25,8 +25,7 @@
     "requiredCapability": "direct-story-start-v1"
   },
   "sources": {
-    "scripts/build.ts": "a425dea310ac41e1ffc56c345bf57885914fc19ca929069a4c76233b30f15116",
-    "scripts/kamishibai-loader.ts": "e4a9618a3547ea9e7807b8c9af78e6a586b10daa2cdf9378d313d67d126845eb",
+    "scripts/build.ts": "44140cefbc0e668fc00baa4fc233058932303ecea0af75bacbc05d6927e9cd69",
     "scripts/build-dsl-lessons.ts": "8be35cc567cf4e75a2976a76415176e77ec87d8c3db3b4452fbe3f260704d79f",
     "scripts/lesson-dsl.ts": "0aa175ef465ee427418fd4cf645c93edf6f0430be36df34f0e779d48ecc8a4b6",
     "story/course.json": "eb5164dda235e55ee57ee600e1dacd4db3365cef442a756618a8fb97b0147931",

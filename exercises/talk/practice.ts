@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MPL-2.0
 // Practice sprites for the refactoring course. Every unit starts from code that already works:
 // T checks the visible result, and the learner restructures the code while T keeps passing.
-import {SpriteBuilder, block, equals, named, when} from '../../scripts/talk-sprite-builder.ts';
+import {SpriteBuilder, block, equals, named, when} from '@kubohiroya/turbowarp-plus-guides-template/src/talk-sprite-builder.mjs';
 
 const and = (a: unknown, b: unknown) => block('operator_and', {OPERAND1: a, OPERAND2: b});
 
