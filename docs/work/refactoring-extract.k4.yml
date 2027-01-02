@@ -32,17 +32,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "「遊ぶ」の受信処理が長くて、どこで星を取っているのか分かりにくいの。長すぎて、途中で迷子になりそう。"
+        text: "「遊ぶ」の受信処理が長くて、どこで星を取ってるのか分かんない。読んでるうちに迷子になって、おなかがすいてきた。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 星を1個取るときの手順を一つにまとめて、名前を付けたいということかな？
+        text: "長い道のりでしたね。星を1個取るときの手順を一つにまとめて、名前を付けたいということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。得点に10を足して、残りを1減らす。この2つをひとかたまりにしたい。
+        text: "それ！ 得点に10を足して、残りを1減らす。この2つをひとかたまりにしたい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -55,28 +55,28 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめられます。
+        text: "分かりました。ここでは、まとまった手順をブロック定義に取り出し、名前で呼び出しても結果が変わらないことを確かめます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 長いスクリプトは、とにかく短く切ればいいんだよね？
+        text: "長いスクリプトは、とにかく短くちょん切ればいいんだよね？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: 短くするのが目的じゃないよ。一言で名前を言える仕事を、ブロック定義に取り出すんだ。
+        text: "実は、短くするのが目的ではないんです。一言で名前を言える仕事を、ブロック定義に取り出しましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-2
         point: panel.functions
-        text: 取り出したら呼び出しに置き換えて、Tで確かめる。ハット・関数一覧では「2か所で使用」のように、使われている数も見られるよ。
+        text: "取り出したら呼び出しに置き換えて、Tで確かめます。ちなみに、ハット・関数一覧では「2か所で使用」のように、使われている数も見られますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「かたまりを取り出す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「かたまりを取り出す」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -90,18 +90,18 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「遊ぶ」の受信処理が得点と残りを変える。まずTのかたまりをクリックし、成功を確かめよう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、「遊ぶ」の受信処理が得点と残りを変えます。まずTのかたまりをクリックし、成功を確かめてくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: 「ブロック定義」で「星を1個取る」を作ろう。入力は付けず、「画面を再描画せずに実行する」も選ばないよ。
+        text: "「ブロック定義」で「星を1個取る」を作ってください。入力は付けず、「画面を再描画せずに実行する」も選びません。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: add}
-        text: 受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へ移すね。
+        text: "受信処理の一番下にある「得点を10ずつ変える」と「残りを-1ずつ変える」を、定義の下へお引っ越しさせるね。"
         figure:
           asset: blocks_extract_move
           alt: "「遊ぶを受け取ったとき」の台本。得点と残りを初期化した後、得点と残りを変える組が二つ続きます。一番下の「得点を10ずつ変える」と「残りを-1ずつ変える」が赤い枠で囲まれています。"
@@ -110,7 +110,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 残ったもう一組をパレットへ戻して消し、受信処理の最後に「星を1個取る」を2つつなごう。
+        text: "残ったもう一組は、パレットへ戻して消してください。受信処理の最後には「星を1個取る」を2つつなぎましょう。"
         figure:
           asset: blocks_extract_rest
           alt: "編集前の「遊ぶを受け取ったとき」の台本。初期化の直後にある「得点を10ずつ変える」と「残りを-1ずつ変える」の組が赤い枠で囲まれています。"
@@ -120,7 +120,7 @@ scenes:
         styles: [moko]
         anchor: practice-3
         point: {block: tkey}
-        text: Tを実行すると成功のまま。ハット・関数一覧で、「星を1個取る」が2か所で使われていることも見たよ。
+        text: "Tを実行したら成功のまま。ハット・関数一覧も見たよ。「星を1個取る」が2か所で使われてる。使い回しって楽ちん！"
         figure:
           asset: result_extract_practice_3
           alt: "「定義 星を1個取る」に「得点を10ずつ変える」と「残りを−1ずつ変える」が入り、受信処理では「星を1個取る」が二つ並んで赤い枠で囲まれている。得点は20、残りは1、確認結果は成功。"
@@ -138,33 +138,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          ブロック定義に取り出すのはどちら？
+          ブロック定義に取り出すのは、どちらでしょうか？
           A：一言で名前を言える、まとまった仕事
           B：長くなった場所を、ちょうど半分で切ったもの
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。名前で仕事が伝わると、呼び出す側を読むだけで流れが分かる。
+        text: "答えはAです。名前で仕事が伝わると、呼び出す側を読むだけで流れが分かります。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 取り出したブロックが、ほかの場所の値に頼っていないか確かめよう。必要な値を入力として渡すと、定義だけを読んでも分かる。
+        text: "もう一つだけ。取り出したブロックが、ほかの場所の値に頼っていないか確かめましょう。必要な値を入力として渡すと、定義だけを読んでも分かります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: この単元は、取り出す前の作品から始まる。前の単元で作った定義はないから、ここで新しく作るね。
+        text: "この単元は、取り出す前の作品から始まるよ。前の単元で作った定義はないのか……。しょうがない、ここで新しく作るね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          名前を言える仕事を取り出すね。
-          取り出したあとも、同じ確かめ方で結果を比べられる。
+          ちょん切るんじゃなくて、名前を言える仕事を取り出すんだ。
+          そのあとも、同じ確かめ方で結果を比べるよ！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

@@ -11,38 +11,38 @@ strings:
     en: Click the search box in the menu bar. You can look for any place that sends "old bonus".
 lines:
   want:
-    ja: 「古いボーナス」の処理を消して、ついでに星を20点にしたいの。掃除のついでに模様替えまですると、あとで何をしたか忘れちゃうんだよね。
-    en: I want to delete the "old bonus" script, and make a star worth 20 points while I'm at it. When I rearrange my room while cleaning it, I can't remember later what I did.
+    ja: 「古いボーナス」の処理を消して、ついでに星を20点にしたい。でも、掃除のついでに模様替えまですると、何をしたか忘れちゃうんだよね。
+    en: I want to delete the "old bonus" script, and make a star worth 20 points while I'm at it. But when I rearrange my room while cleaning it, I forget what I did.
   clarify:
-    ja: 整理と点数の変更を、一度にまとめて進めるつもりかな？
-    en: So you're planning to tidy up and change the points all in one go?
+    ja: 分かります。整理と点数の変更を、一度にまとめて進めるおつもりでしょうか？
+    en: I understand. So are you planning to tidy up and change the points all in one go?
   answer:
-    ja: うん。でも、どっちの変更でTの結果が変わったのか分からなくなりそう。
-    en: Yes. But then I might not know which change made T give a different result.
+    ja: だって、そのほうが早いもん。でも、どっちの変更でTの結果が変わったのか分かんなくなりそう。
+    en: It's quicker that way. But then I might not know which change made T give a different result.
   capability:
-    ja: 使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録できます。
-    en: You can check and delete scripts that are not used, and check and record tidying up separately from changing features.
+    ja: よいところに気づきましたね。ここでは、使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録します。
+    en: You noticed something important. Here we check and delete scripts that are not used, and check and record tidying up separately from changing features.
   feature-0:
-    ja: 消すのも点数を変えるのも、まとめて保存すれば一回で終わるよね？
-    en: If I delete it, change the points and save it all together, it's done in one go, right?
+    ja: えー。消すのも点数を変えるのも、まとめて保存すれば一回で終わるのに？
+    en: Aww. But if I delete it, change the points and save it all together, it's done in one go, right?
   feature-1:
-    ja: 整理は動きを変えない変更、点数は動きを変える変更だよ。分けて進めれば、どちらで結果が変わったか分かる。
+    ja: 整理は動きを変えない変更、点数は動きを変える変更です。分けて進めれば、どちらで結果が変わったか分かりますよ。
     en: Tidying up is a change that keeps how it works, and changing the points is a change to how it works. If you do them separately, you can tell which one changed the result.
   feature-2:
-    ja: 消す前に、使われていないことを確かめよう。メッセージパネルでは、送るブロックがないメッセージに警告の印が付くよ。
-    en: Before you delete something, check that it isn't used. In the Messages panel, a message that no block sends has a warning mark.
+    ja: 消す前に、使われていないことを確かめましょう。メッセージパネルでは、送るブロックがないメッセージに警告の印が付きます。
+    en: Before you delete something, please check that it is not used. In the Messages panel, a message that no block sends has a warning mark.
   how:
-    ja: 「小さく記録して進める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Record it in small steps" for myself. What do I use, and what should I check?
+    ja: 「小さく記録して進める」ね。一口ずつ食べるのと同じか。どこを触って、何を見ればいいの？
+    en: '"Record it in small steps", huh. Like eating one bite at a time. What do I touch, and what do I look at?'
   prepare:
-    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「古いボーナス」を受け取る処理が右下にある。まずTのかたまりをクリックし、成功を確かめよう。
-    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the script that receives "old bonus" is at the bottom right. First click the T script, and check for "pass".
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、「古いボーナス」を受け取る処理が右下にあります。まずTのかたまりをクリックし、成功を確かめてくださいね。
+    en: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. In this unit, the script that receives "old bonus" is at the bottom right. First, please click the T script, and check for "pass".
   practice-0:
-    ja: メニューバーの検索欄で「古いボーナス」を検索しよう。受け取るブロックだけで、送るブロックがないことを確かめるよ。
-    en: Search for "old bonus" in the search box in the menu bar. Check that there's only a block that receives it, and none that sends it.
+    ja: メニューバーの検索欄で「古いボーナス」を検索してください。受け取るブロックだけで、送るブロックがないことを確かめます。
+    en: Please search for "old bonus" in the search box in the menu bar. Check that there is only a block that receives it, and none that sends it.
   practice-1:
-    ja: 送る場所がないから、右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。
-    en: Nothing sends it, so I'll delete the "old bonus" script at the bottom right. I ran T, and it still says "pass".
+    ja: ほんとだ、誰も送ってない。ずっと待ってたのか……。右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。
+    en: You're right, nobody sends it. It's been waiting all this time... I'll delete the "old bonus" script at the bottom right. I ran T, and it still says "pass".
     figure:
       alt:
         ja: 上は「星を取ったを受け取ったとき」、下は「古いボーナスを受け取ったとき」の台本です。古いボーナスの帽子が赤い枠で囲まれています。
@@ -51,11 +51,11 @@ lines:
         ja: 消すのは送る場所がない「古いボーナス」の処理（赤い枠）
         en: 'What to delete: the "old bonus" script, which nothing sends (outlined in red)'
   practice-2:
-    ja: ここで一度保存しよう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットする。
-    en: Save it once here. In a project folder with Git, make a commit that just says "Delete the unused old bonus".
+    ja: ここで一度保存しましょう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットしてください。
+    en: Please save it once here. In a project folder with Git, make a commit that just says "Delete the unused old bonus".
   practice-3:
-    ja: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
-    en: Next, I'll change the points separately. I'll set both "change score by 10" and the expected value in T to 20, and check with T for "pass".
+    ja: 一口め、終わり。次は点数だけ変えるね。「得点を10ずつ変える」とTの期待値を、どっちも20にする。Tで成功！
+    en: "First bite done. Next, just the points. I'll set both \"change score by 10\" and the expected value in T to 20. I check with T: \"pass\"!"
     figure:
       alt:
         ja: 「得点を20ずつ変える」と、Tの「得点＝20」が赤い枠で囲まれている。得点は20、確認結果は成功。
@@ -64,35 +64,35 @@ lines:
         ja: 加点と期待値を、どちらも20に変えた後
         en: After changing both the points and the expected value to 20
   practice-4:
-    ja: これも別に保存して記録しよう。ブロックの差分を見ると、二つの変更を分けて読めるよ。
-    en: Save and record this separately too. In the block diff, you can read the two changes one at a time.
+    ja: これも別に保存して記録しましょう。ブロックの差分を見ると、二つの変更を分けて読めます。差分を読むのは、わたしの楽しみで……あ、次へ進みますね。
+    en: Please save and record this separately too. In the block diff, you can read the two changes one at a time. Reading diffs is a pleasure of mine, and... oh, let us go on.
   question:
     ja: |-
-      整理と点数の変更は、どう記録する？
+      整理と点数の変更は、どう記録しますか？
       A：別々に確かめて、別々に記録する
       B：まとめて確かめて、一度に記録する
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       How do you record tidying up and changing the points?
       A: Check them separately, and record them separately
       B: Check them together, and record them in one go
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。分けて記録すれば、結果が変わったときに、どの変更が原因かをたどれる。
-    en: A. If you record them separately, you can trace which change was the cause when the result is different.
+    ja: 答えはAです。分けて記録すれば、結果が変わったときに、どの変更が原因かをたどれます。
+    en: The answer is A. If you record them separately, you can trace which change was the cause when the result is different.
   caution-0:
-    ja: 送るブロックが見つからなくても、ほかのスプライトや拡張から使う場合がある。消す前に作品の中を広く調べ、消したあともTで確かめよう。
-    en: Even if you can't find a block that sends it, another sprite or an extension might use it. Search widely in the project before you delete it, and check with T afterwards too.
+    ja: 大事なことなので、もう一つ。送るブロックが見つからなくても、ほかのスプライトや拡張から使う場合があります。消す前に作品の中を広く調べ、消したあともTで確かめてください。
+    en: One more important thing. Even if you cannot find a block that sends it, another sprite or an extension might use it. Please search widely in the project before you delete it, and check with T afterwards too.
   caution-1:
-    ja: Gitの作品フォルダがなくても、保存したSB3を別の名前で残せば、変更ごとの区切りを作れるね。
-    en: Even without a Git project folder, I can keep each change separate by saving the SB3 under different names.
+    ja: Gitの作品フォルダがなくても平気だよ。保存したSB3を別の名前で残しとけば、変更ごとに区切れるもんね。
+    en: No Git project folder? No problem. I can keep each change separate by saving the SB3 under different names.
   takeaway:
     ja: |-
-      整理と機能の変更は分けて進めるね。
-      一つずつ確かめて記録すれば、変わった理由をたどれる。
+      整理と機能の変更は、分けて進めるね。
+      一つずつ確かめて記録しとけば、なんで変わったのか、あとからたどれる！
     en: |-
       I'll keep tidying up separate from changing features.
-      If I check and record them one at a time, I can trace why something changed.
+      If I check and record them one at a time, I can trace why something changed!
 resultLabels:
   - ja: Tを実行した後
     en: After running T

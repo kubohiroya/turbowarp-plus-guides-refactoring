@@ -32,17 +32,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--want">会話で読む</a><span class="ln" id="L32">32</span>    - Moko.say:
 <span class="ln" id="L33">33</span>        styles: [moko]
 <span class="ln" id="L34">34</span>        anchor: want
-<span class="ln" id="L35">35</span>        text: &quot;金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。三つ子みたい。でも中身はちょっとずつ違うかも。&quot;
+<span class="ln" id="L35">35</span>        text: &quot;金の星、銀の星、時計の受信処理がそっくりなの。三つ子みたい。全部まとめたら楽だよね？ でも、中身はちょっとずつ違うかも。&quot;
 <span class="ln" id="L36">36</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--clarify">会話で読む</a><span class="ln" id="L37">37</span>    - Pura.say:
 <span class="ln" id="L38">38</span>        styles: [pura]
 <span class="ln" id="L39">39</span>        anchor: clarify
-<span class="ln" id="L40">40</span>        text: 三つとも同じルールで動いているのか、形が似ているだけなのか、先に見分けたいかな？
+<span class="ln" id="L40">40</span>        text: &quot;よく見ていますね。三つとも同じルールで動いているのか、形が似ているだけなのか、先に見分けたいということでしょうか？&quot;
 <span class="ln" id="L41">41</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--answer">会話で読む</a><span class="ln" id="L42">42</span>    - Moko.say:
 <span class="ln" id="L43">43</span>        styles: [moko]
 <span class="ln" id="L44">44</span>        anchor: answer
-<span class="ln" id="L45">45</span>        text: うん。まとめても、得点と残り時間の結果は変えたくない。
+<span class="ln" id="L45">45</span>        text: &quot;うん。まとめたら得点や残り時間が変わっちゃった、ってのは困る。&quot;
 <span class="ln" id="L46">46</span>        waitFor: advance
 </div><span class="ln" id="L47">47</span>    - goto: feature
 <span class="ln" id="L48">48</span><span id="scene-feature"></span>  feature:
@@ -55,27 +55,27 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--capability">会話で読む</a><span class="ln" id="L55">55</span>    - Pura.say:
 <span class="ln" id="L56">56</span>        styles: [pura]
 <span class="ln" id="L57">57</span>        anchor: capability
-<span class="ln" id="L58">58</span>        text: 重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。
+<span class="ln" id="L58">58</span>        text: &quot;では、ご一緒に。ここでは、重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられるようになります。&quot;
 <span class="ln" id="L59">59</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--feature-0">会話で読む</a><span class="ln" id="L60">60</span>    - Moko.say:
 <span class="ln" id="L61">61</span>        styles: [moko]
 <span class="ln" id="L62">62</span>        anchor: feature-0
-<span class="ln" id="L63">63</span>        text: 似ているなら、三つとも一つにまとめるのがいちばんだよね？
+<span class="ln" id="L63">63</span>        text: &quot;似てるなら、三つとも一つにまとめるのがいちばんでしょ？ 直すのも一回で済むし。&quot;
 <span class="ln" id="L64">64</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--feature-1">会話で読む</a><span class="ln" id="L65">65</span>    - Pura.say:
 <span class="ln" id="L66">66</span>        styles: [pura]
 <span class="ln" id="L67">67</span>        anchor: feature-1
-<span class="ln" id="L68">68</span>        text: 星はどちらも「1個で10点」という同じルールだね。時計は残り時間を増やす別のルールで、たまたま形が似ているだけだよ。
+<span class="ln" id="L68">68</span>        text: &quot;星はどちらも「1個で10点」という同じルールですね。一方、時計は残り時間を増やす別のルールで、たまたま形が似ているだけなんです。&quot;
 <span class="ln" id="L69">69</span>        waitFor: advance
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--feature-2">会話で読む</a><span class="ln" id="L70">70</span>    - Pura.say:
 <span class="ln" id="L71">71</span>        styles: [pura]
 <span class="ln" id="L72">72</span>        anchor: feature-2
-<span class="ln" id="L73">73</span>        text: 同じルールの重複をまとめれば、点数を変えるとき一か所で済む。違うルールまでまとめると、片方だけ変えたいときに困るよ。
+<span class="ln" id="L73">73</span>        text: &quot;同じルールの重複をまとめれば、点数を変えるとき一か所で済みます。違うルールまでまとめると、片方だけ変えたいときに困ってしまいますよ。&quot;
 <span class="ln" id="L74">74</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--how">会話で読む</a><span class="ln" id="L75">75</span>    - Moko.say:
 <span class="ln" id="L76">76</span>        styles: [moko]
 <span class="ln" id="L77">77</span>        anchor: how
-<span class="ln" id="L78">78</span>        text: 「まとめる重複・残す重複」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L78">78</span>        text: &quot;塩と砂糖を、白いからって同じびんに入れるようなものか。「まとめる重複・残す重複」、ぼくもやりたい。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L79">79</span>        waitFor: advance
 </div><span class="ln" id="L80">80</span>    - goto: practice
 <span class="ln" id="L81">81</span><span id="scene-practice"></span>  practice:
@@ -89,18 +89,18 @@
 <span class="ln" id="L89">89</span>        styles: [pura]
 <span class="ln" id="L90">90</span>        anchor: prepare
 <span class="ln" id="L91">91</span>        point: code.workspace
-<span class="ln" id="L92">92</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変える。まずTのかたまりをクリックし、成功を確かめよう。
+<span class="ln" id="L92">92</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変えます。まずTのかたまりをクリックし、成功を確かめてくださいね。&quot;
 <span class="ln" id="L93">93</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--practice-0">会話で読む</a><span class="ln" id="L94">94</span>    - Pura.say:
 <span class="ln" id="L95">95</span>        styles: [pura]
 <span class="ln" id="L96">96</span>        anchor: practice-0
 <span class="ln" id="L97">97</span>        point: editor.codeMenu
-<span class="ln" id="L98">98</span>        text: 「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索しよう。似た処理の候補が並ぶよ。
+<span class="ln" id="L98">98</span>        text: &quot;「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索してください。似た処理の候補が並びます。&quot;
 <span class="ln" id="L99">99</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--practice-1">会話で読む</a><span class="ln" id="L100">100</span>    - Moko.say:
 <span class="ln" id="L101">101</span>        styles: [moko]
 <span class="ln" id="L102">102</span>        anchor: practice-1
-<span class="ln" id="L103">103</span>        text: 候補を一つずつ開いて読むね。金と銀の星は同じルール、時計は別のルールだと分かった。
+<span class="ln" id="L103">103</span>        text: &quot;候補を一つずつ開いて読むのか。めんどくさいけど、読んだ！ 金と銀の星は同じルール、時計は別のルールだった。&quot;
 <span class="ln" id="L104">104</span>        figure:
 <span class="ln" id="L105">105</span>          asset: blocks_duplicate_rules
 <span class="ln" id="L106">106</span>          alt: &quot;上から金の星、銀の星、時計の受信スクリプトです。金と銀の「得点を10ずつ変える」「取った星を1ずつ変える」が赤い枠で囲まれ、時計の「残り時間」「取った時計」を変えるブロックは枠なしです。&quot;
@@ -110,7 +110,7 @@
 <span class="ln" id="L110">110</span>        styles: [pura]
 <span class="ln" id="L111">111</span>        anchor: practice-2
 <span class="ln" id="L112">112</span>        point: {block: gold}
-<span class="ln" id="L113">113</span>        text: 「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。
+<span class="ln" id="L113">113</span>        text: &quot;お疲れさまです。次は「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移しましょう。金と銀の受信処理は、その呼び出しに置き換えてください。&quot;
 <span class="ln" id="L114">114</span>        figure:
 <span class="ln" id="L115">115</span>          asset: result_duplicate_practice_2
 <span class="ln" id="L116">116</span>          alt: &quot;「定義 星を1個数える」の中に得点と取った星の処理が入り、金と銀の受信処理は、赤い枠の呼び出し一つだけになっている。得点は20、残り時間は40、確認結果は成功。&quot;
@@ -119,7 +119,7 @@
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--practice-3">会話で読む</a><span class="ln" id="L119">119</span>    - Moko.say:
 <span class="ln" id="L120">120</span>        styles: [moko]
 <span class="ln" id="L121">121</span>        anchor: practice-3
-<span class="ln" id="L122">122</span>        text: 時計の受信処理はそのまま残したよ。Tを実行すると成功のまま。重複コードの検索をもう一度実行して、残った候補も読み直すね。
+<span class="ln" id="L122">122</span>        text: &quot;時計の受信処理はそのまま残したよ。Tを実行したら成功のまま！ 重複コードの検索をもう一回実行して、残った候補も読み直すね。&quot;
 <span class="ln" id="L123">123</span>        figure:
 <span class="ln" id="L124">124</span>          asset: blocks_duplicate_clock
 <span class="ln" id="L125">125</span>          alt: &quot;「時計を取ったを受け取ったとき」の台本。残り時間を10ずつ、取った時計を1ずつ変えます。帽子が赤い枠で囲まれています。&quot;
@@ -137,33 +137,33 @@
 <span class="ln" id="L137">137</span>        styles: [pura]
 <span class="ln" id="L138">138</span>        anchor: question
 <span class="ln" id="L139">139</span>        text: |-
-<span class="ln" id="L140">140</span>          時計の受信処理は、星の定義にまとめる？
+<span class="ln" id="L140">140</span>          時計の受信処理は、星の定義にまとめるでしょうか？
 <span class="ln" id="L141">141</span>          A：形がそっくりなので、まとめる
 <span class="ln" id="L142">142</span>          B：変わる理由が違うので、別のまま残す
-<span class="ln" id="L143">143</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L143">143</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L144">144</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--explanation">会話で読む</a><span class="ln" id="L145">145</span>    - Pura.say:
 <span class="ln" id="L146">146</span>        styles: [pura]
 <span class="ln" id="L147">147</span>        anchor: explanation
-<span class="ln" id="L148">148</span>        text: B。形が同じでも、変わる理由が違う処理は分けておくほうが直しやすい。
+<span class="ln" id="L148">148</span>        text: &quot;答えはBです。形が同じでも、変わる理由が違う処理は、分けておくほうが直しやすいんですよ。&quot;
 <span class="ln" id="L149">149</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--caution-0">会話で読む</a><span class="ln" id="L150">150</span>    - Pura.say:
 <span class="ln" id="L151">151</span>        styles: [pura]
 <span class="ln" id="L152">152</span>        anchor: caution-0
-<span class="ln" id="L153">153</span>        text: まとめた定義に「もし」や入力が増え続けるなら、違う仕事を混ぜていないか見直そう。
+<span class="ln" id="L153">153</span>        text: &quot;ちなみに、まとめた定義に「もし」や入力が増え続けるなら、違う仕事を混ぜていないか見直しましょう。&quot;
 <span class="ln" id="L154">154</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--caution-1">会話で読む</a><span class="ln" id="L155">155</span>    - Moko.say:
 <span class="ln" id="L156">156</span>        styles: [moko]
 <span class="ln" id="L157">157</span>        anchor: caution-1
-<span class="ln" id="L158">158</span>        text: この単元は、まとめる前の作品から始まる。重複コードの検索の結果は作品によって変わるから、自分で読んで決めるね。
+<span class="ln" id="L158">158</span>        text: &quot;この単元は、まとめる前の作品から始まるんだね。重複コードの検索の結果は作品によって変わるから、機械まかせにしないで、自分で読んで決める。&quot;
 <span class="ln" id="L159">159</span>        waitFor: advance
 </div><span class="ln" id="L160">160</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#refactoring-duplicate--takeaway">会話で読む</a><span class="ln" id="L161">161</span>    - Moko.say:
 <span class="ln" id="L162">162</span>        styles: [moko]
 <span class="ln" id="L163">163</span>        anchor: takeaway
 <span class="ln" id="L164">164</span>        text: |-
-<span class="ln" id="L165">165</span>          同じルールの重複だけをまとめるね。
-<span class="ln" id="L166">166</span>          形ではなく、変わる理由が同じかどうかで決められる。
+<span class="ln" id="L165">165</span>          まとめるのは、同じルールの重複だけ！
+<span class="ln" id="L166">166</span>          見た目がそっくりでも、変わる理由が同じかどうかで決めるね。
 <span class="ln" id="L167">167</span>        waitFor: advance
 </div><span class="ln" id="L168">168</span>bubbleStyles:
 <span class="ln" id="L169">169</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

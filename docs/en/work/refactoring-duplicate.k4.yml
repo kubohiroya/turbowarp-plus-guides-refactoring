@@ -57,19 +57,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: The scripts that receive the gold star, the silver star and the clock look just alike. I want to combine them all. They're like triplets! But maybe they're each a little different inside.
+        text: The scripts that receive the gold star, the silver star and the clock look just alike. Like triplets! It'd be easier to combine them all, right? But maybe they're each a little different inside.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So first you want to tell whether all three follow the same rule, or just look alike?
+        text: You have sharp eyes. So first you want to tell whether all three follow the same rule, or just look alike?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. Even if I combine them, I don't want the score or the time left to change.
+        text: Yeah. I don't want to combine them and find that the score or the time left has changed.
         waitFor: advance
     - goto: feature
   feature:
@@ -104,31 +104,31 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can find similar scripts by searching for duplicate code, and combine only duplicates of the same rule into one definition.
+        text: Then let us do it together. Here you will learn to find similar scripts by searching for duplicate code, and to combine only duplicates of the same rule into one definition.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: If they're alike, it's best to put all three into one, isn't it?
+        text: If they're alike, it's best to put all three into one, isn't it? Then I only fix things once.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
-        text: "Both stars follow the same rule: 10 points each. The clock follows a different rule that adds time, and it just happens to look alike."
+        text: "Both stars follow the same rule: 10 points each. The clock, however, follows a different rule that adds time, and it just happens to look alike."
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-2
-        text: If you combine duplicates of the same rule, you only change the points in one place. If you combine different rules too, you'll be stuck when you want to change just one of them.
+        text: If you combine duplicates of the same rule, you only change the points in one place. If you combine different rules too, you will be stuck when you want to change just one of them.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Duplicates to combine, duplicates to keep" for myself. What do I use, and what should I check?
+        text: Like putting salt and sugar in one jar because they're both white. I want to try "Duplicates to combine, duplicates to keep", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -164,20 +164,20 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, three receiving scripts change score, stars taken, time left and clocks taken. First click the T script, and check for "pass".
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. In this unit, three receiving scripts change score, stars taken, time left and clocks taken. First, please click the T script, and check for "pass".
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
         point: editor.codeMenu
-        text: Open "Find Duplicate Code…" in the "Code" menu, and search in this lesson sprite. You'll see a list of scripts that look alike.
+        text: Please open "Find Duplicate Code…" in the "Code" menu, and search in this lesson sprite. You will see a list of scripts that look alike.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-1
-        text: I'll open the candidates and read them one at a time. The gold and silver stars follow the same rule, and the clock follows another.
+        text: I have to open the candidates and read them one at a time? What a pain. But I did it! The gold and silver stars follow the same rule, and the clock follows another.
         figure:
           asset: blocks_duplicate_rules
           alt: 'From the top: the scripts that receive the gold star, the silver star and the clock. "change score by 10" and "change stars taken by 1" are outlined in red for gold and silver. The blocks that change "time left" and "clocks taken" for the clock have no outline.'
@@ -189,7 +189,7 @@ scenes:
         anchor: practice-2
         point:
           block: gold
-        text: Define "count one star", and move "change score by 10" and "change stars taken by 1" there. In the scripts for gold and silver, replace them with calls to it.
+        text: Well done. Next, please define "count one star", and move "change score by 10" and "change stars taken by 1" there. In the scripts for gold and silver, replace them with calls to it.
         figure:
           asset: result_duplicate_practice_2
           alt: '"define count one star" contains the blocks for score and stars taken, and the gold and silver scripts each have just one call, outlined in red. Score is 20, time left is 40 and check result is pass.'
@@ -199,7 +199,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I kept the clock's script as it is. I ran T, and it still says "pass". I'll search for duplicate code once more, and read the candidates that are left.
+        text: I kept the clock's script as it is. I ran T, and it still says "pass"! I'll search for duplicate code once more, and read the candidates that are left.
         figure:
           asset: blocks_duplicate_clock
           alt: The "when I receive clock taken" script. It changes time left by 10 and clocks taken by 1. The hat is outlined in red.
@@ -239,28 +239,28 @@ scenes:
           - pura
         anchor: question
         text: |-
-          Do you combine the clock's script with the star's definition?
+          Would you combine the clock's script with the star's definition?
           A: They look just alike, so combine them
           B: They change for different reasons, so keep them apart
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. Even if they look alike, scripts that change for different reasons are easier to fix when they're kept apart.
+        text: The answer is B. Even if they look alike, scripts that change for different reasons are easier to fix when they are kept apart.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: If a combined definition keeps getting more "if" blocks and inputs, check whether you've mixed different jobs together.
+        text: By the way, if a combined definition keeps getting more "if" blocks and inputs, please check whether you have mixed different jobs together.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: This unit starts from the project before combining. What the search finds depends on the project, so I'll read it and decide for myself.
+        text: This unit starts from the project before combining. What the search finds depends on the project, so I don't leave it to the machine. I read it and decide for myself.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -268,8 +268,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll combine only duplicates of the same rule.
-          I can decide by whether they change for the same reason, not by how they look.
+          I'll combine only duplicates of the same rule!
+          Even if they look just alike, I decide by whether they change for the same reason.
         waitFor: advance
 bubbleStyles:
   pura:

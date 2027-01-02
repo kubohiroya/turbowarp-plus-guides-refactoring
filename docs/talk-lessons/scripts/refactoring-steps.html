@@ -32,17 +32,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--want">会話で読む</a><span class="ln" id="L32">32</span>    - Moko.say:
 <span class="ln" id="L33">33</span>        styles: [moko]
 <span class="ln" id="L34">34</span>        anchor: want
-<span class="ln" id="L35">35</span>        text: &quot;「古いボーナス」の処理を消して、ついでに星を20点にしたいの。掃除のついでに模様替えまですると、あとで何をしたか忘れちゃうんだよね。&quot;
+<span class="ln" id="L35">35</span>        text: &quot;「古いボーナス」の処理を消して、ついでに星を20点にしたい。でも、掃除のついでに模様替えまですると、何をしたか忘れちゃうんだよね。&quot;
 <span class="ln" id="L36">36</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--clarify">会話で読む</a><span class="ln" id="L37">37</span>    - Pura.say:
 <span class="ln" id="L38">38</span>        styles: [pura]
 <span class="ln" id="L39">39</span>        anchor: clarify
-<span class="ln" id="L40">40</span>        text: 整理と点数の変更を、一度にまとめて進めるつもりかな？
+<span class="ln" id="L40">40</span>        text: &quot;分かります。整理と点数の変更を、一度にまとめて進めるおつもりでしょうか？&quot;
 <span class="ln" id="L41">41</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--answer">会話で読む</a><span class="ln" id="L42">42</span>    - Moko.say:
 <span class="ln" id="L43">43</span>        styles: [moko]
 <span class="ln" id="L44">44</span>        anchor: answer
-<span class="ln" id="L45">45</span>        text: うん。でも、どっちの変更でTの結果が変わったのか分からなくなりそう。
+<span class="ln" id="L45">45</span>        text: &quot;だって、そのほうが早いもん。でも、どっちの変更でTの結果が変わったのか分かんなくなりそう。&quot;
 <span class="ln" id="L46">46</span>        waitFor: advance
 </div><span class="ln" id="L47">47</span>    - goto: feature
 <span class="ln" id="L48">48</span><span id="scene-feature"></span>  feature:
@@ -55,27 +55,27 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--capability">会話で読む</a><span class="ln" id="L55">55</span>    - Pura.say:
 <span class="ln" id="L56">56</span>        styles: [pura]
 <span class="ln" id="L57">57</span>        anchor: capability
-<span class="ln" id="L58">58</span>        text: 使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録できます。
+<span class="ln" id="L58">58</span>        text: &quot;よいところに気づきましたね。ここでは、使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録します。&quot;
 <span class="ln" id="L59">59</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--feature-0">会話で読む</a><span class="ln" id="L60">60</span>    - Moko.say:
 <span class="ln" id="L61">61</span>        styles: [moko]
 <span class="ln" id="L62">62</span>        anchor: feature-0
-<span class="ln" id="L63">63</span>        text: 消すのも点数を変えるのも、まとめて保存すれば一回で終わるよね？
+<span class="ln" id="L63">63</span>        text: &quot;えー。消すのも点数を変えるのも、まとめて保存すれば一回で終わるのに？&quot;
 <span class="ln" id="L64">64</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--feature-1">会話で読む</a><span class="ln" id="L65">65</span>    - Pura.say:
 <span class="ln" id="L66">66</span>        styles: [pura]
 <span class="ln" id="L67">67</span>        anchor: feature-1
-<span class="ln" id="L68">68</span>        text: 整理は動きを変えない変更、点数は動きを変える変更だよ。分けて進めれば、どちらで結果が変わったか分かる。
+<span class="ln" id="L68">68</span>        text: &quot;整理は動きを変えない変更、点数は動きを変える変更です。分けて進めれば、どちらで結果が変わったか分かりますよ。&quot;
 <span class="ln" id="L69">69</span>        waitFor: advance
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--feature-2">会話で読む</a><span class="ln" id="L70">70</span>    - Pura.say:
 <span class="ln" id="L71">71</span>        styles: [pura]
 <span class="ln" id="L72">72</span>        anchor: feature-2
-<span class="ln" id="L73">73</span>        text: 消す前に、使われていないことを確かめよう。メッセージパネルでは、送るブロックがないメッセージに警告の印が付くよ。
+<span class="ln" id="L73">73</span>        text: &quot;消す前に、使われていないことを確かめましょう。メッセージパネルでは、送るブロックがないメッセージに警告の印が付きます。&quot;
 <span class="ln" id="L74">74</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--how">会話で読む</a><span class="ln" id="L75">75</span>    - Moko.say:
 <span class="ln" id="L76">76</span>        styles: [moko]
 <span class="ln" id="L77">77</span>        anchor: how
-<span class="ln" id="L78">78</span>        text: 「小さく記録して進める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L78">78</span>        text: &quot;「小さく記録して進める」ね。一口ずつ食べるのと同じか。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L79">79</span>        waitFor: advance
 </div><span class="ln" id="L80">80</span>    - goto: practice
 <span class="ln" id="L81">81</span><span id="scene-practice"></span>  practice:
@@ -89,20 +89,20 @@
 <span class="ln" id="L89">89</span>        styles: [pura]
 <span class="ln" id="L90">90</span>        anchor: prepare
 <span class="ln" id="L91">91</span>        point: code.workspace
-<span class="ln" id="L92">92</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「古いボーナス」を受け取る処理が右下にある。まずTのかたまりをクリックし、成功を確かめよう。
+<span class="ln" id="L92">92</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、「古いボーナス」を受け取る処理が右下にあります。まずTのかたまりをクリックし、成功を確かめてくださいね。&quot;
 <span class="ln" id="L93">93</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--practice-0">会話で読む</a><span class="ln" id="L94">94</span>    - Pura.say:
 <span class="ln" id="L95">95</span>        styles: [pura]
 <span class="ln" id="L96">96</span>        anchor: practice-0
 <span class="ln" id="L97">97</span>        point: project.search
-<span class="ln" id="L98">98</span>        text: メニューバーの検索欄で「古いボーナス」を検索しよう。受け取るブロックだけで、送るブロックがないことを確かめるよ。
+<span class="ln" id="L98">98</span>        text: &quot;メニューバーの検索欄で「古いボーナス」を検索してください。受け取るブロックだけで、送るブロックがないことを確かめます。&quot;
 <span class="ln" id="L99">99</span>        waitFor: advance
 </div><span class="ln" id="L100">100</span>    - broadcastMessageAndWait: 講座の操作を確かめる
 <div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--practice-1">会話で読む</a><span class="ln" id="L101">101</span>    - Moko.say:
 <span class="ln" id="L102">102</span>        styles: [moko]
 <span class="ln" id="L103">103</span>        anchor: practice-1
 <span class="ln" id="L104">104</span>        point: {block: old}
-<span class="ln" id="L105">105</span>        text: 送る場所がないから、右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。
+<span class="ln" id="L105">105</span>        text: &quot;ほんとだ、誰も送ってない。ずっと待ってたのか……。右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。&quot;
 <span class="ln" id="L106">106</span>        figure:
 <span class="ln" id="L107">107</span>          asset: blocks_steps_unused
 <span class="ln" id="L108">108</span>          alt: &quot;上は「星を取ったを受け取ったとき」、下は「古いボーナスを受け取ったとき」の台本です。古いボーナスの帽子が赤い枠で囲まれています。&quot;
@@ -112,13 +112,13 @@
 <span class="ln" id="L112">112</span>        styles: [pura]
 <span class="ln" id="L113">113</span>        anchor: practice-2
 <span class="ln" id="L114">114</span>        point: editor.fileMenu
-<span class="ln" id="L115">115</span>        text: ここで一度保存しよう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットする。
+<span class="ln" id="L115">115</span>        text: &quot;ここで一度保存しましょう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットしてください。&quot;
 <span class="ln" id="L116">116</span>        waitFor: advance
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--practice-3">会話で読む</a><span class="ln" id="L117">117</span>    - Moko.say:
 <span class="ln" id="L118">118</span>        styles: [moko]
 <span class="ln" id="L119">119</span>        anchor: practice-3
 <span class="ln" id="L120">120</span>        point: {block: add, input: VALUE}
-<span class="ln" id="L121">121</span>        text: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
+<span class="ln" id="L121">121</span>        text: &quot;一口め、終わり。次は点数だけ変えるね。「得点を10ずつ変える」とTの期待値を、どっちも20にする。Tで成功！&quot;
 <span class="ln" id="L122">122</span>        figure:
 <span class="ln" id="L123">123</span>          asset: result_steps_practice_3
 <span class="ln" id="L124">124</span>          alt: &quot;「得点を20ずつ変える」と、Tの「得点＝20」が赤い枠で囲まれている。得点は20、確認結果は成功。&quot;
@@ -127,7 +127,7 @@
 </div><div class="action" id="practice-4"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--practice-4">会話で読む</a><span class="ln" id="L127">127</span>    - Pura.say:
 <span class="ln" id="L128">128</span>        styles: [pura]
 <span class="ln" id="L129">129</span>        anchor: practice-4
-<span class="ln" id="L130">130</span>        text: これも別に保存して記録しよう。ブロックの差分を見ると、二つの変更を分けて読めるよ。
+<span class="ln" id="L130">130</span>        text: &quot;これも別に保存して記録しましょう。ブロックの差分を見ると、二つの変更を分けて読めます。差分を読むのは、わたしの楽しみで……あ、次へ進みますね。&quot;
 <span class="ln" id="L131">131</span>        waitFor: advance
 </div><span class="ln" id="L132">132</span>    - goto: more
 <span class="ln" id="L133">133</span><span id="scene-more"></span>  more:
@@ -141,33 +141,33 @@
 <span class="ln" id="L141">141</span>        styles: [pura]
 <span class="ln" id="L142">142</span>        anchor: question
 <span class="ln" id="L143">143</span>        text: |-
-<span class="ln" id="L144">144</span>          整理と点数の変更は、どう記録する？
+<span class="ln" id="L144">144</span>          整理と点数の変更は、どう記録しますか？
 <span class="ln" id="L145">145</span>          A：別々に確かめて、別々に記録する
 <span class="ln" id="L146">146</span>          B：まとめて確かめて、一度に記録する
-<span class="ln" id="L147">147</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L147">147</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L148">148</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--explanation">会話で読む</a><span class="ln" id="L149">149</span>    - Pura.say:
 <span class="ln" id="L150">150</span>        styles: [pura]
 <span class="ln" id="L151">151</span>        anchor: explanation
-<span class="ln" id="L152">152</span>        text: A。分けて記録すれば、結果が変わったときに、どの変更が原因かをたどれる。
+<span class="ln" id="L152">152</span>        text: &quot;答えはAです。分けて記録すれば、結果が変わったときに、どの変更が原因かをたどれます。&quot;
 <span class="ln" id="L153">153</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--caution-0">会話で読む</a><span class="ln" id="L154">154</span>    - Pura.say:
 <span class="ln" id="L155">155</span>        styles: [pura]
 <span class="ln" id="L156">156</span>        anchor: caution-0
-<span class="ln" id="L157">157</span>        text: 送るブロックが見つからなくても、ほかのスプライトや拡張から使う場合がある。消す前に作品の中を広く調べ、消したあともTで確かめよう。
+<span class="ln" id="L157">157</span>        text: &quot;大事なことなので、もう一つ。送るブロックが見つからなくても、ほかのスプライトや拡張から使う場合があります。消す前に作品の中を広く調べ、消したあともTで確かめてください。&quot;
 <span class="ln" id="L158">158</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--caution-1">会話で読む</a><span class="ln" id="L159">159</span>    - Moko.say:
 <span class="ln" id="L160">160</span>        styles: [moko]
 <span class="ln" id="L161">161</span>        anchor: caution-1
-<span class="ln" id="L162">162</span>        text: Gitの作品フォルダがなくても、保存したSB3を別の名前で残せば、変更ごとの区切りを作れるね。
+<span class="ln" id="L162">162</span>        text: &quot;Gitの作品フォルダがなくても平気だよ。保存したSB3を別の名前で残しとけば、変更ごとに区切れるもんね。&quot;
 <span class="ln" id="L163">163</span>        waitFor: advance
 </div><span class="ln" id="L164">164</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#refactoring-steps--takeaway">会話で読む</a><span class="ln" id="L165">165</span>    - Moko.say:
 <span class="ln" id="L166">166</span>        styles: [moko]
 <span class="ln" id="L167">167</span>        anchor: takeaway
 <span class="ln" id="L168">168</span>        text: |-
-<span class="ln" id="L169">169</span>          整理と機能の変更は分けて進めるね。
-<span class="ln" id="L170">170</span>          一つずつ確かめて記録すれば、変わった理由をたどれる。
+<span class="ln" id="L169">169</span>          整理と機能の変更は、分けて進めるね。
+<span class="ln" id="L170">170</span>          一つずつ確かめて記録しとけば、なんで変わったのか、あとからたどれる！
 <span class="ln" id="L171">171</span>        waitFor: advance
 </div><span class="ln" id="L172">172</span>bubbleStyles:
 <span class="ln" id="L173">173</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

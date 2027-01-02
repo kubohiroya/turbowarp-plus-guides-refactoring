@@ -32,17 +32,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#refactoring-move--want">会話で読む</a><span class="ln" id="L32">32</span>    - Moko.say:
 <span class="ln" id="L33">33</span>        styles: [moko]
 <span class="ln" id="L34">34</span>        anchor: want
-<span class="ln" id="L35">35</span>        text: &quot;演出の処理を止めたら、なぜか得点が増えなくなったの。照明を消したら、レジまで止まっちゃったみたい。&quot;
+<span class="ln" id="L35">35</span>        text: &quot;演出の処理を止めたら、なぜか得点が増えなくなった。なんで？ 照明を消したら、レジまで止まっちゃったみたい。&quot;
 <span class="ln" id="L36">36</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#refactoring-move--clarify">会話で読む</a><span class="ln" id="L37">37</span>    - Pura.say:
 <span class="ln" id="L38">38</span>        styles: [pura]
 <span class="ln" id="L39">39</span>        anchor: clarify
-<span class="ln" id="L40">40</span>        text: 得点を足すブロックが、演出の処理に入っているのかもしれないね。採点の処理へ移したいということかな？
+<span class="ln" id="L40">40</span>        text: &quot;それは困りますね。得点を足すブロックが、演出の処理に入っているのかもしれません。採点の処理へ移したい、ということでしょうか？&quot;
 <span class="ln" id="L41">41</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#refactoring-move--answer">会話で読む</a><span class="ln" id="L42">42</span>    - Moko.say:
 <span class="ln" id="L43">43</span>        styles: [moko]
 <span class="ln" id="L44">44</span>        anchor: answer
-<span class="ln" id="L45">45</span>        text: うん。移したあとも、星1個で10点、取った数は1という結果は同じにしたい。
+<span class="ln" id="L45">45</span>        text: &quot;うん。でも、移したあとも星1個で10点、取った数は1。そこは同じがいい。&quot;
 <span class="ln" id="L46">46</span>        waitFor: advance
 </div><span class="ln" id="L47">47</span>    - goto: feature
 <span class="ln" id="L48">48</span><span id="scene-feature"></span>  feature:
@@ -55,28 +55,28 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#refactoring-move--capability">会話で読む</a><span class="ln" id="L55">55</span>    - Pura.say:
 <span class="ln" id="L56">56</span>        styles: [pura]
 <span class="ln" id="L57">57</span>        anchor: capability
-<span class="ln" id="L58">58</span>        text: 変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。
+<span class="ln" id="L58">58</span>        text: &quot;承知しました。ここでは、変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられるようになります。&quot;
 <span class="ln" id="L59">59</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#refactoring-move--feature-0">会話で読む</a><span class="ln" id="L60">60</span>    - Moko.say:
 <span class="ln" id="L61">61</span>        styles: [moko]
 <span class="ln" id="L62">62</span>        anchor: feature-0
-<span class="ln" id="L63">63</span>        text: 得点のブロックがどこにあっても、動けば同じじゃない？
+<span class="ln" id="L63">63</span>        text: &quot;でもさ、得点のブロックがどこにあっても、動けば同じじゃない？ 移すのめんどくさい。&quot;
 <span class="ln" id="L64">64</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#refactoring-move--feature-1">会話で読む</a><span class="ln" id="L65">65</span>    - Pura.say:
 <span class="ln" id="L66">66</span>        styles: [pura]
 <span class="ln" id="L67">67</span>        anchor: feature-1
-<span class="ln" id="L68">68</span>        text: 今は同じでも、演出を外したとき得点まで消えてしまう。値を変える場所は、その値に責任を持つ処理に置こう。
+<span class="ln" id="L68">68</span>        text: &quot;今は同じでも、演出を外したとき得点まで消えてしまいます。値を変える場所は、その値に責任を持つ処理に置きましょう。&quot;
 <span class="ln" id="L69">69</span>        waitFor: advance
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#refactoring-move--feature-2">会話で読む</a><span class="ln" id="L70">70</span>    - Pura.say:
 <span class="ln" id="L71">71</span>        styles: [pura]
 <span class="ln" id="L72">72</span>        anchor: feature-2
 <span class="ln" id="L73">73</span>        point: panel.variables
-<span class="ln" id="L74">74</span>        text: 「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。
+<span class="ln" id="L74">74</span>        text: &quot;「変数」の一覧では、「変更」の列で、変数を変えるブロックの数が分かります。しかも、数を押すとその場所を検索で開けるんです！ つい全部押したく……失礼しました。&quot;
 <span class="ln" id="L75">75</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#refactoring-move--how">会話で読む</a><span class="ln" id="L76">76</span>    - Moko.say:
 <span class="ln" id="L77">77</span>        styles: [moko]
 <span class="ln" id="L78">78</span>        anchor: how
-<span class="ln" id="L79">79</span>        text: 「持ち主へ移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L79">79</span>        text: &quot;「持ち主へ移す」、ぼくもやってみる。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L80">80</span>        waitFor: advance
 </div><span class="ln" id="L81">81</span>    - goto: practice
 <span class="ln" id="L82">82</span><span id="scene-practice"></span>  practice:
@@ -90,13 +90,13 @@
 <span class="ln" id="L90">90</span>        styles: [pura]
 <span class="ln" id="L91">91</span>        anchor: prepare
 <span class="ln" id="L92">92</span>        point: code.workspace
-<span class="ln" id="L93">93</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取る。まずTのかたまりをクリックし、成功を確かめよう。
+<span class="ln" id="L93">93</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取ります。まずTのかたまりをクリックし、成功を確かめてくださいね。&quot;
 <span class="ln" id="L94">94</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#refactoring-move--practice-0">会話で読む</a><span class="ln" id="L95">95</span>    - Pura.say:
 <span class="ln" id="L96">96</span>        styles: [pura]
 <span class="ln" id="L97">97</span>        anchor: practice-0
 <span class="ln" id="L98">98</span>        point: panel.variables
-<span class="ln" id="L99">99</span>        text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
+<span class="ln" id="L99">99</span>        text: &quot;「変数」の一覧で、「得点」の「変更」の数を押してください。得点を変えるブロックが、右下の演出の処理にあると分かります。&quot;
 <span class="ln" id="L100">100</span>        figure:
 <span class="ln" id="L101">101</span>          asset: blocks_move_owner
 <span class="ln" id="L102">102</span>          alt: &quot;上は採点の処理で「取った数を1ずつ変える」、下は演出の処理で「やった！と言う」と「得点を10ずつ変える」です。演出の「得点を10ずつ変える」が赤い枠で囲まれています。&quot;
@@ -106,7 +106,7 @@
 <span class="ln" id="L106">106</span>        styles: [moko]
 <span class="ln" id="L107">107</span>        anchor: practice-1
 <span class="ln" id="L108">108</span>        point: {block: add}
-<span class="ln" id="L109">109</span>        text: 演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。
+<span class="ln" id="L109">109</span>        text: &quot;いたいた。演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。おうちに帰ろう。&quot;
 <span class="ln" id="L110">110</span>        figure:
 <span class="ln" id="L111">111</span>          asset: blocks_move_target
 <span class="ln" id="L112">112</span>          alt: &quot;上の採点の処理の「取った数を1ずつ変える」と、下の演出の処理の「得点を10ずつ変える」が赤い枠で囲まれています。下のブロックを上のブロックの下へ移します。&quot;
@@ -116,7 +116,7 @@
 <span class="ln" id="L116">116</span>        styles: [pura]
 <span class="ln" id="L117">117</span>        anchor: practice-2
 <span class="ln" id="L118">118</span>        point: {block: tkey}
-<span class="ln" id="L119">119</span>        text: Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。
+<span class="ln" id="L119">119</span>        text: &quot;Tを実行して、成功のままか確かめてください。採点の処理が、得点と取った数の両方を受け持つようになりました。&quot;
 <span class="ln" id="L120">120</span>        figure:
 <span class="ln" id="L121">121</span>          asset: result_move_practice_2
 <span class="ln" id="L122">122</span>          alt: &quot;採点の処理に「取った数を1ずつ変える」と「得点を10ずつ変える」が並び、移したブロックが赤い枠で囲まれている。演出は「やった！と言う」だけ。確認結果は成功。&quot;
@@ -125,7 +125,7 @@
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#refactoring-move--practice-3">会話で読む</a><span class="ln" id="L125">125</span>    - Moko.say:
 <span class="ln" id="L126">126</span>        styles: [moko]
 <span class="ln" id="L127">127</span>        anchor: practice-3
-<span class="ln" id="L128">128</span>        text: 試しに演出の「やった！と言う」をハットから外しても、Tは成功だった。確かめたら、元のハットへ戻すね。
+<span class="ln" id="L128">128</span>        text: &quot;試しに演出の「やった！と言う」をハットから外しても、Tは成功！ 照明を消してもレジは動くね。確かめたから、元のハットへ戻しとく。&quot;
 <span class="ln" id="L129">129</span>        figure:
 <span class="ln" id="L130">130</span>          asset: blocks_move_say
 <span class="ln" id="L131">131</span>          alt: &quot;演出の処理の台本。帽子の下の「やった！と言う」が赤い枠で囲まれています。得点を移した後なので、外してもTは成功します。&quot;
@@ -143,33 +143,33 @@
 <span class="ln" id="L143">143</span>        styles: [pura]
 <span class="ln" id="L144">144</span>        anchor: question
 <span class="ln" id="L145">145</span>        text: |-
-<span class="ln" id="L146">146</span>          得点を足すブロックを置くのはどちら？
+<span class="ln" id="L146">146</span>          得点を足すブロックを置くのは、どちらでしょうか？
 <span class="ln" id="L147">147</span>          A：得点に責任を持つ、採点の処理
 <span class="ln" id="L148">148</span>          B：同じ合図を受け取る処理なら、どこでもよい
-<span class="ln" id="L149">149</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L149">149</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L150">150</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#refactoring-move--explanation">会話で読む</a><span class="ln" id="L151">151</span>    - Pura.say:
 <span class="ln" id="L152">152</span>        styles: [pura]
 <span class="ln" id="L153">153</span>        anchor: explanation
-<span class="ln" id="L154">154</span>        text: A。値を変える場所が持ち主にまとまっていれば、演出を変えても得点は壊れない。
+<span class="ln" id="L154">154</span>        text: &quot;答えはAです。値を変える場所が持ち主にまとまっていれば、演出を変えても得点は壊れません。&quot;
 <span class="ln" id="L155">155</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#refactoring-move--caution-0">会話で読む</a><span class="ln" id="L156">156</span>    - Pura.say:
 <span class="ln" id="L157">157</span>        styles: [pura]
 <span class="ln" id="L158">158</span>        anchor: caution-0
-<span class="ln" id="L159">159</span>        text: 移す前に、そのブロックが前後の処理の順番に頼っていないか読もう。同じ合図を受け取る処理は、動く順番を決めつけられない。
+<span class="ln" id="L159">159</span>        text: &quot;念のため、移す前に、そのブロックが前後の処理の順番に頼っていないか読みましょう。同じ合図を受け取る処理は、動く順番を決めつけられません。&quot;
 <span class="ln" id="L160">160</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#refactoring-move--caution-1">会話で読む</a><span class="ln" id="L161">161</span>    - Moko.say:
 <span class="ln" id="L162">162</span>        styles: [moko]
 <span class="ln" id="L163">163</span>        anchor: caution-1
-<span class="ln" id="L164">164</span>        text: この単元は、移す前の作品から始まる。ほかのスプライトにも同じ変数を変える処理があれば、一覧の数で確かめるね。
+<span class="ln" id="L164">164</span>        text: &quot;この単元は、移す前の作品から始まるよ。ほかのスプライトにも同じ変数を変えるやつがいるかも。一覧の数で確かめるね。&quot;
 <span class="ln" id="L165">165</span>        waitFor: advance
 </div><span class="ln" id="L166">166</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#refactoring-move--takeaway">会話で読む</a><span class="ln" id="L167">167</span>    - Moko.say:
 <span class="ln" id="L168">168</span>        styles: [moko]
 <span class="ln" id="L169">169</span>        anchor: takeaway
 <span class="ln" id="L170">170</span>        text: |-
-<span class="ln" id="L171">171</span>          値を変える場所は持ち主にまとめるね。
-<span class="ln" id="L172">172</span>          変更の数を数えれば、移す場所と影響の範囲が分かる。
+<span class="ln" id="L171">171</span>          値を変える場所は、持ち主のとこにまとめるね。
+<span class="ln" id="L172">172</span>          変更の数を数えたら、どれを移すか、どこまで影響するかが見えてくる！
 <span class="ln" id="L173">173</span>        waitFor: advance
 </div><span class="ln" id="L174">174</span>bubbleStyles:
 <span class="ln" id="L175">175</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

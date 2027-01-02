@@ -32,17 +32,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "演出の処理を止めたら、なぜか得点が増えなくなったの。照明を消したら、レジまで止まっちゃったみたい。"
+        text: "演出の処理を止めたら、なぜか得点が増えなくなった。なんで？ 照明を消したら、レジまで止まっちゃったみたい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 得点を足すブロックが、演出の処理に入っているのかもしれないね。採点の処理へ移したいということかな？
+        text: "それは困りますね。得点を足すブロックが、演出の処理に入っているのかもしれません。採点の処理へ移したい、ということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。移したあとも、星1個で10点、取った数は1という結果は同じにしたい。
+        text: "うん。でも、移したあとも星1個で10点、取った数は1。そこは同じがいい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -55,28 +55,28 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられます。
+        text: "承知しました。ここでは、変数を変更するブロックの場所を調べ、値に責任を持つ処理へ変更をまとめられるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 得点のブロックがどこにあっても、動けば同じじゃない？
+        text: "でもさ、得点のブロックがどこにあっても、動けば同じじゃない？ 移すのめんどくさい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: 今は同じでも、演出を外したとき得点まで消えてしまう。値を変える場所は、その値に責任を持つ処理に置こう。
+        text: "今は同じでも、演出を外したとき得点まで消えてしまいます。値を変える場所は、その値に責任を持つ処理に置きましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-2
         point: panel.variables
-        text: 「変数」の一覧では、「変更」の列で変数を変えるブロックの数が分かる。数を押すと、その場所を検索で開けるよ。
+        text: "「変数」の一覧では、「変更」の列で、変数を変えるブロックの数が分かります。しかも、数を押すとその場所を検索で開けるんです！ つい全部押したく……失礼しました。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「持ち主へ移す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「持ち主へ移す」、ぼくもやってみる。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -90,13 +90,13 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取る。まずTのかたまりをクリックし、成功を確かめよう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、同じ「星を取った」を採点と演出の二つの処理が受け取ります。まずTのかたまりをクリックし、成功を確かめてくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: panel.variables
-        text: 「変数」の一覧で、「得点」の「変更」の数を押そう。得点を変えるブロックが、右下の演出の処理にあると分かるよ。
+        text: "「変数」の一覧で、「得点」の「変更」の数を押してください。得点を変えるブロックが、右下の演出の処理にあると分かります。"
         figure:
           asset: blocks_move_owner
           alt: "上は採点の処理で「取った数を1ずつ変える」、下は演出の処理で「やった！と言う」と「得点を10ずつ変える」です。演出の「得点を10ずつ変える」が赤い枠で囲まれています。"
@@ -106,7 +106,7 @@ scenes:
         styles: [moko]
         anchor: practice-1
         point: {block: add}
-        text: 演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。
+        text: "いたいた。演出の一番下にある「得点を10ずつ変える」を、右上の採点の処理の下へ移すね。おうちに帰ろう。"
         figure:
           asset: blocks_move_target
           alt: "上の採点の処理の「取った数を1ずつ変える」と、下の演出の処理の「得点を10ずつ変える」が赤い枠で囲まれています。下のブロックを上のブロックの下へ移します。"
@@ -116,7 +116,7 @@ scenes:
         styles: [pura]
         anchor: practice-2
         point: {block: tkey}
-        text: Tを実行して、成功のままか確かめよう。採点の処理が、得点と取った数の両方を受け持つようになったよ。
+        text: "Tを実行して、成功のままか確かめてください。採点の処理が、得点と取った数の両方を受け持つようになりました。"
         figure:
           asset: result_move_practice_2
           alt: "採点の処理に「取った数を1ずつ変える」と「得点を10ずつ変える」が並び、移したブロックが赤い枠で囲まれている。演出は「やった！と言う」だけ。確認結果は成功。"
@@ -125,7 +125,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 試しに演出の「やった！と言う」をハットから外しても、Tは成功だった。確かめたら、元のハットへ戻すね。
+        text: "試しに演出の「やった！と言う」をハットから外しても、Tは成功！ 照明を消してもレジは動くね。確かめたから、元のハットへ戻しとく。"
         figure:
           asset: blocks_move_say
           alt: "演出の処理の台本。帽子の下の「やった！と言う」が赤い枠で囲まれています。得点を移した後なので、外してもTは成功します。"
@@ -143,33 +143,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          得点を足すブロックを置くのはどちら？
+          得点を足すブロックを置くのは、どちらでしょうか？
           A：得点に責任を持つ、採点の処理
           B：同じ合図を受け取る処理なら、どこでもよい
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。値を変える場所が持ち主にまとまっていれば、演出を変えても得点は壊れない。
+        text: "答えはAです。値を変える場所が持ち主にまとまっていれば、演出を変えても得点は壊れません。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 移す前に、そのブロックが前後の処理の順番に頼っていないか読もう。同じ合図を受け取る処理は、動く順番を決めつけられない。
+        text: "念のため、移す前に、そのブロックが前後の処理の順番に頼っていないか読みましょう。同じ合図を受け取る処理は、動く順番を決めつけられません。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: この単元は、移す前の作品から始まる。ほかのスプライトにも同じ変数を変える処理があれば、一覧の数で確かめるね。
+        text: "この単元は、移す前の作品から始まるよ。ほかのスプライトにも同じ変数を変えるやつがいるかも。一覧の数で確かめるね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          値を変える場所は持ち主にまとめるね。
-          変更の数を数えれば、移す場所と影響の範囲が分かる。
+          値を変える場所は、持ち主のとこにまとめるね。
+          変更の数を数えたら、どれを移すか、どこまで影響するかが見えてくる！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

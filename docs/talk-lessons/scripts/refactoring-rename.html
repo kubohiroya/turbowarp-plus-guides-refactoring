@@ -32,17 +32,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--want">会話で読む</a><span class="ln" id="L32">32</span>    - Moko.say:
 <span class="ln" id="L33">33</span>        styles: [moko]
 <span class="ln" id="L34">34</span>        anchor: want
-<span class="ln" id="L35">35</span>        text: &quot;変数の「a」と「n」、メッセージの「m1」が何なのか、作ったぼくでも忘れちゃった。「a」って、あれのaだっけ……？&quot;
+<span class="ln" id="L35">35</span>        text: &quot;変数の「a」と「n」、メッセージの「m1」。名前を考えるのめんどくさくてこうしたら、ぼくでも何だか忘れちゃった。「a」って、あれのaだっけ……？&quot;
 <span class="ln" id="L36">36</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--clarify">会話で読む</a><span class="ln" id="L37">37</span>    - Pura.say:
 <span class="ln" id="L38">38</span>        styles: [pura]
 <span class="ln" id="L39">39</span>        anchor: clarify
-<span class="ln" id="L40">40</span>        text: 名前を分かりやすくしたいけれど、得点の計算は変えたくない、ということかな？
+<span class="ln" id="L40">40</span>        text: &quot;よくあることですよ。名前を分かりやすくしたいけれど、得点の計算は変えたくない、ということですね？&quot;
 <span class="ln" id="L41">41</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--answer">会話で読む</a><span class="ln" id="L42">42</span>    - Moko.say:
 <span class="ln" id="L43">43</span>        styles: [moko]
 <span class="ln" id="L44">44</span>        anchor: answer
-<span class="ln" id="L45">45</span>        text: うん。名前だけを直して、星を取ったら10点のままにしたい。
+<span class="ln" id="L45">45</span>        text: &quot;うん。名前だけ直して、星を取ったら10点はそのまま！&quot;
 <span class="ln" id="L46">46</span>        waitFor: advance
 </div><span class="ln" id="L47">47</span>    - goto: feature
 <span class="ln" id="L48">48</span><span id="scene-feature"></span>  feature:
@@ -55,27 +55,27 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--capability">会話で読む</a><span class="ln" id="L55">55</span>    - Pura.say:
 <span class="ln" id="L56">56</span>        styles: [pura]
 <span class="ln" id="L57">57</span>        anchor: capability
-<span class="ln" id="L58">58</span>        text: 名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直せます。
+<span class="ln" id="L58">58</span>        text: &quot;お任せください。ここでは、名前の変更機能で変数とメッセージに役割が分かる名前を付け、使っているブロックをまとめて直します。&quot;
 <span class="ln" id="L59">59</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--feature-0">会話で読む</a><span class="ln" id="L60">60</span>    - Moko.say:
 <span class="ln" id="L61">61</span>        styles: [moko]
 <span class="ln" id="L62">62</span>        anchor: feature-0
-<span class="ln" id="L63">63</span>        text: 新しく「得点」という変数を作って、ブロックを一つずつ入れ替えればいいかな？
+<span class="ln" id="L63">63</span>        text: &quot;新しく「得点」って変数を作って、ブロックを一つずつ入れ替えるの？ うわ、気が遠くなる。&quot;
 <span class="ln" id="L64">64</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--feature-1">会話で読む</a><span class="ln" id="L65">65</span>    - Pura.say:
 <span class="ln" id="L66">66</span>        styles: [pura]
 <span class="ln" id="L67">67</span>        anchor: feature-1
-<span class="ln" id="L68">68</span>        text: 作り直すと、入れ替え忘れたブロックが古い変数を使い続けるよ。名前の変更機能なら、その変数を使うすべてのブロックの表示が一緒に変わる。
+<span class="ln" id="L68">68</span>        text: &quot;その必要はありません。作り直すと、入れ替え忘れたブロックが古い変数を使い続けます。名前の変更機能なら、その変数を使うすべてのブロックの表示が一緒に変わりますよ。&quot;
 <span class="ln" id="L69">69</span>        waitFor: advance
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--feature-2">会話で読む</a><span class="ln" id="L70">70</span>    - Pura.say:
 <span class="ln" id="L71">71</span>        styles: [pura]
 <span class="ln" id="L72">72</span>        anchor: feature-2
-<span class="ln" id="L73">73</span>        text: メッセージも、メッセージパネルの▼から名前を変更できる。送る側と受け取る側の両方が新しい名前になるよ。
+<span class="ln" id="L73">73</span>        text: &quot;ちなみに、メッセージも、メッセージパネルの▼から名前を変更できます。送る側と受け取る側の両方が新しい名前になりますよ。&quot;
 <span class="ln" id="L74">74</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--how">会話で読む</a><span class="ln" id="L75">75</span>    - Moko.say:
 <span class="ln" id="L76">76</span>        styles: [moko]
 <span class="ln" id="L77">77</span>        anchor: how
-<span class="ln" id="L78">78</span>        text: 「名前で意図を伝える」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L78">78</span>        text: &quot;一回で全部？ 最高じゃん！ 「名前で意図を伝える」、ぼくもやる。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L79">79</span>        waitFor: advance
 </div><span class="ln" id="L80">80</span>    - goto: practice
 <span class="ln" id="L81">81</span><span id="scene-practice"></span>  practice:
@@ -89,13 +89,13 @@
 <span class="ln" id="L89">89</span>        styles: [pura]
 <span class="ln" id="L90">90</span>        anchor: prepare
 <span class="ln" id="L91">91</span>        point: code.workspace
-<span class="ln" id="L92">92</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、変数「a」「n」とメッセージ「m1」を使う。まずTのかたまりをクリックし、成功になることを確かめよう。
+<span class="ln" id="L92">92</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、変数「a」「n」とメッセージ「m1」を使います。まずTのかたまりをクリックし、成功になることを確かめてくださいね。&quot;
 <span class="ln" id="L93">93</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--practice-0">会話で読む</a><span class="ln" id="L94">94</span>    - Pura.say:
 <span class="ln" id="L95">95</span>        styles: [pura]
 <span class="ln" id="L96">96</span>        anchor: practice-0
 <span class="ln" id="L97">97</span>        point: palette.variables
-<span class="ln" id="L98">98</span>        text: パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしよう。同じように「n」は「星1個の点数」にするよ。
+<span class="ln" id="L98">98</span>        text: &quot;パレットの変数「a」を右クリックし、「変数名を変更」で「得点」にしてください。同じように、「n」は「星1個の点数」にしましょう。&quot;
 <span class="ln" id="L99">99</span>        figure:
 <span class="ln" id="L100">100</span>          asset: blocks_rename_vars
 <span class="ln" id="L101">101</span>          alt: &quot;「m1を受け取ったとき」の台本。「aをnずつ変える」が赤い枠で囲まれています。aは「得点」、nは「星1個の点数」に名前を変えます。&quot;
@@ -105,13 +105,13 @@
 <span class="ln" id="L105">105</span>        styles: [moko]
 <span class="ln" id="L106">106</span>        anchor: practice-1
 <span class="ln" id="L107">107</span>        point: panel.messages
-<span class="ln" id="L108">108</span>        text: 「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選び、「星を取った」にするね。
+<span class="ln" id="L108">108</span>        text: &quot;次はメッセージだね。「変数」の下の「メッセージ」を開いて、「m1」の▼から「メッセージ名を変更」を選んで、「星を取った」にするよ。&quot;
 <span class="ln" id="L109">109</span>        waitFor: advance
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--practice-2">会話で読む</a><span class="ln" id="L110">110</span>    - Pura.say:
 <span class="ln" id="L111">111</span>        styles: [pura]
 <span class="ln" id="L112">112</span>        anchor: practice-2
 <span class="ln" id="L113">113</span>        point: {block: receive}
-<span class="ln" id="L114">114</span>        text: 受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見よう。
+<span class="ln" id="L114">114</span>        text: &quot;受信のハットや、GとTの「送って待つ」ブロックの表示も、新しい名前になったか見てください。一つの名前を直すと全部がそろう、この仕組みが好きでして……はい、次へどうぞ。&quot;
 <span class="ln" id="L115">115</span>        figure:
 <span class="ln" id="L116">116</span>          asset: blocks_rename_message
 <span class="ln" id="L117">117</span>          alt: &quot;上からGキー、m1の受信、Tキーの台本です。Gの「m1を送って待つ」、受信の帽子、Tの「m1を送って待つ」が赤い枠で囲まれています。名前を変えた後は、三つとも「星を取った」になります。&quot;
@@ -121,7 +121,7 @@
 <span class="ln" id="L121">121</span>        styles: [moko]
 <span class="ln" id="L122">122</span>        anchor: practice-3
 <span class="ln" id="L123">123</span>        point: {block: tkey}
-<span class="ln" id="L124">124</span>        text: Tを実行すると成功のまま。名前が変わっても、つながりと得点の計算は同じだと確かめられたよ。
+<span class="ln" id="L124">124</span>        text: &quot;Tを実行したら成功のまま！ 名札を替えただけで、つながりと得点の計算は同じだって確かめられた。&quot;
 <span class="ln" id="L125">125</span>        figure:
 <span class="ln" id="L126">126</span>          asset: result_rename_practice_3
 <span class="ln" id="L127">127</span>          alt: &quot;「星を取ったを受け取ったとき」「得点を星1個の点数ずつ変える」に変わっている。得点は10、確認結果は成功。&quot;
@@ -139,33 +139,33 @@
 <span class="ln" id="L139">139</span>        styles: [pura]
 <span class="ln" id="L140">140</span>        anchor: question
 <span class="ln" id="L141">141</span>        text: |-
-<span class="ln" id="L142">142</span>          変数の名前を直したいとき、使うのはどちら？
+<span class="ln" id="L142">142</span>          変数の名前を直したいとき、使うのはどちらでしょうか？
 <span class="ln" id="L143">143</span>          A：名前の変更機能で、今の変数の名前を変える
 <span class="ln" id="L144">144</span>          B：新しい変数を作り、ブロックを一つずつ置き換える
-<span class="ln" id="L145">145</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L145">145</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L146">146</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--explanation">会話で読む</a><span class="ln" id="L147">147</span>    - Pura.say:
 <span class="ln" id="L148">148</span>        styles: [pura]
 <span class="ln" id="L149">149</span>        anchor: explanation
-<span class="ln" id="L150">150</span>        text: A。名前の変更機能なら、その変数を使うブロックがすべて新しい名前を表示する。
+<span class="ln" id="L150">150</span>        text: &quot;答えはAです。名前の変更機能なら、その変数を使うブロックがすべて新しい名前を表示します。&quot;
 <span class="ln" id="L151">151</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--caution-0">会話で読む</a><span class="ln" id="L152">152</span>    - Pura.say:
 <span class="ln" id="L153">153</span>        styles: [pura]
 <span class="ln" id="L154">154</span>        anchor: caution-0
-<span class="ln" id="L155">155</span>        text: 名前は、中身が何を表すかで付けよう。「得点2」のように順番だけを表す名前では、意図が伝わりにくい。
+<span class="ln" id="L155">155</span>        text: &quot;名前は、中身が何を表すかで付けましょう。「得点2」のように順番だけを表す名前では、意図が伝わりにくくなります。&quot;
 <span class="ln" id="L156">156</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--caution-1">会話で読む</a><span class="ln" id="L157">157</span>    - Moko.say:
 <span class="ln" id="L158">158</span>        styles: [moko]
 <span class="ln" id="L159">159</span>        anchor: caution-1
-<span class="ln" id="L160">160</span>        text: 同じ名前の変数がすでにあると、統合の確認画面が出る。統合は値を一つ捨てる別の変更だから、内容を読んでから選ぶね。
+<span class="ln" id="L160">160</span>        text: &quot;同じ名前の変数がもうあると、統合の確認画面が出るんだ。統合は値を一つ捨てる別の変更だから、ここは急がないで、読んでから選ぶ。&quot;
 <span class="ln" id="L161">161</span>        waitFor: advance
 </div><span class="ln" id="L162">162</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#refactoring-rename--takeaway">会話で読む</a><span class="ln" id="L163">163</span>    - Moko.say:
 <span class="ln" id="L164">164</span>        styles: [moko]
 <span class="ln" id="L165">165</span>        anchor: takeaway
 <span class="ln" id="L166">166</span>        text: |-
-<span class="ln" id="L167">167</span>          名前は変更機能で直すね。
-<span class="ln" id="L168">168</span>          使っているブロックをまとめて直せば、意図が伝わる名前にできる。
+<span class="ln" id="L167">167</span>          名前は、変更機能で直すね。
+<span class="ln" id="L168">168</span>          使ってるブロックも一緒に直る。次のぼくが読んでも、何のことか分かる名前にするよ！
 <span class="ln" id="L169">169</span>        waitFor: advance
 </div><span class="ln" id="L170">170</span>bubbleStyles:
 <span class="ln" id="L171">171</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

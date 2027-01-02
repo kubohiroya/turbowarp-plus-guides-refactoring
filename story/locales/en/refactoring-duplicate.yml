@@ -9,38 +9,38 @@ strings:
     en: Find similar scripts by searching for duplicate code, and combine only duplicates of the same rule into one definition.
 lines:
   want:
-    ja: 金の星、銀の星、時計の受信処理がそっくりなの。全部まとめたいな。三つ子みたい。でも中身はちょっとずつ違うかも。
-    en: The scripts that receive the gold star, the silver star and the clock look just alike. I want to combine them all. They're like triplets! But maybe they're each a little different inside.
+    ja: 金の星、銀の星、時計の受信処理がそっくりなの。三つ子みたい。全部まとめたら楽だよね？ でも、中身はちょっとずつ違うかも。
+    en: The scripts that receive the gold star, the silver star and the clock look just alike. Like triplets! It'd be easier to combine them all, right? But maybe they're each a little different inside.
   clarify:
-    ja: 三つとも同じルールで動いているのか、形が似ているだけなのか、先に見分けたいかな？
-    en: So first you want to tell whether all three follow the same rule, or just look alike?
+    ja: よく見ていますね。三つとも同じルールで動いているのか、形が似ているだけなのか、先に見分けたいということでしょうか？
+    en: You have sharp eyes. So first you want to tell whether all three follow the same rule, or just look alike?
   answer:
-    ja: うん。まとめても、得点と残り時間の結果は変えたくない。
-    en: Yes. Even if I combine them, I don't want the score or the time left to change.
+    ja: うん。まとめたら得点や残り時間が変わっちゃった、ってのは困る。
+    en: Yeah. I don't want to combine them and find that the score or the time left has changed.
   capability:
-    ja: 重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられます。
-    en: You can find similar scripts by searching for duplicate code, and combine only duplicates of the same rule into one definition.
+    ja: では、ご一緒に。ここでは、重複コードの検索で似た処理を見つけ、同じルールの重複だけを一つの定義にまとめられるようになります。
+    en: Then let us do it together. Here you will learn to find similar scripts by searching for duplicate code, and to combine only duplicates of the same rule into one definition.
   feature-0:
-    ja: 似ているなら、三つとも一つにまとめるのがいちばんだよね？
-    en: If they're alike, it's best to put all three into one, isn't it?
+    ja: 似てるなら、三つとも一つにまとめるのがいちばんでしょ？ 直すのも一回で済むし。
+    en: If they're alike, it's best to put all three into one, isn't it? Then I only fix things once.
   feature-1:
-    ja: 星はどちらも「1個で10点」という同じルールだね。時計は残り時間を増やす別のルールで、たまたま形が似ているだけだよ。
-    en: "Both stars follow the same rule: 10 points each. The clock follows a different rule that adds time, and it just happens to look alike."
+    ja: 星はどちらも「1個で10点」という同じルールですね。一方、時計は残り時間を増やす別のルールで、たまたま形が似ているだけなんです。
+    en: "Both stars follow the same rule: 10 points each. The clock, however, follows a different rule that adds time, and it just happens to look alike."
   feature-2:
-    ja: 同じルールの重複をまとめれば、点数を変えるとき一か所で済む。違うルールまでまとめると、片方だけ変えたいときに困るよ。
-    en: If you combine duplicates of the same rule, you only change the points in one place. If you combine different rules too, you'll be stuck when you want to change just one of them.
+    ja: 同じルールの重複をまとめれば、点数を変えるとき一か所で済みます。違うルールまでまとめると、片方だけ変えたいときに困ってしまいますよ。
+    en: If you combine duplicates of the same rule, you only change the points in one place. If you combine different rules too, you will be stuck when you want to change just one of them.
   how:
-    ja: 「まとめる重複・残す重複」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Duplicates to combine, duplicates to keep" for myself. What do I use, and what should I check?
+    ja: 塩と砂糖を、白いからって同じびんに入れるようなものか。「まとめる重複・残す重複」、ぼくもやりたい。どこを触って、何を見ればいいの？
+    en: Like putting salt and sugar in one jar because they're both white. I want to try "Duplicates to combine, duplicates to keep", too. What do I touch, and what do I look at?
   prepare:
-    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変える。まずTのかたまりをクリックし、成功を確かめよう。
-    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, three receiving scripts change score, stars taken, time left and clocks taken. First click the T script, and check for "pass".
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、三つの受信処理が得点・取った星・残り時間・取った時計を変えます。まずTのかたまりをクリックし、成功を確かめてくださいね。
+    en: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. In this unit, three receiving scripts change score, stars taken, time left and clocks taken. First, please click the T script, and check for "pass".
   practice-0:
-    ja: 「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索しよう。似た処理の候補が並ぶよ。
-    en: Open "Find Duplicate Code…" in the "Code" menu, and search in this lesson sprite. You'll see a list of scripts that look alike.
+    ja: 「コード」メニューの「重複コードの検索…」を開き、この講座用スプライトで検索してください。似た処理の候補が並びます。
+    en: Please open "Find Duplicate Code…" in the "Code" menu, and search in this lesson sprite. You will see a list of scripts that look alike.
   practice-1:
-    ja: 候補を一つずつ開いて読むね。金と銀の星は同じルール、時計は別のルールだと分かった。
-    en: I'll open the candidates and read them one at a time. The gold and silver stars follow the same rule, and the clock follows another.
+    ja: 候補を一つずつ開いて読むのか。めんどくさいけど、読んだ！ 金と銀の星は同じルール、時計は別のルールだった。
+    en: I have to open the candidates and read them one at a time? What a pain. But I did it! The gold and silver stars follow the same rule, and the clock follows another.
     figure:
       alt:
         ja: 上から金の星、銀の星、時計の受信スクリプトです。金と銀の「得点を10ずつ変える」「取った星を1ずつ変える」が赤い枠で囲まれ、時計の「残り時間」「取った時計」を変えるブロックは枠なしです。
@@ -49,8 +49,8 @@ lines:
         ja: 金と銀の星は同じルール（赤い枠：得点を10・取った星を1ずつ変える）。下の時計は別のルール
         en: The gold and silver stars follow the same rule ("change score by 10" and "change stars taken by 1" outlined in red). The clock below follows another
   practice-2:
-    ja: 「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移そう。金と銀の受信処理は、その呼び出しに置き換えるよ。
-    en: Define "count one star", and move "change score by 10" and "change stars taken by 1" there. In the scripts for gold and silver, replace them with calls to it.
+    ja: お疲れさまです。次は「星を1個数える」を定義し、「得点を10ずつ変える」と「取った星を1ずつ変える」を移しましょう。金と銀の受信処理は、その呼び出しに置き換えてください。
+    en: Well done. Next, please define "count one star", and move "change score by 10" and "change stars taken by 1" there. In the scripts for gold and silver, replace them with calls to it.
     figure:
       alt:
         ja: 「定義 星を1個数える」の中に得点と取った星の処理が入り、金と銀の受信処理は、赤い枠の呼び出し一つだけになっている。得点は20、残り時間は40、確認結果は成功。
@@ -59,8 +59,8 @@ lines:
         ja: 同じルールの二つだけを、一つの定義にまとめた後
         en: After combining only the two with the same rule into one definition
   practice-3:
-    ja: 時計の受信処理はそのまま残したよ。Tを実行すると成功のまま。重複コードの検索をもう一度実行して、残った候補も読み直すね。
-    en: I kept the clock's script as it is. I ran T, and it still says "pass". I'll search for duplicate code once more, and read the candidates that are left.
+    ja: 時計の受信処理はそのまま残したよ。Tを実行したら成功のまま！ 重複コードの検索をもう一回実行して、残った候補も読み直すね。
+    en: I kept the clock's script as it is. I ran T, and it still says "pass"! I'll search for duplicate code once more, and read the candidates that are left.
     figure:
       alt:
         ja: 「時計を取ったを受け取ったとき」の台本。残り時間を10ずつ、取った時計を1ずつ変えます。帽子が赤い枠で囲まれています。
@@ -70,31 +70,31 @@ lines:
         en: The clock's script, which stays as it is (outlined in red)
   question:
     ja: |-
-      時計の受信処理は、星の定義にまとめる？
+      時計の受信処理は、星の定義にまとめるでしょうか？
       A：形がそっくりなので、まとめる
       B：変わる理由が違うので、別のまま残す
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
-      Do you combine the clock's script with the star's definition?
+      Would you combine the clock's script with the star's definition?
       A: They look just alike, so combine them
       B: They change for different reasons, so keep them apart
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。形が同じでも、変わる理由が違う処理は分けておくほうが直しやすい。
-    en: B. Even if they look alike, scripts that change for different reasons are easier to fix when they're kept apart.
+    ja: 答えはBです。形が同じでも、変わる理由が違う処理は、分けておくほうが直しやすいんですよ。
+    en: The answer is B. Even if they look alike, scripts that change for different reasons are easier to fix when they are kept apart.
   caution-0:
-    ja: まとめた定義に「もし」や入力が増え続けるなら、違う仕事を混ぜていないか見直そう。
-    en: If a combined definition keeps getting more "if" blocks and inputs, check whether you've mixed different jobs together.
+    ja: ちなみに、まとめた定義に「もし」や入力が増え続けるなら、違う仕事を混ぜていないか見直しましょう。
+    en: By the way, if a combined definition keeps getting more "if" blocks and inputs, please check whether you have mixed different jobs together.
   caution-1:
-    ja: この単元は、まとめる前の作品から始まる。重複コードの検索の結果は作品によって変わるから、自分で読んで決めるね。
-    en: This unit starts from the project before combining. What the search finds depends on the project, so I'll read it and decide for myself.
+    ja: この単元は、まとめる前の作品から始まるんだね。重複コードの検索の結果は作品によって変わるから、機械まかせにしないで、自分で読んで決める。
+    en: This unit starts from the project before combining. What the search finds depends on the project, so I don't leave it to the machine. I read it and decide for myself.
   takeaway:
     ja: |-
-      同じルールの重複だけをまとめるね。
-      形ではなく、変わる理由が同じかどうかで決められる。
+      まとめるのは、同じルールの重複だけ！
+      見た目がそっくりでも、変わる理由が同じかどうかで決めるね。
     en: |-
-      I'll combine only duplicates of the same rule.
-      I can decide by whether they change for the same reason, not by how they look.
+      I'll combine only duplicates of the same rule!
+      Even if they look just alike, I decide by whether they change for the same reason.
 resultLabels:
   - ja: Tを実行した後
     en: After running T
