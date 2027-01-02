@@ -7,7 +7,7 @@
   "sources": {
     "story/terms.tsv": "7418ad544e46019fe5d264828d8bbc0e5ee63bd2071a13aafeee1889e2195e7b",
     "story/assessment-checks.json": "870d3515debec5e5a28f6417a5c1285b2b3228ed0f09c5cd22288c412a3fcfc1",
-    "story/activities.json": "372908ef22bf537be7e1b191f069137d92e71539699426a512b4efefb9931c77",
+    "story/activities.json": "410bab932f650dc5783bc6995efcf4cb226ae8852327886044002364b6be008b",
     "story/diagrams.tsv": "9e737d141b17ba5eb6490bb3e0344fc66647831eeee6efe435b02e59d061c687",
     "story/diagram-frames.json": "18b0dc2ecb9d8315cfea1ca49b1ef33f28dc6bbc144b7440ef677a3be2be3508",
     "story/course.json": "eb5164dda235e55ee57ee600e1dacd4db3365cef442a756618a8fb97b0147931",
@@ -45,7 +45,7 @@
     "diagram-index.js": "3a14047dc685f633d9cd9b8cf45b63061900f22b9579131423fcaf651a13ac1d",
     "diagram-index.css": "05cf99e73cb1ada577bb5961ec7a73ecc94088b1272e6dfd6f24481521b12714",
     "index.json": "3525f94c72b48fc714560ac7c09982d4a37e273f235e351530ca166367a8e553",
-    "index.html": "befec836656e286ee94077d6f25bee4806c7e01f7238a4e5d7975968eb7b8b17",
+    "index.html": "1f2d2647ca076690becd3bcf3b579f29c0d2a5591ab6a2260c1cf2a6e33bec71",
     "../index.html": "3c173c7f5dced69a1dc7dcbaa54b34f91ef230756161d2e52eda9b451824a10c",
     "practice-checks.json": "8379fc18535b6795e1e8fad8d6373e1798ba7fa8f448a8fbf141ee70883a60df",
     "baseline.json": "6faad575f4cc3ea5d3efb3faa8d5cc51a4ee082393a5e7131b991583e1554f71",

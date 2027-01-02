@@ -6,11 +6,11 @@
       "type":"single", "difficulty":"基礎", "minutes":1,
       "prompt":"時計を取る処理も星とまとめる？",
       "options":[
-        {"id":"merge","label":"形が似ているのでまとめる","feedback":"時計の時間だけを変えたいとき、星の得点まで変わらないかな？"},
-        {"id":"keep","label":"別のルールなので分ける","feedback":"変える理由に注目できたね。"}
+        {"id":"merge","label":"形が似ているのでまとめる","feedback":"時計の時間だけを変えたいとき、星の得点まで変わらないでしょうか？"},
+        {"id":"keep","label":"別のルールなので分ける","feedback":"変える理由に注目できました。"}
       ],
-      "answer":["keep"], "hints":["時計を取ると何が増えるかな？","星の点数だけを変える場面を考えよう。"],
-      "retry":"変更したい値に注目しよう。", "explanation":"形が同じでも、得点と時間は別々に変更できると直しやすいね。"
+      "answer":["keep"], "hints":["時計を取ると何が増えるでしょうか？","星の点数だけを変える場面を考えましょう。"],
+      "retry":"変更したい値に注目しましょう。", "explanation":"形が同じでも、得点と時間は別々に変更できるほうが直しやすくなります。"
     },
     {
       "id":"new-rule", "version":1, "lesson":"refactoring-duplicate", "anchor":"practice-3",
