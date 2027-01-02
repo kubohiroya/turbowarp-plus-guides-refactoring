@@ -92,6 +92,6 @@ npm run check:dsl
 
 ### 用語索引
 
-[用語索引](https://kubohiroya.github.io/turbowarp-plus-guides-refactoring/glossary.html)は、会話の初出に説明を添え、該当する台本にリンクします。見出しは story/terms.tsv に ID・用語・読み・定義の順で記入し、`npm run build:talk` で再生成、`npm run check:glossary` で確認します。共通処理の版は glossary.lock.json に固定しています。
+[用語索引](https://kubohiroya.github.io/turbowarp-plus-guides-refactoring/glossary.html)は、会話の初出に説明を添え、該当する台本にリンクします。見出しは story/terms.tsv に ID・用語・読み・定義の順で記入し、`npm run build:talk` で再生成、`npm run check:glossary` で確認します。共通処理は [講座の共通テンプレート](https://github.com/kubohiroya/turbowarp-plus-guides-template) の `src/glossary.mjs` にあり、版は `package.json` と `package-lock.json` で固定しています。
 
 操作を案内する台詞に `point` を指定し、共通テンプレートで対象を検証して `guideAutoPopout` を有効にします。とびだすガイドをオフにすると、同じタブでは次の単元でもその選択を保ちます。
