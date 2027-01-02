@@ -9,32 +9,32 @@ strings:
     en: Decide how to check the result before you change anything, and see that it is the same before and after tidying up.
 lines:
   want:
-    ja: 右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。掃除の前に、どこに何があったか写真を撮っておかなきゃ。
-    en: There are three "change score by 10" blocks in a row at the top right, and they're hard to read. I want to rewrite them neatly. Before you clean a room, you should take a photo of where everything was.
+    ja: 右上の「得点を10ずつ変える」が3つ並んでて読みにくい。すっきり書き直したいな。掃除の前に写真を撮って、どこに何があったか残しとこうかな。
+    en: There are three "change score by 10" blocks in a row at the top right, and they're hard to read. I want to rewrite them neatly. Maybe I should take a photo of where everything is before I clean up.
   clarify:
-    ja: 書き直したあとも、星を3個取ったら30点という結果は同じにしたいのかな？
-    en: So after rewriting, you still want 3 stars to give 30 points?
+    ja: 写真とは、よい心がけです。書き直したあとも、星を3個取ったら30点という結果は同じにしたい、ということですね？
+    en: A photo is a very good idea. So after rewriting, you still want 3 stars to give 30 points. Is that right?
   answer:
-    ja: うん。書き方は変えても、得点はそのままにしたい。
-    en: Yes. I want to change how it's written, but keep the score as it is.
+    ja: うん。書き方は変えても、ぼくの得点は減らさないで。
+    en: Yeah. Change how it's written, but don't touch my points.
   capability:
-    ja: 変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられます。
-    en: You can decide how to check the result before you change anything, and see that it is the same before and after tidying up.
+    ja: 大丈夫ですよ。ここでは、変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられるようになります。
+    en: You are in good hands. Here you will learn to decide how to check the result before you change anything, and to see that it is the same before and after tidying up.
   feature-0:
-    ja: よし、さっそく書き直そう。動いたかどうかは、あとで見ればいいよね。
+    ja: よし、さっそく書き直そう。動いたかどうかなんて、あとで見ればいいよね。
     en: Right, let's rewrite it now. I can see later whether it works.
   feature-1:
-    ja: 先に確かめ方を決めておこう。書き直してから比べようとしても、元の結果を覚えていないことがあるよ。
-    en: Let's decide on the check first. If you wait until you've rewritten it, you may not remember what the original result was.
+    ja: お待ちください。先に確かめ方を決めておきましょう。書き直してから比べようとしても、元の結果を覚えていないことがありますから。
+    en: Please wait a moment. Let us decide on the check first. If you wait until you have rewritten it, you may not remember what the original result was.
   feature-2:
-    ja: 外から見える動きを保ったまま、中の書き方を整えることをリファクタリングというよ。この練習では、Tのかたまりが得点30になるかを調べる確かめ方だよ。
-    en: "Tidying up how code is written while keeping what you see from the outside the same is called refactoring. In this practice, the T script is the check: it looks at whether the score becomes 30."
+    ja: 外から見える動きを保ったまま、中の書き方を整えることをリファクタリングといいます。この練習では、Tのかたまりが得点30になるかを調べる確かめ方です。この言葉の由来がまた面白くて……いえ、先へ進みます。
+    en: "Tidying up how code is written while keeping what you see from the outside the same is called refactoring. In this practice, the T script is the check: it looks at whether the score becomes 30. The word itself has an interesting history, and... no, let us move on."
   how:
-    ja: 「先に確かめ方を用意する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Prepare the check first" for myself. What do I use, and what should I check?
+    ja: 「先に確かめ方を用意する」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Prepare the check first", too. What do I touch, and what do I look at?
   practice-0:
-    ja: まだ何も変えずに、Tのかたまりをクリックしよう。ステージに「成功」と出れば、今の動きを記録できたことになるよ。
-    en: Before you change anything, click the T script. If "pass" shows on the stage, you've recorded how it works now.
+    ja: まだ何も変えずに、Tのかたまりをクリックしてください。ステージに「成功」と出れば、今の動きを記録できたことになります。
+    en: Before you change anything, please click the T script. If "pass" shows on the stage, you have recorded how it works now.
     figure:
       alt:
         ja: Tキーの確認の台本。得点を0にして「星を3個取る」を送って待ち、もし得点＝30なら確認結果を成功にします。帽子と条件「得点＝30」が赤い枠で囲まれています。
@@ -43,8 +43,8 @@ lines:
         ja: クリックするTのかたまり（赤い枠：帽子・得点＝30を調べる条件）
         en: The T script to click (the hat and the condition score = 30 outlined in red)
   practice-1:
-    ja: 右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消すよ。
-    en: I'll put the three "change score by 10" blocks at the top right into just one inside "repeat 3". I'll drag the extra blocks back to the palette to delete them.
+    ja: 右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消す。お片づけ！
+    en: I'll put the three "change score by 10" blocks at the top right into just one inside "repeat 3". The extra blocks go back to the palette, and they're gone. All tidy!
     figure:
       alt:
         ja: 「星を3個取るを受け取ったとき」の台本。同じ「得点を10ずつ変える」が三つ続き、三つとも赤い枠で囲まれています。
@@ -53,8 +53,8 @@ lines:
         ja: 「3回繰り返す」一つにまとめる、三つの「得点を10ずつ変える」（赤い枠）
         en: The three "change score by 10" blocks to put into one "repeat 3" (outlined in red)
   practice-2:
-    ja: もう一度Tを実行しよう。成功のままなら、得点30という動きは変わっていないよ。
-    en: Run T again. If it still says "pass", the score of 30 hasn't changed.
+    ja: では、もう一度Tを実行してください。成功のままなら、得点30という動きは変わっていません。
+    en: Now please run T again. If it still says "pass", the score of 30 has not changed.
     figure:
       alt:
         ja: 「3回繰り返す」の中に「得点を10ずつ変える」が一つ入り、赤い枠で囲まれている。得点は30、確認結果は成功。
@@ -63,8 +63,8 @@ lines:
         ja: まとめた後も、Tは成功
         en: After combining them, T still says "pass"
   practice-3:
-    ja: 試しに繰り返しを2回にしてTを実行すると、失敗になった。違いを見分けられると分かったから、3回に戻して成功を確かめるね。
-    en: I tried repeating just 2 times and ran T, and it said "fail". Now I know it can tell the difference, so I'll put it back to 3 and check for "pass".
+    ja: わざと繰り返しを2回にしてTを実行したら、ちゃんと失敗になった！ 違いを見分けられるんだね。3回に戻して、成功も確かめたよ。
+    en: I set it to repeat just 2 times on purpose and ran T, and it really said "fail"! So it can tell the difference. I put it back to 3 and checked for "pass".
     figure:
       alt:
         ja: 「2回繰り返す」が赤い枠で囲まれている。得点は20、確認結果は失敗。
@@ -74,31 +74,31 @@ lines:
         en: With 2 repeats, T finds the mistake
   question:
     ja: |-
-      この場面で、先にするのはどちら？
+      この場面で、先にするのはどちらでしょうか？
       A：書き直してから、動くか見てみる
       B：確かめ方を決めて、今の結果を記録する
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which do you do first here?
       A: Rewrite it, then see if it works
       B: Decide on a check, and record the result now
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。先に今の結果を記録しておけば、書き直したあとに同じかどうかを比べられる。
-    en: B. If you record the result first, you can compare it after rewriting to see whether it's the same.
+    ja: 答えはBです。先に今の結果を記録しておけば、書き直したあとに同じかどうかを比べられます。
+    en: The answer is B. If you record the result first, you can compare it after rewriting to see whether it is the same.
   caution-0:
-    ja: Tが成功しても、調べていないことまで同じとは限らない。何を確かめたのかを言えるようにしておこう。
-    en: Even if T says "pass", things it doesn't look at aren't always the same. Be ready to say what you checked.
+    ja: 念のため、Tが成功しても、調べていないことまで同じとは限りません。何を確かめたのかを、言えるようにしておきましょう。
+    en: Please remember that even if T says "pass", things it does not look at are not always the same. Be ready to say what you checked.
   caution-1:
-    ja: この単元は、整理する前の作品から始まる。前の単元の変更を引き継いだと決めつけず、最初にTを実行して確かめる。
+    ja: この単元は、整理する前の作品から始まるんだって。前の単元の変更が残ってると思いこまないで、最初にTを実行して確かめるね。
     en: This unit starts from the project before tidying up. I won't assume my changes from another unit are here. I'll run T first and check.
   takeaway:
     ja: |-
-      整理する前に、確かめ方を決めるね。
-      先に今の結果を記録すれば、整理の前後を比べられる。
+      整理する前に、確かめ方を決めとくね。
+      先に今の結果を記録しとけば、前と後を比べられる。掃除前の写真と同じだ！
     en: |-
       I'll decide on a check before I tidy up.
-      If I record the result first, I can compare before and after.
+      If I record the result first, I can compare before and after. Just like a photo before cleaning!
 resultLabels:
   - ja: Tを実行した後
     en: After running T

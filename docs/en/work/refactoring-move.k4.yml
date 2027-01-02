@@ -57,19 +57,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I turned off the effects, and the score stopped going up. It's as if switching off the lights had stopped the cash register too.
+        text: I turned off the effects, and the score stopped going up. Why? It's as if switching off the lights had stopped the cash register too.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: The block that adds to the score may be inside the effects. Do you want to move it to the scoring script?
+        text: That is a problem. The block that adds to the score may be inside the effects. Would you like to move it to the scoring script?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. After moving it, I still want 10 points for one star, and a number taken of 1.
+        text: Yeah. But after moving it, I still want 10 points for one star, and a number taken of 1.
         waitFor: advance
     - goto: feature
   feature:
@@ -104,32 +104,32 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can find where a variable is changed, and gather the changes in the script that is responsible for the value.
+        text: Certainly. Here you will learn to find where a variable is changed, and to gather the changes in the script that is responsible for the value.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: Isn't it the same wherever the score block is, as long as it works?
+        text: But isn't it the same wherever the score block is, as long as it works? Moving it is a pain.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
-        text: It's the same now, but when you take out the effects, the points go too. Put the place that changes a value in the script that's responsible for that value.
+        text: It is the same now, but when you take out the effects, the points go too. Please put the place that changes a value in the script that is responsible for that value.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-2
         point: panel.variables
-        text: In the Variables panel, the "Write" column shows how many blocks change each variable. Click the number to open those places in the search.
+        text: In the Variables panel, the "Write" column shows how many blocks change each variable. And when you click the number, those places open in the search! I always want to click them all... excuse me.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Move it to its owner" for myself. What do I use, and what should I check?
+        text: I'll try "Move it to its owner", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -165,14 +165,14 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, two scripts, scoring and effects, receive the same "star taken". First click the T script, and check for "pass".
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. In this unit, two scripts, scoring and effects, receive the same "star taken". First, please click the T script, and check for "pass".
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
         point: panel.variables
-        text: In the Variables panel, click the "Write" number for "score". You'll see that the block that changes the score is in the effects script at the bottom right.
+        text: In the Variables panel, please click the "Write" number for "score". You will see that the block that changes the score is in the effects script at the bottom right.
         figure:
           asset: blocks_move_owner
           alt: The scoring script is at the top, with "change number taken by 1". Below is the effects script, with "say Yay!" and "change score by 10". "change score by 10" in the effects is outlined in red.
@@ -184,7 +184,7 @@ scenes:
         anchor: practice-1
         point:
           block: add
-        text: I'll move "change score by 10" from the bottom of the effects to the bottom of the scoring script at the top right.
+        text: Found you. I'll move "change score by 10" from the bottom of the effects to the bottom of the scoring script at the top right. Time to go home.
         figure:
           asset: blocks_move_target
           alt: '"change number taken by 1" in the scoring script at the top, and "change score by 10" in the effects script below, are outlined in red. The lower block moves to under the upper one.'
@@ -196,7 +196,7 @@ scenes:
         anchor: practice-2
         point:
           block: tkey
-        text: Run T, and check that it still says "pass". Now the scoring script looks after both the score and the number taken.
+        text: Please run T, and check that it still says "pass". Now the scoring script looks after both the score and the number taken.
         figure:
           asset: result_move_practice_2
           alt: The scoring script now has "change number taken by 1" and "change score by 10", with the moved block outlined in red. The effects only have "say Yay!". Check result is pass.
@@ -206,7 +206,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I tried taking "say Yay!" off its hat in the effects, and T still said "pass". Now that I've checked, I'll put it back under its hat.
+        text: I tried taking "say Yay!" off its hat in the effects, and T still said "pass"! Lights off, cash register on. Now that I've checked, I'll put it back under its hat.
         figure:
           asset: blocks_move_say
           alt: The effects script. "say Yay!" under the hat is outlined in red. The score has already been moved, so T says "pass" even without it.
@@ -249,25 +249,25 @@ scenes:
           Where do you put the block that adds to the score?
           A: The scoring script, which is responsible for the score
           B: Any script that receives the same signal
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. If the places that change a value are gathered with its owner, changing the effects doesn't break the score.
+        text: The answer is A. If the places that change a value are gathered with its owner, changing the effects does not break the score.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Before you move a block, read whether it relies on the order of what comes before and after it. You can't assume an order for scripts that receive the same signal.
+        text: To be safe, before you move a block, please read whether it relies on the order of what comes before and after it. You cannot assume an order for scripts that receive the same signal.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: This unit starts from the project before moving. If other sprites change the same variable, I'll check with the numbers in the panel.
+        text: This unit starts from the project before moving. Other sprites might change the same variable too. I'll check with the numbers in the panel.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -276,7 +276,7 @@ scenes:
         anchor: takeaway
         text: |-
           I'll gather the places that change a value with its owner.
-          If I count the writes, I can see what to move and how far the effect goes.
+          If I count the writes, I can see what to move and how far the effect goes!
         waitFor: advance
 bubbleStyles:
   pura:

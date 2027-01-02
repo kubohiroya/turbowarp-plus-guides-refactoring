@@ -32,17 +32,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "右上の「得点を10ずつ変える」が3つ並んでいて読みにくい。すっきり書き直したいな。掃除の前に、どこに何があったか写真を撮っておかなきゃ。"
+        text: "右上の「得点を10ずつ変える」が3つ並んでて読みにくい。すっきり書き直したいな。掃除の前に写真を撮って、どこに何があったか残しとこうかな。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 書き直したあとも、星を3個取ったら30点という結果は同じにしたいのかな？
+        text: "写真とは、よい心がけです。書き直したあとも、星を3個取ったら30点という結果は同じにしたい、ということですね？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。書き方は変えても、得点はそのままにしたい。
+        text: "うん。書き方は変えても、ぼくの得点は減らさないで。"
         waitFor: advance
     - goto: feature
   feature:
@@ -55,27 +55,27 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられます。
+        text: "大丈夫ですよ。ここでは、変更する前に結果を確かめる手順を決め、整理の前後で同じ結果になることを確かめられるようになります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: よし、さっそく書き直そう。動いたかどうかは、あとで見ればいいよね。
+        text: "よし、さっそく書き直そう。動いたかどうかなんて、あとで見ればいいよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: 先に確かめ方を決めておこう。書き直してから比べようとしても、元の結果を覚えていないことがあるよ。
+        text: "お待ちください。先に確かめ方を決めておきましょう。書き直してから比べようとしても、元の結果を覚えていないことがありますから。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: 外から見える動きを保ったまま、中の書き方を整えることをリファクタリングというよ。この練習では、Tのかたまりが得点30になるかを調べる確かめ方だよ。
+        text: "外から見える動きを保ったまま、中の書き方を整えることをリファクタリングといいます。この練習では、Tのかたまりが得点30になるかを調べる確かめ方です。この言葉の由来がまた面白くて……いえ、先へ進みます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「先に確かめ方を用意する」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「先に確かめ方を用意する」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -89,13 +89,13 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、Tのかたまりが整理の前後を比べる確かめ方になる。GとTのかたまりは、コード画面でクリックして実行しよう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、Tのかたまりが整理の前後を比べる確かめ方になります。GとTのかたまりは、コード画面でクリックして実行してくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: {block: tkey}
-        text: まだ何も変えずに、Tのかたまりをクリックしよう。ステージに「成功」と出れば、今の動きを記録できたことになるよ。
+        text: "まだ何も変えずに、Tのかたまりをクリックしてください。ステージに「成功」と出れば、今の動きを記録できたことになります。"
         figure:
           asset: blocks_baseline_t
           alt: "Tキーの確認の台本。得点を0にして「星を3個取る」を送って待ち、もし得点＝30なら確認結果を成功にします。帽子と条件「得点＝30」が赤い枠で囲まれています。"
@@ -105,7 +105,7 @@ scenes:
         styles: [moko]
         anchor: practice-1
         point: {block: add}
-        text: 右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消すよ。
+        text: "右上の「得点を10ずつ変える」3つを、「3回繰り返す」の中の1つにまとめるね。余ったブロックはパレットへ戻して消す。お片づけ！"
         figure:
           asset: blocks_baseline_repeat
           alt: "「星を3個取るを受け取ったとき」の台本。同じ「得点を10ずつ変える」が三つ続き、三つとも赤い枠で囲まれています。"
@@ -115,7 +115,7 @@ scenes:
         styles: [pura]
         anchor: practice-2
         point: {block: tkey}
-        text: もう一度Tを実行しよう。成功のままなら、得点30という動きは変わっていないよ。
+        text: "では、もう一度Tを実行してください。成功のままなら、得点30という動きは変わっていません。"
         figure:
           asset: result_baseline_practice_2
           alt: "「3回繰り返す」の中に「得点を10ずつ変える」が一つ入り、赤い枠で囲まれている。得点は30、確認結果は成功。"
@@ -124,7 +124,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 試しに繰り返しを2回にしてTを実行すると、失敗になった。違いを見分けられると分かったから、3回に戻して成功を確かめるね。
+        text: "わざと繰り返しを2回にしてTを実行したら、ちゃんと失敗になった！ 違いを見分けられるんだね。3回に戻して、成功も確かめたよ。"
         figure:
           asset: result_baseline_practice_3
           alt: "「2回繰り返す」が赤い枠で囲まれている。得点は20、確認結果は失敗。"
@@ -142,33 +142,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          この場面で、先にするのはどちら？
+          この場面で、先にするのはどちらでしょうか？
           A：書き直してから、動くか見てみる
           B：確かめ方を決めて、今の結果を記録する
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: B。先に今の結果を記録しておけば、書き直したあとに同じかどうかを比べられる。
+        text: "答えはBです。先に今の結果を記録しておけば、書き直したあとに同じかどうかを比べられます。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: Tが成功しても、調べていないことまで同じとは限らない。何を確かめたのかを言えるようにしておこう。
+        text: "念のため、Tが成功しても、調べていないことまで同じとは限りません。何を確かめたのかを、言えるようにしておきましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: この単元は、整理する前の作品から始まる。前の単元の変更を引き継いだと決めつけず、最初にTを実行して確かめる。
+        text: "この単元は、整理する前の作品から始まるんだって。前の単元の変更が残ってると思いこまないで、最初にTを実行して確かめるね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          整理する前に、確かめ方を決めるね。
-          先に今の結果を記録すれば、整理の前後を比べられる。
+          整理する前に、確かめ方を決めとくね。
+          先に今の結果を記録しとけば、前と後を比べられる。掃除前の写真と同じだ！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

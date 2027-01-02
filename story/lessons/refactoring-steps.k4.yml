@@ -32,17 +32,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "「古いボーナス」の処理を消して、ついでに星を20点にしたいの。掃除のついでに模様替えまですると、あとで何をしたか忘れちゃうんだよね。"
+        text: "「古いボーナス」の処理を消して、ついでに星を20点にしたい。でも、掃除のついでに模様替えまですると、何をしたか忘れちゃうんだよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 整理と点数の変更を、一度にまとめて進めるつもりかな？
+        text: "分かります。整理と点数の変更を、一度にまとめて進めるおつもりでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。でも、どっちの変更でTの結果が変わったのか分からなくなりそう。
+        text: "だって、そのほうが早いもん。でも、どっちの変更でTの結果が変わったのか分かんなくなりそう。"
         waitFor: advance
     - goto: feature
   feature:
@@ -55,27 +55,27 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録できます。
+        text: "よいところに気づきましたね。ここでは、使われていない処理を確かめて消し、整理と機能の変更を別々に確かめて記録します。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 消すのも点数を変えるのも、まとめて保存すれば一回で終わるよね？
+        text: "えー。消すのも点数を変えるのも、まとめて保存すれば一回で終わるのに？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
-        text: 整理は動きを変えない変更、点数は動きを変える変更だよ。分けて進めれば、どちらで結果が変わったか分かる。
+        text: "整理は動きを変えない変更、点数は動きを変える変更です。分けて進めれば、どちらで結果が変わったか分かりますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-2
-        text: 消す前に、使われていないことを確かめよう。メッセージパネルでは、送るブロックがないメッセージに警告の印が付くよ。
+        text: "消す前に、使われていないことを確かめましょう。メッセージパネルでは、送るブロックがないメッセージに警告の印が付きます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「小さく記録して進める」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「小さく記録して進める」ね。一口ずつ食べるのと同じか。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -89,20 +89,20 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、「古いボーナス」を受け取る処理が右下にある。まずTのかたまりをクリックし、成功を確かめよう。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、「古いボーナス」を受け取る処理が右下にあります。まずTのかたまりをクリックし、成功を確かめてくださいね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: project.search
-        text: メニューバーの検索欄で「古いボーナス」を検索しよう。受け取るブロックだけで、送るブロックがないことを確かめるよ。
+        text: "メニューバーの検索欄で「古いボーナス」を検索してください。受け取るブロックだけで、送るブロックがないことを確かめます。"
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: old}
-        text: 送る場所がないから、右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。
+        text: "ほんとだ、誰も送ってない。ずっと待ってたのか……。右下の「古いボーナス」の処理を消すね。Tを実行して、成功のままか確かめたよ。"
         figure:
           asset: blocks_steps_unused
           alt: "上は「星を取ったを受け取ったとき」、下は「古いボーナスを受け取ったとき」の台本です。古いボーナスの帽子が赤い枠で囲まれています。"
@@ -112,13 +112,13 @@ scenes:
         styles: [pura]
         anchor: practice-2
         point: editor.fileMenu
-        text: ここで一度保存しよう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットする。
+        text: "ここで一度保存しましょう。Gitの作品フォルダなら、「使われていない古いボーナスを消す」とだけ書いてコミットしてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
         point: {block: add, input: VALUE}
-        text: 次に、点数の変更を別に進めるね。「得点を10ずつ変える」とTの期待値を、どちらも20にしてTで成功を確かめる。
+        text: "一口め、終わり。次は点数だけ変えるね。「得点を10ずつ変える」とTの期待値を、どっちも20にする。Tで成功！"
         figure:
           asset: result_steps_practice_3
           alt: "「得点を20ずつ変える」と、Tの「得点＝20」が赤い枠で囲まれている。得点は20、確認結果は成功。"
@@ -127,7 +127,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-4
-        text: これも別に保存して記録しよう。ブロックの差分を見ると、二つの変更を分けて読めるよ。
+        text: "これも別に保存して記録しましょう。ブロックの差分を見ると、二つの変更を分けて読めます。差分を読むのは、わたしの楽しみで……あ、次へ進みますね。"
         waitFor: advance
     - goto: more
   more:
@@ -141,33 +141,33 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          整理と点数の変更は、どう記録する？
+          整理と点数の変更は、どう記録しますか？
           A：別々に確かめて、別々に記録する
           B：まとめて確かめて、一度に記録する
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。分けて記録すれば、結果が変わったときに、どの変更が原因かをたどれる。
+        text: "答えはAです。分けて記録すれば、結果が変わったときに、どの変更が原因かをたどれます。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 送るブロックが見つからなくても、ほかのスプライトや拡張から使う場合がある。消す前に作品の中を広く調べ、消したあともTで確かめよう。
+        text: "大事なことなので、もう一つ。送るブロックが見つからなくても、ほかのスプライトや拡張から使う場合があります。消す前に作品の中を広く調べ、消したあともTで確かめてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: Gitの作品フォルダがなくても、保存したSB3を別の名前で残せば、変更ごとの区切りを作れるね。
+        text: "Gitの作品フォルダがなくても平気だよ。保存したSB3を別の名前で残しとけば、変更ごとに区切れるもんね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          整理と機能の変更は分けて進めるね。
-          一つずつ確かめて記録すれば、変わった理由をたどれる。
+          整理と機能の変更は、分けて進めるね。
+          一つずつ確かめて記録しとけば、なんで変わったのか、あとからたどれる！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

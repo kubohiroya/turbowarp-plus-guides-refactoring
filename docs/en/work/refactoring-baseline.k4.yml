@@ -57,19 +57,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: There are three "change score by 10" blocks in a row at the top right, and they're hard to read. I want to rewrite them neatly. Before you clean a room, you should take a photo of where everything was.
+        text: There are three "change score by 10" blocks in a row at the top right, and they're hard to read. I want to rewrite them neatly. Maybe I should take a photo of where everything is before I clean up.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So after rewriting, you still want 3 stars to give 30 points?
+        text: A photo is a very good idea. So after rewriting, you still want 3 stars to give 30 points. Is that right?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to change how it's written, but keep the score as it is.
+        text: Yeah. Change how it's written, but don't touch my points.
         waitFor: advance
     - goto: feature
   feature:
@@ -104,7 +104,7 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can decide how to check the result before you change anything, and see that it is the same before and after tidying up.
+        text: You are in good hands. Here you will learn to decide how to check the result before you change anything, and to see that it is the same before and after tidying up.
         waitFor: advance
     - Moko.say:
         styles:
@@ -116,19 +116,19 @@ scenes:
         styles:
           - pura
         anchor: feature-1
-        text: Let's decide on the check first. If you wait until you've rewritten it, you may not remember what the original result was.
+        text: Please wait a moment. Let us decide on the check first. If you wait until you have rewritten it, you may not remember what the original result was.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-2
-        text: "Tidying up how code is written while keeping what you see from the outside the same is called refactoring. In this practice, the T script is the check: it looks at whether the score becomes 30."
+        text: "Tidying up how code is written while keeping what you see from the outside the same is called refactoring. In this practice, the T script is the check: it looks at whether the score becomes 30. The word itself has an interesting history, and... no, let us move on."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Prepare the check first" for myself. What do I use, and what should I check?
+        text: I want to try "Prepare the check first", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -164,7 +164,7 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the T script is the check that compares before and after you tidy up. Run the G and T scripts by clicking them in the code area.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. In this unit, the T script is the check that compares before and after you tidy up. Please run the G and T scripts by clicking them in the code area.
         waitFor: advance
     - Pura.say:
         styles:
@@ -172,7 +172,7 @@ scenes:
         anchor: practice-0
         point:
           block: tkey
-        text: Before you change anything, click the T script. If "pass" shows on the stage, you've recorded how it works now.
+        text: Before you change anything, please click the T script. If "pass" shows on the stage, you have recorded how it works now.
         figure:
           asset: blocks_baseline_t
           alt: The T key check. It sets score to 0, broadcasts "take three stars" and waits, and if score = 30, sets check result to pass. The hat and the condition "score = 30" are outlined in red.
@@ -184,7 +184,7 @@ scenes:
         anchor: practice-1
         point:
           block: add
-        text: I'll put the three "change score by 10" blocks at the top right into just one inside "repeat 3". I'll drag the extra blocks back to the palette to delete them.
+        text: I'll put the three "change score by 10" blocks at the top right into just one inside "repeat 3". The extra blocks go back to the palette, and they're gone. All tidy!
         figure:
           asset: blocks_baseline_repeat
           alt: The "when I receive take three stars" script. The same "change score by 10" appears three times in a row, all outlined in red.
@@ -196,7 +196,7 @@ scenes:
         anchor: practice-2
         point:
           block: tkey
-        text: Run T again. If it still says "pass", the score of 30 hasn't changed.
+        text: Now please run T again. If it still says "pass", the score of 30 has not changed.
         figure:
           asset: result_baseline_practice_2
           alt: Inside "repeat 3" there is one "change score by 10", outlined in red. Score is 30 and check result is pass.
@@ -206,7 +206,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I tried repeating just 2 times and ran T, and it said "fail". Now I know it can tell the difference, so I'll put it back to 3 and check for "pass".
+        text: I set it to repeat just 2 times on purpose and ran T, and it really said "fail"! So it can tell the difference. I put it back to 3 and checked for "pass".
         figure:
           asset: result_baseline_practice_3
           alt: '"repeat 2" is outlined in red. Score is 20 and check result is fail.'
@@ -249,19 +249,19 @@ scenes:
           Which do you do first here?
           A: Rewrite it, then see if it works
           B: Decide on a check, and record the result now
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. If you record the result first, you can compare it after rewriting to see whether it's the same.
+        text: The answer is B. If you record the result first, you can compare it after rewriting to see whether it is the same.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Even if T says "pass", things it doesn't look at aren't always the same. Be ready to say what you checked.
+        text: Please remember that even if T says "pass", things it does not look at are not always the same. Be ready to say what you checked.
         waitFor: advance
     - Moko.say:
         styles:
@@ -276,7 +276,7 @@ scenes:
         anchor: takeaway
         text: |-
           I'll decide on a check before I tidy up.
-          If I record the result first, I can compare before and after.
+          If I record the result first, I can compare before and after. Just like a photo before cleaning!
         waitFor: advance
 bubbleStyles:
   pura:

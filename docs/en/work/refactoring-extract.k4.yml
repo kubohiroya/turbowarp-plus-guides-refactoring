@@ -57,19 +57,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: The script that receives "play" is long, and it's hard to see where it takes a star. It's so long I might get lost halfway.
+        text: The script that receives "play" is long, and I can't see where it takes a star. I got lost halfway through reading, and now I'm hungry.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to put the steps for taking one star together, and give them a name?
+        text: That was a long way to go. So you want to put the steps for taking one star together, and give them a name?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. Add 10 to the score, and take 1 off the stars left. I want those two in one chunk.
+        text: That's it! Add 10 to the score, and take 1 off the stars left. I want those two in one chunk.
         waitFor: advance
     - goto: feature
   feature:
@@ -104,32 +104,32 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can extract steps that belong together into a block of your own, and check that calling it by name gives the same result.
+        text: Certainly. Here we extract steps that belong together into a block of your own, and check that calling it by name gives the same result.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: With a long script, you just cut it into short pieces, right?
+        text: With a long script, you just chop it into short pieces, right?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
-        text: Making it short isn't the goal. You extract a job that you can name in a few words into a block of its own.
+        text: Actually, making it short is not the goal. Please extract a job that you can name in a few words into a block of its own.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-2
         point: panel.functions
-        text: Once it's extracted, replace the steps with calls, and check with T. Hats and functions also shows how much a block is used, such as "Used 2 times".
+        text: Once it is extracted, replace the steps with calls, and check with T. By the way, Hats and functions also shows how much a block is used, such as "Used 2 times".
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Extract a chunk" for myself. What do I use, and what should I check?
+        text: I want to try "Extract a chunk", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -165,13 +165,13 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the script that receives "play" changes score and stars left. First click the T script, and check for "pass".
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. In this unit, the script that receives "play" changes score and stars left. First, please click the T script, and check for "pass".
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: In "My Blocks", make a block called "take one star". Don't add any inputs, and don't choose "Run without screen refresh".
+        text: In "My Blocks", please make a block called "take one star". Do not add any inputs, and do not choose "Run without screen refresh".
         waitFor: advance
     - Moko.say:
         styles:
@@ -179,7 +179,7 @@ scenes:
         anchor: practice-1
         point:
           block: add
-        text: I'll move "change score by 10" and "change stars left by -1" from the bottom of the receiving script to under the definition.
+        text: I'll move "change score by 10" and "change stars left by -1" from the bottom of the receiving script to their new home under the definition.
         figure:
           asset: blocks_extract_move
           alt: The "when I receive play" script. After score and stars left are reset, the pair that changes them appears twice. The bottom "change score by 10" and "change stars left by -1" are outlined in red.
@@ -189,7 +189,7 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: Drag the other pair back to the palette to delete it, then join two "take one star" blocks to the end of the receiving script.
+        text: Please drag the other pair back to the palette to delete it. Then join two "take one star" blocks to the end of the receiving script.
         figure:
           asset: blocks_extract_rest
           alt: The "when I receive play" script before editing. The pair right after the reset, "change score by 10" and "change stars left by -1", is outlined in red.
@@ -201,7 +201,7 @@ scenes:
         anchor: practice-3
         point:
           block: tkey
-        text: I ran T, and it still says "pass". I also saw in Hats and functions that "take one star" is used 2 times.
+        text: 'I ran T, and it still says "pass". I looked in Hats and functions, too: "take one star" is used 2 times. Reusing things is so easy!'
         figure:
           asset: result_extract_practice_3
           alt: '"define take one star" contains "change score by 10" and "change stars left by −1". In the receiving script, two "take one star" blocks are in a row, outlined in red. Score is 20, stars left is 1 and check result is pass.'
@@ -244,25 +244,25 @@ scenes:
           Which one do you extract into a block of its own?
           A: A job that belongs together, with a name in a few words
           B: A long part, cut exactly in half
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. If the name tells you the job, you can follow the steps by reading just the caller.
+        text: The answer is A. If the name tells you the job, you can follow the steps by reading just the caller.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Check whether the blocks you extracted rely on values from somewhere else. If you pass the values it needs as inputs, you can understand it by reading just the definition.
+        text: Just one more thing. Please check whether the blocks you extracted rely on values from somewhere else. If you pass the values it needs as inputs, you can understand it by reading just the definition.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: This unit starts from the project before extracting. The block I made in another unit isn't here, so I'll make a new one.
+        text: This unit starts from the project before extracting. So the block I made in another unit isn't here... Oh well, I'll make a new one.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -270,8 +270,8 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll extract jobs that I can name.
-          After extracting, I can compare the results with the same check.
+          Don't just chop. Extract jobs that I can name.
+          After that, I compare the results with the same check!
         waitFor: advance
 bubbleStyles:
   pura:

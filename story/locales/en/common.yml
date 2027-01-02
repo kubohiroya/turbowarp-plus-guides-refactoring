@@ -100,5 +100,5 @@ strings:
     en: No block in this project sends "old bonus" at the bottom right. Delete the script, check with T, and save. Making a star worth 20 points is a separate change for later.
 lines:
   prepare:
-    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元では、Tのかたまりが整理の前後を比べる確かめ方になる。GとTのかたまりは、コード画面でクリックして実行しよう。
-    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. In this unit, the T script is the check that compares before and after you tidy up. Run the G and T scripts by clicking them in the code area.
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元では、Tのかたまりが整理の前後を比べる確かめ方になります。GとTのかたまりは、コード画面でクリックして実行してくださいね。
+    en: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. In this unit, the T script is the check that compares before and after you tidy up. Please run the G and T scripts by clicking them in the code area.
